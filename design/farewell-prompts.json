@@ -1,0 +1,190 @@
+{
+  "title": "Проститься, чтобы жить",
+  "images": [
+    {
+      "id": 3000,
+      "slug": "empty-place",
+      "title": "Пустое место",
+      "filename": "farewell-01-empty-place",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A small dining table laid for two with two cups and simple plates; one wooden chair empty and slightly pulled away, the other partly visible. Pale evening window light, quiet room, a sense of presence and absence. No people."
+    },
+    {
+      "id": 3001,
+      "slug": "broken-room",
+      "title": "Разрушенный мир",
+      "filename": "farewell-02-broken-room",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: An adult stands quietly in the middle of a room whose walls separate into large floating fragments of plaster, revealing a misty blank landscape. Metaphorical disorientation, no falling rubble striking the person."
+    },
+    {
+      "id": 3002,
+      "slug": "still-clock",
+      "title": "Остановившееся время",
+      "filename": "farewell-03-still-clock",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: An old wooden wall clock in a quiet interior, its hands resting in stillness, a faded patch of sunlight and dust motes. The dial uses simple tick marks without numerals."
+    },
+    {
+      "id": 3003,
+      "slug": "last-train",
+      "title": "Последний поезд",
+      "filename": "farewell-04-last-train",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: An adult traveler on an empty railway platform watches a train receding into pale mist. A small bag at their feet, long gentle shadows, no readable signs."
+    },
+    {
+      "id": 3004,
+      "slug": "mirror-fragments",
+      "title": "Разбитое зеркало",
+      "filename": "farewell-05-mirror-fragments",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: Several large mirror fragments lying on soft cloth reflect different parts of one adult face, separated yet recognizably the same person. Contemplative, no cuts or blood."
+    },
+    {
+      "id": 3005,
+      "slug": "washed-footprints",
+      "title": "Исчезновение",
+      "filename": "farewell-06-washed-footprints",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: Footprints along wet sand gradually washed away by gentle sea waves, a cool wide horizon and one remaining deep footprint in the foreground. No people."
+    },
+    {
+      "id": 3006,
+      "slug": "broken-thread",
+      "title": "Оборванная нить",
+      "filename": "farewell-07-broken-thread",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: Close view of two adult hands reaching toward one another across a small gap; a thin red thread once connecting them has snapped, each hand holds one loose end. Soft gray-blue background."
+    },
+    {
+      "id": 3007,
+      "slug": "closed-door",
+      "title": "Закрытая дверь",
+      "filename": "farewell-08-closed-door",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: An adult person stands before a closed old door; warm light appears beneath it and around its frame, while the hallway remains cool blue. The person is undecided, not entering."
+    },
+    {
+      "id": 3008,
+      "slug": "inner-rain",
+      "title": "Внутренний дождь",
+      "filename": "farewell-09-inner-rain",
+      "scene": "A clearly adult person sits quietly on the ground under a small localized shower of rain falling only over them. All the earth around the rain is visibly dry and pale, with a clear contrast between the narrow patch of wet ground beneath the person and the surrounding dry earth. A spacious simple landscape; the rain expresses an inner state. No umbrella, no extra people.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A clearly adult person sits quietly on the ground under a small localized shower of rain falling only over them. All the earth around the rain is visibly dry and pale, with a clear contrast between the narrow patch of wet ground beneath the person and the surrounding dry earth. A spacious simple landscape; the rain expresses an inner state. No umbrella, no extra people."
+    },
+    {
+      "id": 3009,
+      "slug": "alone-in-crowd",
+      "title": "Одиночество среди людей",
+      "filename": "farewell-10-alone-in-crowd",
+      "scene": "One still, clearly adult figure stands in the middle of a hurrying multicolored crowd in a public square. The central figure is sharply and tenderly painted in quiet muted colors, while people passing all around are loose flowing strokes of muted rose, ochre, dusty teal and blue with a sense of movement. A clear contrast between their stillness and the moving crowd, respectful and emotionally ambiguous.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: One still, clearly adult figure stands in the middle of a hurrying multicolored crowd in a public square. The central figure is sharply and tenderly painted in quiet muted colors, while people passing all around are loose flowing strokes of muted rose, ochre, dusty teal and blue with a sense of movement. A clear contrast between their stillness and the moving crowd, respectful and emotionally ambiguous."
+    },
+    {
+      "id": 3010,
+      "slug": "heavy-stone",
+      "title": "Тяжесть",
+      "filename": "farewell-11-heavy-stone",
+      "scene": "A clearly adult person carries an enormous heavy irregular gray stone on their back, bending forward under its weight while walking slowly over dry earth. The stone is unmistakably a single huge boulder, not a bag or backpack. Entire figure visible, grounded feet and natural anatomy. A sparse quiet landscape, symbolic burden, no injury or graphic harm.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A clearly adult person carries an enormous heavy irregular gray stone on their back, bending forward under its weight while walking slowly over dry earth. The stone is unmistakably a single huge boulder, not a bag or backpack. Entire figure visible, grounded feet and natural anatomy. A sparse quiet landscape, symbolic burden, no injury or graphic harm."
+    },
+    {
+      "id": 3011,
+      "slug": "empty-room-inside",
+      "title": "Пустота внутри",
+      "filename": "farewell-12-empty-room-inside",
+      "scene": "A clear complete silhouette of a fully grown adult person, standing quietly against a pale textured background. Within the silhouette is an empty room with bare walls, a plain floor and a small window, shown as a poetic architectural cutaway. The empty room fits inside the torso; no furniture, no organs or wounds. A quietly emotional metaphor of inner emptiness. Soft edges, visually coherent single composition.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A clear complete silhouette of a fully grown adult person, standing quietly against a pale textured background. Within the silhouette is an empty room with bare walls, a plain floor and a small window, shown as a poetic architectural cutaway. The empty room fits inside the torso; no furniture, no organs or wounds. A quietly emotional metaphor of inner emptiness. Soft edges, visually coherent single composition."
+    },
+    {
+      "id": 3012,
+      "slug": "tears-window",
+      "title": "Слёзы",
+      "filename": "farewell-13-tears-window",
+      "scene": "An adult woman sits beside a rain-streaked window in a quiet room. A tender side view of her face close to the glass; tears on her cheek visually merge with the raindrops and delicate watery trails on the window. Subtle sadness, natural hands resting in her lap, soft cool daylight, no dramatic gestures. The window and face are the main focus.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: An adult woman sits beside a rain-streaked window in a quiet room. A tender side view of her face close to the glass; tears on her cheek visually merge with the raindrops and delicate watery trails on the window. Subtle sadness, natural hands resting in her lap, soft cool daylight, no dramatic gestures. The window and face are the main focus."
+    },
+    {
+      "id": 3013,
+      "slug": "snowy-field",
+      "title": "Холод",
+      "filename": "farewell-14-snowy-field",
+      "scene": "A solitary clearly adult person in an ordinary winter coat stands in the middle of a broad snow-covered field. The person is small within ample cold pale space, a faint horizon, soft blue-gray shadows on snow and quiet overcast sky. Entire figure visible, no other people, no buildings, no injury. Isolation and emotional cold expressed through distance and space.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A solitary clearly adult person in an ordinary winter coat stands in the middle of a broad snow-covered field. The person is small within ample cold pale space, a faint horizon, soft blue-gray shadows on snow and quiet overcast sky. Entire figure visible, no other people, no buildings, no injury. Isolation and emotional cold expressed through distance and space."
+    },
+    {
+      "id": 3014,
+      "slug": "underwater-light",
+      "title": "Под водой",
+      "filename": "farewell-15-underwater-light",
+      "scene": "A clearly adult person is suspended underwater, viewed from the side beneath the surface, looking up toward a soft luminous patch of daylight above the water. Whole figure in simple opaque blue clothing, calm open eyes and relaxed limbs, no weights, bindings or injuries. Submerged perspective, translucent watery blue and teal washes, shafts of light and small gentle bubbles, no dramatic rescue or panic. An ambiguous symbolic experience of distance, stillness and reaching toward light.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A clearly adult person is suspended underwater, viewed from the side beneath the surface, looking up toward a soft luminous patch of daylight above the water. Whole figure in simple opaque blue clothing, calm open eyes and relaxed limbs, no weights, bindings or injuries. Submerged perspective, translucent watery blue and teal washes, shafts of light and small gentle bubbles, no dramatic rescue or panic. An ambiguous symbolic experience of distance, stillness and reaching toward light."
+    },
+    {
+      "id": 3015,
+      "slug": "sleepless-dawn",
+      "title": "Ночь без сна",
+      "filename": "farewell-16-sleepless-dawn",
+      "scene": "A clearly adult person lies awake on their back in a simple bed and looks at the ceiling with open eyes. Head on the pillow, blanket covering their body; a quiet tired expression. At the side of the room a window shows the first pale light of dawn, while the room still holds muted night-blue shadows. View from a gentle raised angle clearly showing the awake face, bed, ceiling space and dawn window. No clock numbers or writing.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A clearly adult person lies awake on their back in a simple bed and looks at the ceiling with open eyes. Head on the pillow, blanket covering their body; a quiet tired expression. At the side of the room a window shows the first pale light of dawn, while the room still holds muted night-blue shadows. View from a gentle raised angle clearly showing the awake face, bed, ceiling space and dawn window. No clock numbers or writing."
+    },
+    {
+      "id": 3016,
+      "slug": "inner-fire",
+      "title": "Внутренний пожар",
+      "filename": "farewell-17-inner-fire",
+      "scene": "One clearly adult person stands outwardly composed, with a calm face, relaxed shoulders and still posture against a quiet pale blue-gray background. Inside their translucent silhouette, confined to the torso, vivid warm orange and ochre flames burn as a symbolic inner fire. Clear contrast between external calm and inner intensity. The person is unharmed: no burns, wounds, organs, smoke in the mouth, or literal burning clothing. One coherent poetic watercolor image.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: One clearly adult person stands outwardly composed, with a calm face, relaxed shoulders and still posture against a quiet pale blue-gray background. Inside their translucent silhouette, confined to the torso, vivid warm orange and ochre flames burn as a symbolic inner fire. Clear contrast between external calm and inner intensity. The person is unharmed: no burns, wounds, organs, smoke in the mouth, or literal burning clothing. One coherent poetic watercolor image."
+    },
+    {
+      "id": 3017,
+      "slug": "unspoken-threads",
+      "title": "Невысказанное",
+      "filename": "farewell-18-unspoken-threads",
+      "scene": "A clearly adult person in a gentle three-quarter profile tries to speak, lips slightly parted. Thin tangled black threads emerge visibly from the mouth, spreading into a loose knotted tangle in the air in front of the face. These are ordinary soft textile threads, not worms, wire or bodily material. The expression conveys difficulty expressing words. Natural adult face, no injury, gag, horror or readable text, a quiet pale background.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A clearly adult person in a gentle three-quarter profile tries to speak, lips slightly parted. Thin tangled black threads emerge visibly from the mouth, spreading into a loose knotted tangle in the air in front of the face. These are ordinary soft textile threads, not worms, wire or bodily material. The expression conveys difficulty expressing words. Natural adult face, no injury, gag, horror or readable text, a quiet pale background."
+    },
+    {
+      "id": 3018,
+      "slug": "unchosen-road",
+      "title": "Если бы…",
+      "filename": "farewell-19-unchosen-road",
+      "scene": "A clearly adult traveler stands at a fork in a country road. Their feet face down one chosen branch, but their head and shoulders turn back to look at the other road they did not take, receding behind them across a gentle landscape. Both routes visible and equally plausible, neither is brighter or morally better. A contemplative backward glance, a single figure, no signs or arrows.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: A clearly adult traveler stands at a fork in a country road. Their feet face down one chosen branch, but their head and shoulders turn back to look at the other road they did not take, receding behind them across a gentle landscape. Both routes visible and equally plausible, neither is brighter or morally better. A contemplative backward glance, a single figure, no signs or arrows."
+    },
+    {
+      "id": 3019,
+      "slug": "accusing-shadows",
+      "title": "Самообвинение",
+      "filename": "farewell-20-accusing-shadows",
+      "scene": "One clearly adult person stands alone near a plain wall in a quiet empty space. Several elongated shadows cast by this same person extend across the wall and ground; their shadow arms point accusing fingers back toward the original figure. All accusers are unmistakably the person's own flat shadows, not separate real people. The central person looks burdened and reflective. A poetic psychological metaphor, no monsters, injury or horror.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: One clearly adult person stands alone near a plain wall in a quiet empty space. Several elongated shadows cast by this same person extend across the wall and ground; their shadow arms point accusing fingers back toward the original figure. All accusers are unmistakably the person's own flat shadows, not separate real people. The central person looks burdened and reflective. A poetic psychological metaphor, no monsters, injury or horror."
+    },
+    {
+      "id": 3020,
+      "slug": "wind-umbrella",
+      "title": "Протест",
+      "filename": "farewell-21-wind-umbrella",
+      "scene": "One clearly adult person stands facing a strong wind in an open landscape, leaning against it and trying to hold a fully opened umbrella. Both hands grip the umbrella handle; the canopy pulls sideways and strains in the gusts. Coat, hair and nearby grass blow consistently in the same direction. Grounded feet and visible effort, the umbrella remains open and recognizable, no dangerous airborne debris.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: One clearly adult person stands facing a strong wind in an open landscape, leaning against it and trying to hold a fully opened umbrella. Both hands grip the umbrella handle; the canopy pulls sideways and strains in the gusts. Coat, hair and nearby grass blow consistently in the same direction. Grounded feet and visible effort, the umbrella remains open and recognizable, no dangerous airborne debris."
+    },
+    {
+      "id": 3021,
+      "slug": "opposing-hands",
+      "title": "Внутренняя борьба",
+      "filename": "farewell-22-opposing-hands",
+      "scene": "Close view of exactly two adult hands, one entering from the left and one from the right, each firmly grasping the same continuous rope and pulling it in opposite outward directions. The single rope is taut between them, conveying tension and an internal struggle. Natural hands and fingers, plain soft blue-gray watercolor background, no extra hands, no binding around wrists, no injury or text.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: Close view of exactly two adult hands, one entering from the left and one from the right, each firmly grasping the same continuous rope and pulling it in opposite outward directions. The single rope is taut between them, conveying tension and an internal struggle. Natural hands and fingers, plain soft blue-gray watercolor background, no extra hands, no binding around wrists, no injury or text."
+    },
+    {
+      "id": 3022,
+      "slug": "unequal-scales",
+      "title": "Несправедливость",
+      "filename": "farewell-23-unequal-scales",
+      "scene": "An old two-pan balance scale stands alone against a quiet pale blue-gray and warm ochre watercolor background. One pan holds exactly one small delicate feather; the other pan holds a single enormous rough gray stone. The scale beam is strongly tilted: the pan with the huge heavy stone hangs much lower, and the feather's pan is raised. Both pans and the whole scale clearly visible, the contrast between the feather and the stone unmistakable. No people, no lettering or numerals, a symbolic image of injustice.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: An old two-pan balance scale stands alone against a quiet pale blue-gray and warm ochre watercolor background. One pan holds exactly one small delicate feather; the other pan holds a single enormous rough gray stone. The scale beam is strongly tilted: the pan with the huge heavy stone hangs much lower, and the feather's pan is raised. Both pans and the whole scale clearly visible, the contrast between the feather and the stone unmistakable. No people, no lettering or numerals, a symbolic image of injustice."
+    },
+    {
+      "id": 3023,
+      "slug": "broken-phone-wire",
+      "title": "Незаконченный разговор",
+      "filename": "farewell-24-broken-phone-wire",
+      "scene": "Exactly two old corded desk telephones, one muted dusty teal and one muted rose-gray, rest apart on a quiet wooden surface. A single connecting telephone cable runs visibly from one telephone toward the other but is severed in the middle: two loose frayed ends face each other across a clear small gap. Each broken end remains visibly connected to its own telephone. The interrupted connection is the main focus. Both complete telephones recognizable with their receivers resting on top; no people, no letters, no dial numerals, no extra phones, no sparks or electrical danger.",
+      "prompt": "Use case: illustration-story. Asset: ONE original metaphorical association card for an online deck about varied losses, portrait 7:10, full bleed. Medium: soft expressive watercolor with subtle gouache and fine loose pencil lines on textured paper; simplified natural forms, emotionally resonant and open to many interpretations, restrained misty blue-gray, dusty teal, muted rose and warm ochre, varied light and shadow. Painterly illustration, NOT photorealistic or glossy fantasy. No text, letters, captions, numbers, signature, border, logo, watermark or product mockup. No collage, exactly one scene. Respectful, no graphic harm. Scene: Exactly two old corded desk telephones, one muted dusty teal and one muted rose-gray, rest apart on a quiet wooden surface. A single connecting telephone cable runs visibly from one telephone toward the other but is severed in the middle: two loose frayed ends face each other across a clear small gap. Each broken end remains visibly connected to its own telephone. The interrupted connection is the main focus. Both complete telephones recognizable with their receivers resting on top; no people, no letters, no dial numerals, no extra phones, no sparks or electrical danger."
+    }
+  ],
+  "sentences": []
+}

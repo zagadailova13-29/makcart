@@ -1,0 +1,170 @@
+[
+  {
+    "id": 3000,
+    "title": "Образ 1",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-01-empty-place.webp",
+    "thumbnail": "/cards/library/farewell-01-empty-place-thumb.webp"
+  },
+  {
+    "id": 3001,
+    "title": "Образ 2",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-02-broken-room.webp",
+    "thumbnail": "/cards/library/farewell-02-broken-room-thumb.webp"
+  },
+  {
+    "id": 3002,
+    "title": "Образ 3",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-03-still-clock.webp",
+    "thumbnail": "/cards/library/farewell-03-still-clock-thumb.webp"
+  },
+  {
+    "id": 3003,
+    "title": "Образ 4",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-04-last-train.webp",
+    "thumbnail": "/cards/library/farewell-04-last-train-thumb.webp"
+  },
+  {
+    "id": 3004,
+    "title": "Образ 5",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-05-mirror-fragments.webp",
+    "thumbnail": "/cards/library/farewell-05-mirror-fragments-thumb.webp"
+  },
+  {
+    "id": 3005,
+    "title": "Образ 6",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-06-washed-footprints.webp",
+    "thumbnail": "/cards/library/farewell-06-washed-footprints-thumb.webp"
+  },
+  {
+    "id": 3006,
+    "title": "Образ 7",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-07-broken-thread.webp",
+    "thumbnail": "/cards/library/farewell-07-broken-thread-thumb.webp"
+  },
+  {
+    "id": 3007,
+    "title": "Образ 8",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-08-closed-door.webp",
+    "thumbnail": "/cards/library/farewell-08-closed-door-thumb.webp"
+  },
+  {
+    "id": 3008,
+    "title": "Образ 9",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-09-inner-rain.webp",
+    "thumbnail": "/cards/library/farewell-09-inner-rain-thumb.webp"
+  },
+  {
+    "id": 3009,
+    "title": "Образ 10",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-10-alone-in-crowd.webp",
+    "thumbnail": "/cards/library/farewell-10-alone-in-crowd-thumb.webp"
+  },
+  {
+    "id": 3010,
+    "title": "Образ 11",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-11-heavy-stone.webp",
+    "thumbnail": "/cards/library/farewell-11-heavy-stone-thumb.webp"
+  },
+  {
+    "id": 3011,
+    "title": "Образ 12",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-12-empty-room-inside.webp",
+    "thumbnail": "/cards/library/farewell-12-empty-room-inside-thumb.webp"
+  },
+  {
+    "id": 3012,
+    "title": "Образ 13",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-13-tears-window.webp",
+    "thumbnail": "/cards/library/farewell-13-tears-window-thumb.webp"
+  },
+  {
+    "id": 3013,
+    "title": "Образ 14",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-14-snowy-field.webp",
+    "thumbnail": "/cards/library/farewell-14-snowy-field-thumb.webp"
+  },
+  {
+    "id": 3014,
+    "title": "Образ 15",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-15-underwater-light.webp",
+    "thumbnail": "/cards/library/farewell-15-underwater-light-thumb.webp"
+  },
+  {
+    "id": 3015,
+    "title": "Образ 16",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-16-sleepless-dawn.webp",
+    "thumbnail": "/cards/library/farewell-16-sleepless-dawn-thumb.webp"
+  },
+  {
+    "id": 3016,
+    "title": "Образ 17",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-17-inner-fire.webp",
+    "thumbnail": "/cards/library/farewell-17-inner-fire-thumb.webp"
+  },
+  {
+    "id": 3017,
+    "title": "Образ 18",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-18-unspoken-threads.webp",
+    "thumbnail": "/cards/library/farewell-18-unspoken-threads-thumb.webp"
+  },
+  {
+    "id": 3018,
+    "title": "Образ 19",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-19-unchosen-road.webp",
+    "thumbnail": "/cards/library/farewell-19-unchosen-road-thumb.webp"
+  },
+  {
+    "id": 3019,
+    "title": "Образ 20",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-20-accusing-shadows.webp",
+    "thumbnail": "/cards/library/farewell-20-accusing-shadows-thumb.webp"
+  },
+  {
+    "id": 3020,
+    "title": "Образ 21",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-21-wind-umbrella.webp",
+    "thumbnail": "/cards/library/farewell-21-wind-umbrella-thumb.webp"
+  },
+  {
+    "id": 3021,
+    "title": "Образ 22",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-22-opposing-hands.webp",
+    "thumbnail": "/cards/library/farewell-22-opposing-hands-thumb.webp"
+  },
+  {
+    "id": 3022,
+    "title": "Образ 23",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-23-unequal-scales.webp",
+    "thumbnail": "/cards/library/farewell-23-unequal-scales-thumb.webp"
+  },
+  {
+    "id": 3023,
+    "title": "Образ 24",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-24-broken-phone-wire.webp",
+    "thumbnail": "/cards/library/farewell-24-broken-phone-wire-thumb.webp"
+  }
+]

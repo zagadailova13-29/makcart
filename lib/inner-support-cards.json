@@ -1,0 +1,212 @@
+[
+  {
+    "id": 2000,
+    "title": "Корни",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-roots.webp",
+    "thumbnail": "/cards/library/inner-support-roots-thumb.webp"
+  },
+  {
+    "id": 2001,
+    "title": "Тихая гавань",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-harbor.webp",
+    "thumbnail": "/cards/library/inner-support-harbor-thumb.webp"
+  },
+  {
+    "id": 2002,
+    "title": "Тёплый дом",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-home.webp",
+    "thumbnail": "/cards/library/inner-support-home-thumb.webp"
+  },
+  {
+    "id": 2003,
+    "title": "Внутренний свет",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-inner-light.webp",
+    "thumbnail": "/cards/library/inner-support-inner-light-thumb.webp"
+  },
+  {
+    "id": 2004,
+    "title": "Пауза",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-pause.webp",
+    "thumbnail": "/cards/library/inner-support-pause-thumb.webp"
+  },
+  {
+    "id": 2005,
+    "title": "Дыхание",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-breath.webp",
+    "thumbnail": "/cards/library/inner-support-breath-thumb.webp"
+  },
+  {
+    "id": 2006,
+    "title": "Свой темп",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-own-pace.webp",
+    "thumbnail": "/cards/library/inner-support-own-pace-thumb.webp"
+  },
+  {
+    "id": 2007,
+    "title": "Поддержка",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-support.webp",
+    "thumbnail": "/cards/library/inner-support-support-thumb.webp"
+  },
+  {
+    "id": 2008,
+    "title": "Тепло",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-warmth.webp",
+    "thumbnail": "/cards/library/inner-support-warmth-thumb.webp"
+  },
+  {
+    "id": 2009,
+    "title": "Источник",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-spring.webp",
+    "thumbnail": "/cards/library/inner-support-spring-thumb.webp"
+  },
+  {
+    "id": 2010,
+    "title": "Мои границы",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-boundaries.webp",
+    "thumbnail": "/cards/library/inner-support-boundaries-thumb.webp"
+  },
+  {
+    "id": 2011,
+    "title": "Маленький шаг",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-small-step.webp",
+    "thumbnail": "/cards/library/inner-support-small-step-thumb.webp"
+  },
+  {
+    "id": 2012,
+    "title": "Достаточно",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-enough.webp",
+    "thumbnail": "/cards/library/inner-support-enough-thumb.webp"
+  },
+  {
+    "id": 2013,
+    "title": "Свет в окне",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-window-light.webp",
+    "thumbnail": "/cards/library/inner-support-window-light-thumb.webp"
+  },
+  {
+    "id": 2014,
+    "title": "Моё пространство",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-own-space.webp",
+    "thumbnail": "/cards/library/inner-support-own-space-thumb.webp"
+  },
+  {
+    "id": 2015,
+    "title": "Возвращение",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-return.webp",
+    "thumbnail": "/cards/library/inner-support-return-thumb.webp"
+  },
+  {
+    "id": 2016,
+    "title": "Вместе",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-together.webp",
+    "thumbnail": "/cards/library/inner-support-together-thumb.webp"
+  },
+  {
+    "id": 2017,
+    "title": "Тишина",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-silence.webp",
+    "thumbnail": "/cards/library/inner-support-silence-thumb.webp"
+  },
+  {
+    "id": 2018,
+    "title": "Гибкость",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-flexibility.webp",
+    "thumbnail": "/cards/library/inner-support-flexibility-thumb.webp"
+  },
+  {
+    "id": 2019,
+    "title": "Мой запас",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-reserves.webp",
+    "thumbnail": "/cards/library/inner-support-reserves-thumb.webp"
+  },
+  {
+    "id": 2020,
+    "title": "Уют",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-comfort.webp",
+    "thumbnail": "/cards/library/inner-support-comfort-thumb.webp"
+  },
+  {
+    "id": 2021,
+    "title": "Равновесие",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-balance.webp",
+    "thumbnail": "/cards/library/inner-support-balance-thumb.webp"
+  },
+  {
+    "id": 2022,
+    "title": "Радость",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-joy.webp",
+    "thumbnail": "/cards/library/inner-support-joy-thumb.webp"
+  },
+  {
+    "id": 2023,
+    "title": "Бережность",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-gentleness.webp",
+    "thumbnail": "/cards/library/inner-support-gentleness-thumb.webp"
+  },
+  {
+    "id": 2024,
+    "title": "Надёжность",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-reliability.webp",
+    "thumbnail": "/cards/library/inner-support-reliability-thumb.webp"
+  },
+  {
+    "id": 2025,
+    "title": "Время созревать",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-ripening.webp",
+    "thumbnail": "/cards/library/inner-support-ripening-thumb.webp"
+  },
+  {
+    "id": 2026,
+    "title": "Можно отпустить",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-release.webp",
+    "thumbnail": "/cards/library/inner-support-release-thumb.webp"
+  },
+  {
+    "id": 2027,
+    "title": "Укрытие",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-shelter.webp",
+    "thumbnail": "/cards/library/inner-support-shelter-thumb.webp"
+  },
+  {
+    "id": 2028,
+    "title": "Мои сокровища",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-treasures.webp",
+    "thumbnail": "/cards/library/inner-support-treasures-thumb.webp"
+  },
+  {
+    "id": 2029,
+    "title": "Новый рост",
+    "theme": "Внутренняя опора",
+    "image": "/cards/library/inner-support-growth.webp",
+    "thumbnail": "/cards/library/inner-support-growth-thumb.webp"
+  }
+]

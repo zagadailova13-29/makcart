@@ -1,0 +1,114 @@
+[
+  {
+    "id": 1001,
+    "slug": "mother",
+    "title": "Мать",
+    "meaning": "Материнство, забота",
+    "filename": "archetypes-mother",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Мать — Материнство, забота. Scene: A mature adult woman in a flowing garnet dress gently shelters a young living sapling in her cupped hands, her face tender and attentive. A luminous walled garden curves around her like an embrace; warm light glows at her heart. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1002,
+    "slug": "father",
+    "title": "Отец",
+    "meaning": "Авторитет, безопасность",
+    "filename": "archetypes-father",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Отец — Авторитет, безопасность. Scene: A mature adult man in a weathered indigo cloak stands calmly beside a massive open stone doorway, one hand resting firmly on the door frame. Behind him a warm sheltered interior, beyond him distant mountains in a storm; protective steadiness without menace. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1003,
+    "slug": "queen",
+    "title": "Королева",
+    "meaning": "Достоинство, самоценность",
+    "filename": "archetypes-queen",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Королева — Достоинство, самоценность. Scene: An adult queen stands upright beside a simple elegant throne on an open terrace, wearing a garnet velvet gown and restrained gold circlet. Her hands rest openly at her waist; she meets the viewer with quiet dignity. No supplicants, no domination. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1004,
+    "slug": "king",
+    "title": "Король",
+    "meaning": "Лидерство, власть",
+    "filename": "archetypes-king",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Король — Лидерство, власть. Scene: An adult king stands on a broad stone balcony overlooking a distant landscape, wearing a deep blue robe and subtle gold crown. One hand rests on a carved railing, the other is open in a considered gesture. His expression conveys the weight of leadership. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1005,
+    "slug": "maiden",
+    "title": "Дева",
+    "meaning": "Открытость, начало пути",
+    "filename": "archetypes-maiden",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Дева — Открытость, начало пути. Scene: A clearly adult woman aged about 27 in a simple flowing ivory and indigo dress stands at the threshold of an ancient garden gate opening onto an unfamiliar sunlit path. A loose ribbon moves in the breeze; her expression holds openness and curious anticipation. Fully clothed. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1006,
+    "slug": "young-man",
+    "title": "Юноша",
+    "meaning": "Взросление, становление",
+    "filename": "archetypes-young-man",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Юноша — Взросление, становление. Scene: A clearly adult man aged about 26 stands between an old stone home and a winding mountain path, holding a plain travel bag. His indigo cloak slips from one shoulder; he looks toward the road with uncertainty and resolve. Fully clothed, realistic mature proportions. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1007,
+    "slug": "witch",
+    "title": "Ведьма",
+    "meaning": "Интуиция, независимость",
+    "filename": "archetypes-witch",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Ведьма — Интуиция, независимость. Scene: An independent mature adult woman with silver-streaked flowing hair stands alone in a moonlit herb garden, in a dark garnet dress. One hand touches a living branch; a bowl of moonlit water reflects stars at her feet. Her gaze is clear, intuitive and self-possessed. No pointed hat or cartoon motifs. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1008,
+    "slug": "sorcerer",
+    "title": "Колдун",
+    "meaning": "Влияние, скрытая сила",
+    "filename": "archetypes-sorcerer",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Колдун — Влияние, скрытая сила. Scene: An adult man in a plain deep indigo robe stands quietly in an ancient dim vaulted chamber. His open hands hover above a shallow still-water bowl reflecting an unexpectedly vast star field; candlelight reveals a composed enigmatic face. Subtle hidden power rather than theatrical spectacle. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1009,
+    "slug": "muse",
+    "title": "Муза",
+    "meaning": "Вдохновение, чувственность",
+    "filename": "archetypes-muse",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Муза — Вдохновение, чувственность. Scene: A clearly adult woman in a flowing opaque garnet silk dress stands beside an unfinished painting in a luminous studio. Her body follows the gentle movement of fabric and warm air, one hand lightly touching her collarbone, the other releasing a gold ribbon into the light. Sensuous artistic presence, fully clothed, no nudity. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1010,
+    "slug": "hermit",
+    "title": "Отшельник",
+    "meaning": "Уединение, самопознание",
+    "filename": "archetypes-hermit",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Отшельник — Уединение, самопознание. Scene: An older adult person wrapped in an indigo cloak sits alone by the open doorway of a small stone house high in the mountains. A warm lantern and a still bowl of water nearby; the face looks thoughtfully into the quiet distance. Spacious solitude, not imprisonment. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1011,
+    "slug": "victim",
+    "title": "Жертва",
+    "meaning": "Бессилие, уязвимость",
+    "filename": "archetypes-victim",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Жертва — Бессилие, уязвимость. Scene: A clearly adult person in a simple blue robe sits low on the floor of a vast stone room, shoulders drawn inward, hands open and empty. An enormous soft shadow falls nearby; a narrow open doorway lets in warm daylight. Emotionally nuanced vulnerability and powerlessness, no injuries, no assault, no restraints. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1012,
+    "slug": "rescuer",
+    "title": "Спасатель",
+    "meaning": "Чрезмерная ответственность за других",
+    "filename": "archetypes-rescuer",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Спасатель — Чрезмерная ответственность за других. Scene: A clearly adult person in an indigo cloak tries to carry several glowing lanterns while holding a heavy curved wooden beam above two other fully grown adults. Their own small lantern rests unlit at their feet. Show visible strain and care, the tension of carrying too much for others, no physical danger. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1013,
+    "slug": "persecutor",
+    "title": "Преследователь",
+    "meaning": "Давление, агрессия",
+    "filename": "archetypes-persecutor",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Преследователь — Давление, агрессия. Scene: A clearly adult imposing figure in a structured garnet coat leans forward across a large stone table, one hand firmly pressed flat on its surface. Their enlarged shadow fills the wall; an empty chair is pushed back on the other side. Psychological pressure and anger conveyed through posture and space, no weapons, no violence. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  },
+  {
+    "id": 1014,
+    "slug": "controller",
+    "title": "Контролёр",
+    "meaning": "Контроль, страх неопределённости",
+    "filename": "archetypes-controller",
+    "prompt": "Use case: illustration-story. Create ONE original portrait metaphorical association card illustration, ratio 7:10, full bleed. Card theme: Контролёр — Контроль, страх неопределённости. Scene: A clearly adult person in a meticulously arranged indigo coat sits at a table carefully straightening a complex web of thin golden threads tied to small wooden objects. Beyond an open window wild branches move freely in the wind. Tense hands, composed face, the fear behind the wish to control uncertainty. Visual style: richly textured mythic oil painting with delicate etched ink linework, deep ultramarine, garnet and antique gold accents, expressive realistic adult anatomy, luminous atmospheric depth, intricate painterly detail, as a coherent deck matching a lantern-bearing adult traveler beneath a starry sky. Open-ended psychological image rather than a diagnosis or fixed explanation. Composition: clear emotional focal point, whole meaningful scene inside frame. No text at all; the card name will be added in the website UI. No lettering, numbers, labels, frame, tarot layout, logo or watermark."
+  }
+]

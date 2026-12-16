@@ -1,0 +1,422 @@
+[
+  {
+    "id": 1000,
+    "title": "Искатель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-01.webp",
+    "thumbnail": "/cards/library/archetypes-01-thumb.webp"
+  },
+  {
+    "id": 1001,
+    "title": "Мать",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-mother.webp",
+    "thumbnail": "/cards/library/archetypes-mother-thumb.webp"
+  },
+  {
+    "id": 1002,
+    "title": "Отец",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-father.webp",
+    "thumbnail": "/cards/library/archetypes-father-thumb.webp"
+  },
+  {
+    "id": 1003,
+    "title": "Королева",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-queen.webp",
+    "thumbnail": "/cards/library/archetypes-queen-thumb.webp"
+  },
+  {
+    "id": 1004,
+    "title": "Король",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-king.webp",
+    "thumbnail": "/cards/library/archetypes-king-thumb.webp"
+  },
+  {
+    "id": 1005,
+    "title": "Дева",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-maiden.webp",
+    "thumbnail": "/cards/library/archetypes-maiden-thumb.webp"
+  },
+  {
+    "id": 1006,
+    "title": "Юноша",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-young-man.webp",
+    "thumbnail": "/cards/library/archetypes-young-man-thumb.webp"
+  },
+  {
+    "id": 1007,
+    "title": "Ведьма",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-witch.webp",
+    "thumbnail": "/cards/library/archetypes-witch-thumb.webp"
+  },
+  {
+    "id": 1008,
+    "title": "Колдун",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-sorcerer.webp",
+    "thumbnail": "/cards/library/archetypes-sorcerer-thumb.webp"
+  },
+  {
+    "id": 1009,
+    "title": "Муза",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-muse.webp",
+    "thumbnail": "/cards/library/archetypes-muse-thumb.webp"
+  },
+  {
+    "id": 1010,
+    "title": "Отшельник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-hermit.webp",
+    "thumbnail": "/cards/library/archetypes-hermit-thumb.webp"
+  },
+  {
+    "id": 1011,
+    "title": "Жертва",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-victim.webp",
+    "thumbnail": "/cards/library/archetypes-victim-thumb.webp"
+  },
+  {
+    "id": 1012,
+    "title": "Спасатель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-rescuer.webp",
+    "thumbnail": "/cards/library/archetypes-rescuer-thumb.webp"
+  },
+  {
+    "id": 1013,
+    "title": "Преследователь",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-persecutor.webp",
+    "thumbnail": "/cards/library/archetypes-persecutor-thumb.webp"
+  },
+  {
+    "id": 1014,
+    "title": "Контролёр",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-controller.webp",
+    "thumbnail": "/cards/library/archetypes-controller-thumb.webp"
+  },
+  {
+    "id": 1100,
+    "title": "Внутренний критик",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-inner-critic.webp",
+    "thumbnail": "/cards/library/archetypes-inner-critic-thumb.webp"
+  },
+  {
+    "id": 1101,
+    "title": "Перфекционист",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-perfectionist.webp",
+    "thumbnail": "/cards/library/archetypes-perfectionist-thumb.webp"
+  },
+  {
+    "id": 1102,
+    "title": "Разрушитель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-destroyer.webp",
+    "thumbnail": "/cards/library/archetypes-destroyer-thumb.webp"
+  },
+  {
+    "id": 1103,
+    "title": "Манипулятор",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-manipulator.webp",
+    "thumbnail": "/cards/library/archetypes-manipulator-thumb.webp"
+  },
+  {
+    "id": 1104,
+    "title": "Раб",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-slave.webp",
+    "thumbnail": "/cards/library/archetypes-slave-thumb.webp"
+  },
+  {
+    "id": 1105,
+    "title": "Изгой",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-outcast.webp",
+    "thumbnail": "/cards/library/archetypes-outcast-thumb.webp"
+  },
+  {
+    "id": 1106,
+    "title": "Соблазнитель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-seducer.webp",
+    "thumbnail": "/cards/library/archetypes-seducer-thumb.webp"
+  },
+  {
+    "id": 1107,
+    "title": "Возлюбленный",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-beloved.webp",
+    "thumbnail": "/cards/library/archetypes-beloved-thumb.webp"
+  },
+  {
+    "id": 1108,
+    "title": "Верный спутник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-faithful-companion.webp",
+    "thumbnail": "/cards/library/archetypes-faithful-companion-thumb.webp"
+  },
+  {
+    "id": 1109,
+    "title": "Друг",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-friend.webp",
+    "thumbnail": "/cards/library/archetypes-friend-thumb.webp"
+  },
+  {
+    "id": 1110,
+    "title": "Незнакомец",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-stranger.webp",
+    "thumbnail": "/cards/library/archetypes-stranger-thumb.webp"
+  },
+  {
+    "id": 1111,
+    "title": "Соперник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-rival.webp",
+    "thumbnail": "/cards/library/archetypes-rival-thumb.webp"
+  },
+  {
+    "id": 1112,
+    "title": "Угодник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-pleaser.webp",
+    "thumbnail": "/cards/library/archetypes-pleaser-thumb.webp"
+  },
+  {
+    "id": 1113,
+    "title": "Защитник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-protector.webp",
+    "thumbnail": "/cards/library/archetypes-protector-thumb.webp"
+  },
+  {
+    "id": 1114,
+    "title": "Затворник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-recluse.webp",
+    "thumbnail": "/cards/library/archetypes-recluse-thumb.webp"
+  },
+  {
+    "id": 1115,
+    "title": "Свободный дух",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-free-spirit.webp",
+    "thumbnail": "/cards/library/archetypes-free-spirit-thumb.webp"
+  },
+  {
+    "id": 1116,
+    "title": "Целитель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-healer.webp",
+    "thumbnail": "/cards/library/archetypes-healer-thumb.webp"
+  },
+  {
+    "id": 1117,
+    "title": "Наставник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-mentor.webp",
+    "thumbnail": "/cards/library/archetypes-mentor-thumb.webp"
+  },
+  {
+    "id": 1118,
+    "title": "Феникс",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-phoenix.webp",
+    "thumbnail": "/cards/library/archetypes-phoenix-thumb.webp"
+  },
+  {
+    "id": 1119,
+    "title": "Алхимик",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-alchemist.webp",
+    "thumbnail": "/cards/library/archetypes-alchemist-thumb.webp"
+  },
+  {
+    "id": 1120,
+    "title": "Хранитель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-keeper.webp",
+    "thumbnail": "/cards/library/archetypes-keeper-thumb.webp"
+  },
+  {
+    "id": 1121,
+    "title": "Странник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-wanderer.webp",
+    "thumbnail": "/cards/library/archetypes-wanderer-thumb.webp"
+  },
+  {
+    "id": 1122,
+    "title": "Мечтатель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-dreamer.webp",
+    "thumbnail": "/cards/library/archetypes-dreamer-thumb.webp"
+  },
+  {
+    "id": 1123,
+    "title": "Наблюдатель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-observer.webp",
+    "thumbnail": "/cards/library/archetypes-observer-thumb.webp"
+  },
+  {
+    "id": 1124,
+    "title": "Освободитель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-liberator.webp",
+    "thumbnail": "/cards/library/archetypes-liberator-thumb.webp"
+  },
+  {
+    "id": 1125,
+    "title": "Созерцатель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-contemplator.webp",
+    "thumbnail": "/cards/library/archetypes-contemplator-thumb.webp"
+  },
+  {
+    "id": 1200,
+    "title": "Невинный",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-innocent.webp",
+    "thumbnail": "/cards/library/archetypes-innocent-thumb.webp"
+  },
+  {
+    "id": 1201,
+    "title": "Сирота",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-orphan.webp",
+    "thumbnail": "/cards/library/archetypes-orphan-thumb.webp"
+  },
+  {
+    "id": 1202,
+    "title": "Воин",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-warrior.webp",
+    "thumbnail": "/cards/library/archetypes-warrior-thumb.webp"
+  },
+  {
+    "id": 1203,
+    "title": "Опекун",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-caregiver.webp",
+    "thumbnail": "/cards/library/archetypes-caregiver-thumb.webp"
+  },
+  {
+    "id": 1204,
+    "title": "Любовник",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-lover.webp",
+    "thumbnail": "/cards/library/archetypes-lover-thumb.webp"
+  },
+  {
+    "id": 1205,
+    "title": "Бунтарь",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-rebel.webp",
+    "thumbnail": "/cards/library/archetypes-rebel-thumb.webp"
+  },
+  {
+    "id": 1206,
+    "title": "Творец",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-creator.webp",
+    "thumbnail": "/cards/library/archetypes-creator-thumb.webp"
+  },
+  {
+    "id": 1207,
+    "title": "Правитель",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-ruler.webp",
+    "thumbnail": "/cards/library/archetypes-ruler-thumb.webp"
+  },
+  {
+    "id": 1208,
+    "title": "Маг",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-magician.webp",
+    "thumbnail": "/cards/library/archetypes-magician-thumb.webp"
+  },
+  {
+    "id": 1209,
+    "title": "Мудрец",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-sage.webp",
+    "thumbnail": "/cards/library/archetypes-sage-thumb.webp"
+  },
+  {
+    "id": 1210,
+    "title": "Шут",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-fool.webp",
+    "thumbnail": "/cards/library/archetypes-fool-thumb.webp"
+  },
+  {
+    "id": 1211,
+    "title": "Персона",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-persona.webp",
+    "thumbnail": "/cards/library/archetypes-persona-thumb.webp"
+  },
+  {
+    "id": 1212,
+    "title": "Тень",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-shadow.webp",
+    "thumbnail": "/cards/library/archetypes-shadow-thumb.webp"
+  },
+  {
+    "id": 1213,
+    "title": "Самость",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-self.webp",
+    "thumbnail": "/cards/library/archetypes-self-thumb.webp"
+  },
+  {
+    "id": 1214,
+    "title": "Анима",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-anima.webp",
+    "thumbnail": "/cards/library/archetypes-anima-thumb.webp"
+  },
+  {
+    "id": 1215,
+    "title": "Анимус",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-animus.webp",
+    "thumbnail": "/cards/library/archetypes-animus-thumb.webp"
+  },
+  {
+    "id": 1216,
+    "title": "Великая Мать",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-great-mother.webp",
+    "thumbnail": "/cards/library/archetypes-great-mother-thumb.webp"
+  },
+  {
+    "id": 1217,
+    "title": "Внутренний ребёнок",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-inner-child.webp",
+    "thumbnail": "/cards/library/archetypes-inner-child-thumb.webp"
+  },
+  {
+    "id": 1218,
+    "title": "Трикстер",
+    "theme": "Архетипические карты",
+    "image": "/cards/library/archetypes-trickster.webp",
+    "thumbnail": "/cards/library/archetypes-trickster-thumb.webp"
+  }
+]
