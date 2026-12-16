@@ -40,5 +40,47 @@
     "theme": "Между нами",
     "image": "/cards/library/intimacy-06.webp",
     "thumbnail": "/cards/library/intimacy-06-thumb.webp"
+  },
+  {
+    "id": 4006,
+    "title": "Образ 7",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-07.webp",
+    "thumbnail": "/cards/library/intimacy-07-thumb.webp"
+  },
+  {
+    "id": 4007,
+    "title": "Образ 8",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-08.webp",
+    "thumbnail": "/cards/library/intimacy-08-thumb.webp"
+  },
+  {
+    "id": 4008,
+    "title": "Образ 9",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-09.webp",
+    "thumbnail": "/cards/library/intimacy-09-thumb.webp"
+  },
+  {
+    "id": 4009,
+    "title": "Образ 10",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-10.webp",
+    "thumbnail": "/cards/library/intimacy-10-thumb.webp"
+  },
+  {
+    "id": 4010,
+    "title": "Образ 11",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-11.webp",
+    "thumbnail": "/cards/library/intimacy-11-thumb.webp"
+  },
+  {
+    "id": 4011,
+    "title": "Образ 12",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-12.webp",
+    "thumbnail": "/cards/library/intimacy-12-thumb.webp"
   }
 ]
