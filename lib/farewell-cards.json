@@ -420,10 +420,31 @@
     "thumbnail": "/cards/library/farewell-60-joy-and-memories-thumb.webp"
   },
   {
-    "id": 3061,
+    "id": 3060,
     "title": "Образ 61",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-61-new-mountain-path.webp",
+    "thumbnail": "/cards/library/farewell-61-new-mountain-path-thumb.webp"
+  },
+  {
+    "id": 3061,
+    "title": "Образ 62",
     "theme": "Проститься, чтобы жить",
     "image": "/cards/library/farewell-62-returning-colors.webp",
     "thumbnail": "/cards/library/farewell-62-returning-colors-thumb.webp"
+  },
+  {
+    "id": 3062,
+    "title": "Образ 63",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-63-planting-life.webp",
+    "thumbnail": "/cards/library/farewell-63-planting-life-thumb.webp"
+  },
+  {
+    "id": 3063,
+    "title": "Образ 64",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-64-new-book-chapter.webp",
+    "thumbnail": "/cards/library/farewell-64-new-book-chapter-thumb.webp"
   }
 ]
