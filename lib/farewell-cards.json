@@ -369,5 +369,61 @@
     "theme": "Проститься, чтобы жить",
     "image": "/cards/library/farewell-53-snail-own-pace.webp",
     "thumbnail": "/cards/library/farewell-53-snail-own-pace-thumb.webp"
+  },
+  {
+    "id": 3053,
+    "title": "Образ 54",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-54-bridge-between.webp",
+    "thumbnail": "/cards/library/farewell-54-bridge-between-thumb.webp"
+  },
+  {
+    "id": 3054,
+    "title": "Образ 55",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-55-open-shackles.webp",
+    "thumbnail": "/cards/library/farewell-55-open-shackles-thumb.webp"
+  },
+  {
+    "id": 3055,
+    "title": "Образ 56",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-56-new-space.webp",
+    "thumbnail": "/cards/library/farewell-56-new-space-thumb.webp"
+  },
+  {
+    "id": 3056,
+    "title": "Образ 57",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-57-life-sprout.webp",
+    "thumbnail": "/cards/library/farewell-57-life-sprout-thumb.webp"
+  },
+  {
+    "id": 3057,
+    "title": "Образ 58",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-58-first-step-water.webp",
+    "thumbnail": "/cards/library/farewell-58-first-step-water-thumb.webp"
+  },
+  {
+    "id": 3058,
+    "title": "Образ 59",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-59-lighthouse-guide.webp",
+    "thumbnail": "/cards/library/farewell-59-lighthouse-guide-thumb.webp"
+  },
+  {
+    "id": 3059,
+    "title": "Образ 60",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-60-joy-and-memories.webp",
+    "thumbnail": "/cards/library/farewell-60-joy-and-memories-thumb.webp"
+  },
+  {
+    "id": 3061,
+    "title": "Образ 61",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-62-returning-colors.webp",
+    "thumbnail": "/cards/library/farewell-62-returning-colors-thumb.webp"
   }
 ]
