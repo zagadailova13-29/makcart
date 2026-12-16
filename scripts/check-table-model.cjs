@@ -32,5 +32,8 @@ let full=applyTableAction(createTable('farewell'),{action:'all',faceUp:true});
 assert.equal(full.table.length,64);
 assert.equal(new Set(full.table.map(c=>`${c.x},${c.y}`)).size,64);
 assert.ok(full.table.every(c=>c.x<800&&c.y<10000));
+const wide=applyTableAction(createTable('lotus'),{action:'all',faceUp:true,layoutWidth:1280});
+assert.deepEqual(wide.table.slice(0,6).map(c=>[c.x,c.y]),[[35,60],[285,60],[535,60],[785,60],[1035,60],[35,390]]);
+assert.ok(wide.table.every(c=>c.x+154+45<=1280));
 if(previous)require.extensions['.ts']=previous;else delete require.extensions['.ts'];
 console.log('Table checks passed: ordered placement, shared controls, hidden faces, clear permissions and 64-card layout.');

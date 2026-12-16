@@ -40,7 +40,7 @@ export default function TablePage(){
  const mounted=useRef(false),epoch=useRef(0),controllers=useRef(new Set<AbortController>()),queue=useRef(Promise.resolve()),moveBusy=useRef(false),lastMove=useRef(0),centerOnZoom=useRef<{x:number;y:number}|null>(null),initializedStage=useRef(false);
  const current:RoomState|null=access?room:demo?{...publicTable(demo),id:'demo',version:0,role:'host',closed:false,expiresAt:0}:null;
  const currentRef=useRef(current);currentRef.current=current;
- const worldWidth=Math.max(800,...(current?.table.map(c=>c.x+CARD_WIDTH*(c.size??1)+45)??[]));
+ const worldWidth=Math.max(800,stageWidth/(Math.min(1,stageWidth/800)*zoom),...(current?.table.map(c=>c.x+CARD_WIDTH*(c.size??1)+45)??[]));
  const baseScale=Math.min(1,stageWidth/800);
  const scale=baseScale*zoom;const scaleRef=useRef(scale);scaleRef.current=scale;
  const worldHeight=Math.max(stageHeight/scale,...(current?.table.map(c=>c.y+CARD_HEIGHT*(c.size??1)+70)??[350]));
@@ -87,6 +87,7 @@ export default function TablePage(){
  useEffect(()=>{const el=stripRef.current;if(!el)return;const wheel=(e:WheelEvent)=>{if(e.ctrlKey||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;if(el.scrollWidth>el.clientWidth){e.preventDefault();el.scrollLeft+=e.deltaY;}};el.addEventListener('wheel',wheel,{passive:false});return()=>el.removeEventListener('wheel',wheel);},[Boolean(current),collapsed]);
 
  const perform=useCallback((action:RoomAction):Promise<void>=>{
+  if(action.action==='place'||action.action==='draw'||action.action==='all')action={...action,layoutWidth:stageRef.current?stageRef.current.clientWidth/scaleRef.current:800};
   const target=accessRef.current;
   if(!target){try{if(!demoRef.current)return Promise.resolve();const next=applyTableAction(demoRef.current,action);demoRef.current=next;setDemo(next);setMessage('');}catch(error){setMessage(error instanceof Error?error.message:'Действие недоступно.');}return Promise.resolve();}
   const operationEpoch=epoch.current,opId=crypto.randomUUID();setPendingOps(n=>n+1);
