@@ -222,5 +222,96 @@
     "theme": "Проститься, чтобы жить",
     "image": "/cards/library/farewell-32-uncertainty.webp",
     "thumbnail": "/cards/library/farewell-32-uncertainty-thumb.webp"
+  },
+  {
+    "id": 3032,
+    "title": "Образ 33",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-33-memory-box.webp",
+    "thumbnail": "/cards/library/farewell-33-memory-box-thumb.webp"
+  },
+  {
+    "id": 3033,
+    "title": "Образ 34",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-34-fading-touch.webp",
+    "thumbnail": "/cards/library/farewell-34-fading-touch-thumb.webp"
+  },
+  {
+    "id": 3034,
+    "title": "Образ 35",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-35-familiar-scent.webp",
+    "thumbnail": "/cards/library/farewell-35-familiar-scent-thumb.webp"
+  },
+  {
+    "id": 3035,
+    "title": "Образ 36",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-36-unfinished-letter.webp",
+    "thumbnail": "/cards/library/farewell-36-unfinished-letter-thumb.webp"
+  },
+  {
+    "id": 3036,
+    "title": "Образ 37",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-37-memory-light.webp",
+    "thumbnail": "/cards/library/farewell-37-memory-light-thumb.webp"
+  },
+  {
+    "id": 3037,
+    "title": "Образ 38",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-38-meeting-bench.webp",
+    "thumbnail": "/cards/library/farewell-38-meeting-bench-thumb.webp"
+  },
+  {
+    "id": 3038,
+    "title": "Образ 39",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-39-remaining-tree.webp",
+    "thumbnail": "/cards/library/farewell-39-remaining-tree-thumb.webp"
+  },
+  {
+    "id": 3039,
+    "title": "Образ 40",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-40-paper-boat-goodbye.webp",
+    "thumbnail": "/cards/library/farewell-40-paper-boat-goodbye-thumb.webp"
+  },
+  {
+    "id": 3040,
+    "title": "Образ 41",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-41-support-crossing.webp",
+    "thumbnail": "/cards/library/farewell-41-support-crossing-thumb.webp"
+  },
+  {
+    "id": 3041,
+    "title": "Образ 42",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-42-safe-house.webp",
+    "thumbnail": "/cards/library/farewell-42-safe-house-thumb.webp"
+  },
+  {
+    "id": 3042,
+    "title": "Образ 43",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-43-warmth-pet.webp",
+    "thumbnail": "/cards/library/farewell-43-warmth-pet-thumb.webp"
+  },
+  {
+    "id": 3043,
+    "title": "Образ 44",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-44-beside-you.webp",
+    "thumbnail": "/cards/library/farewell-44-beside-you-thumb.webp"
+  },
+  {
+    "id": 3044,
+    "title": "Образ 45",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-45-helping-hand.webp",
+    "thumbnail": "/cards/library/farewell-45-helping-hand-thumb.webp"
   }
 ]
