@@ -313,5 +313,26 @@
     "theme": "Проститься, чтобы жить",
     "image": "/cards/library/farewell-45-helping-hand.webp",
     "thumbnail": "/cards/library/farewell-45-helping-hand-thumb.webp"
+  },
+  {
+    "id": 3045,
+    "title": "Образ 46",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-46-care-for-pot.webp",
+    "thumbnail": "/cards/library/farewell-46-care-for-pot-thumb.webp"
+  },
+  {
+    "id": 3046,
+    "title": "Образ 47",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-47-sheltered-sprout.webp",
+    "thumbnail": "/cards/library/farewell-47-sheltered-sprout-thumb.webp"
+  },
+  {
+    "id": 3047,
+    "title": "Образ 48",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-48-hammock-rest.webp",
+    "thumbnail": "/cards/library/farewell-48-hammock-rest-thumb.webp"
   }
 ]
