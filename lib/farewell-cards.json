@@ -166,5 +166,33 @@
     "theme": "Проститься, чтобы жить",
     "image": "/cards/library/farewell-24-broken-phone-wire.webp",
     "thumbnail": "/cards/library/farewell-24-broken-phone-wire-thumb.webp"
+  },
+  {
+    "id": 3024,
+    "title": "Образ 25",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-25-unfulfilled-dream.webp",
+    "thumbnail": "/cards/library/farewell-25-unfulfilled-dream-thumb.webp"
+  },
+  {
+    "id": 3025,
+    "title": "Образ 26",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-26-who-am-i.webp",
+    "thumbnail": "/cards/library/farewell-26-who-am-i-thumb.webp"
+  },
+  {
+    "id": 3026,
+    "title": "Образ 27",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-27-open-cage.webp",
+    "thumbnail": "/cards/library/farewell-27-open-cage-thumb.webp"
+  },
+  {
+    "id": 3027,
+    "title": "Образ 28",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-28-lost-home.webp",
+    "thumbnail": "/cards/library/farewell-28-lost-home-thumb.webp"
   }
 ]

@@ -5,8 +5,8 @@ const require=createRequire(import.meta.url);
 const sharpPackage=readdirSync('node_modules/.pnpm').find(name=>name.startsWith('sharp@'));
 const sharp=require(`${process.cwd()}/node_modules/.pnpm/${sharpPackage}/node_modules/sharp`);
 const {images,sentences}=JSON.parse(readFileSync('design/farewell-prompts.json','utf8'));
-assert.equal(images.length,24);assert.equal(sentences.length,0);
-assert.equal(new Set([...images,...sentences].map(c=>c.id)).size,24);
+assert.equal(images.length,28);assert.equal(sentences.length,0);
+assert.equal(new Set([...images,...sentences].map(c=>c.id)).size,28);
 const missing=images.filter(c=>!existsSync(`artwork/farewell/${c.filename}.png`));
 assert.equal(missing.length,0,`Missing images: ${missing.map(c=>c.filename).join(', ')}`);
 mkdirSync('public/cards/library',{recursive:true});
@@ -18,4 +18,4 @@ for(const [index,card] of images.entries()){
  cards.push({id:card.id,title:`Образ ${index+1}`,theme:'Проститься, чтобы жить',image,thumbnail});
 }
 writeFileSync('lib/farewell-cards.json',JSON.stringify(cards,null,2)+'\n');
-console.log(JSON.stringify({illustrations:24,total:cards.length}));
+console.log(JSON.stringify({illustrations:28,total:cards.length}));
