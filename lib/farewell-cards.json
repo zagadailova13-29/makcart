@@ -194,5 +194,33 @@
     "theme": "Проститься, чтобы жить",
     "image": "/cards/library/farewell-28-lost-home.webp",
     "thumbnail": "/cards/library/farewell-28-lost-home-thumb.webp"
+  },
+  {
+    "id": 3028,
+    "title": "Образ 29",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-29-former-body.webp",
+    "thumbnail": "/cards/library/farewell-29-former-body-thumb.webp"
+  },
+  {
+    "id": 3029,
+    "title": "Образ 30",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-30-unbuilt-future.webp",
+    "thumbnail": "/cards/library/farewell-30-unbuilt-future-thumb.webp"
+  },
+  {
+    "id": 3030,
+    "title": "Образ 31",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-31-previous-life.webp",
+    "thumbnail": "/cards/library/farewell-31-previous-life-thumb.webp"
+  },
+  {
+    "id": 3031,
+    "title": "Образ 32",
+    "theme": "Проститься, чтобы жить",
+    "image": "/cards/library/farewell-32-uncertainty.webp",
+    "thumbnail": "/cards/library/farewell-32-uncertainty-thumb.webp"
   }
 ]
