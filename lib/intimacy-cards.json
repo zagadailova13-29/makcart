@@ -168,24 +168,31 @@
     "thumbnail": "/cards/library/intimacy-24-thumb.webp"
   },
   {
-    "id": 4024,
-    "title": "Образ 25",
-    "theme": "Между нами",
-    "image": "/cards/library/intimacy-25.webp",
-    "thumbnail": "/cards/library/intimacy-25-thumb.webp"
-  },
-  {
     "id": 4025,
-    "title": "Образ 26",
+    "title": "Образ 25",
     "theme": "Между нами",
     "image": "/cards/library/intimacy-26.webp",
     "thumbnail": "/cards/library/intimacy-26-thumb.webp"
   },
   {
     "id": 4026,
-    "title": "Образ 27",
+    "title": "Образ 26",
     "theme": "Между нами",
     "image": "/cards/library/intimacy-27.webp",
     "thumbnail": "/cards/library/intimacy-27-thumb.webp"
+  },
+  {
+    "id": 4027,
+    "title": "Образ 27",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-28.webp",
+    "thumbnail": "/cards/library/intimacy-28-thumb.webp"
+  },
+  {
+    "id": 4028,
+    "title": "Образ 28",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-29.webp",
+    "thumbnail": "/cards/library/intimacy-29-thumb.webp"
   }
 ]

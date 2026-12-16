@@ -33,7 +33,7 @@ export function applyTableAction(source:StoredTable,action:RoomAction,role:'host
   if(action.action==='move')Object.assign(c,point(action.x,action.y),{z:Math.max(0,...s.table.map(c=>c.z))+1});
   if(action.action==='face'){if(typeof action.faceUp!=='boolean')throw new TableError('Укажите сторону карты.');c.faceUp=action.faceUp;}
   if(action.action==='rotate')c.rotation=((c.rotation??0)+90)%360;
-  if(action.action==='size'){if(![1,1.2].includes(action.value))throw new TableError('Неизвестный размер карты.');c.size=action.value;}
+  if(action.action==='size'){if(typeof action.value!=='number'||!Number.isFinite(action.value)||action.value<.5||action.value>3)throw new TableError('Неизвестный размер карты.');c.size=Math.round(action.value*100)/100;}
   if(action.action==='return'){s.table=s.table.filter(c=>c.uid!==action.uid);s.order.push(action.uid);}
  }else if(action.action==='mode'){if(!['open','closed'].includes(action.mode))throw new TableError('Неизвестный режим колоды.');s.mode=action.mode;
  }else if(action.action==='numbering'){if(typeof action.value!=='boolean')throw new TableError('Неизвестная нумерация.');s.showNumbers=action.value;

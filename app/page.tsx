@@ -3,6 +3,7 @@ import {useCallback,useEffect,useLayoutEffect,useRef,useState,type PointerEvent 
 import {Copy,UsersRound,LogOut,Maximize,Minimize,Shuffle,Eye,EyeOff,Hash,Dices,Layers,Trash2,ChevronUp,ChevronDown,RotateCw,ZoomIn,Undo2,X,Check,Wifi,WifiOff,LayoutGrid,Info,LoaderCircle,Scaling} from 'lucide-react';
 import {DECKS,getDeck,SPREADS,type DeckId} from '@/lib/deck';
 import {createTable,publicTable,applyTableAction,TABLE_WIDTH,TABLE_HEIGHT,CARD_WIDTH,CARD_HEIGHT,type StoredTable} from '@/lib/table-model';
+import {resizeFromPointer} from '@/lib/card-resize';
 import type {RoomState,RoomAction,PlacedCard} from '@/lib/contracts';
 
 type Access={id:string;token:string};
@@ -33,12 +34,14 @@ export default function TablePage(){
  const [stageWidth,setStageWidth]=useState(800),[stageHeight,setStageHeight]=useState(350);
  const [zoom,setZoom]=useState(1),[mobile,setMobile]=useState(false),[fullscreen,setFullscreen]=useState(false),[drag,setDrag]=useState<Drag|null>(null);
  const stageRef=useRef<HTMLDivElement>(null),stripRef=useRef<HTMLDivElement>(null),dragRef=useRef<Drag|null>(null),pointerType=useRef('mouse'),ignoreClick=useRef(false);
+ const [resizing,setResizing]=useState<{uid:string;size:number}|null>(null);
+ const resizeRef=useRef<{uid:string;startX:number;startY:number;startSize:number;size:number;scale:number;maxSize:number;lastSent:number;busy:boolean;epoch:number}|null>(null);
  const terminal=useRef(false);
  const mounted=useRef(false),epoch=useRef(0),controllers=useRef(new Set<AbortController>()),queue=useRef(Promise.resolve()),moveBusy=useRef(false),lastMove=useRef(0),centerOnZoom=useRef<{x:number;y:number}|null>(null),initializedStage=useRef(false);
  const current:RoomState|null=access?room:demo?{...publicTable(demo),id:'demo',version:0,role:'host',closed:false,expiresAt:0}:null;
  const currentRef=useRef(current);currentRef.current=current;
  const worldWidth=Math.max(800,...(current?.table.map(c=>c.x+CARD_WIDTH*(c.size??1)+45)??[]));
- const baseScale=Math.min(1,stageWidth/worldWidth);
+ const baseScale=Math.min(1,stageWidth/800);
  const scale=baseScale*zoom;const scaleRef=useRef(scale);scaleRef.current=scale;
  const worldHeight=Math.max(stageHeight/scale,...(current?.table.map(c=>c.y+CARD_HEIGHT*(c.size??1)+70)??[350]));
  const host=!access||room?.role==='host',ended=connection==='ended'||Boolean(room?.closed),usable=Boolean(current)&&!ended&&!creating;
@@ -65,7 +68,7 @@ export default function TablePage(){
  },[accept,api]);
  useEffect(()=>{
   mounted.current=true;const d=createTable();demoRef.current=d;setDemo(d);
-  const read=()=>{terminal.current=false;epoch.current++;controllers.current.forEach(c=>c.abort());roomRef.current=null;setRoom(null);setSelected(null);setPendingCard(null);setFocus(null);setSharing(false);initializedStage.current=false;
+  const read=()=>{terminal.current=false;epoch.current++;controllers.current.forEach(c=>c.abort());roomRef.current=null;setRoom(null);setSelected(null);setPendingCard(null);setFocus(null);setSharing(false);resizeRef.current=null;setResizing(null);initializedStage.current=false;
    const p=new URLSearchParams(location.hash.slice(1)),id=p.get('room'),incoming=p.get('key');
    if(!id){accessRef.current=null;setAccess(null);setConnection('demo');setMessage('');return;}
    if(incoming&&save(`room-guest-${id}`,incoming)){p.delete('key');history.replaceState(null,'',`${location.pathname}${location.search}#${p}`);}
@@ -126,6 +129,27 @@ export default function TablePage(){
  const endDrag=(event:RPointer<HTMLButtonElement>)=>{const d=dragRef.current;dragRef.current=null;if(!d)return;if(d.moving){ignoreClick.current=true;const p=locationOnTable(event.clientX,event.clientY,d.offsetX,d.offsetY);if(p){if(d.source==='deck')void perform({action:'place',uid:d.uid,...p,faceUp:currentRef.current?.mode==='open'}).then(()=>setSelected(d.uid));else void perform({action:'move',uid:d.uid,...p});setSelected(d.uid);setPendingCard(null);}setDrag(null);window.setTimeout(()=>{ignoreClick.current=false;},0);}try{event.currentTarget.releasePointerCapture(event.pointerId);}catch{}};
  const cardClick=(uid:string,source:'deck'|'table',keyboard=false)=>{if(ignoreClick.current||!usable)return;if(source==='table'){setSelected(uid);setPendingCard(null);}else{void perform({action:'place',uid,faceUp:current?.mode==='open'}).then(()=>setSelected(uid));}};
  const placePending=(e:React.MouseEvent<HTMLDivElement>)=>{if(!pendingCard||!usable||(e.target as Element).closest('button'))return;const p=locationOnTable(e.clientX,e.clientY);if(p){const uid=pendingCard;setPendingCard(null);setSelected(uid);void perform({action:'place',uid,...p,faceUp:current?.mode==='open'}).then(()=>setSelected(uid));}};
+ const beginResize=(e:RPointer<HTMLButtonElement>,card:PlacedCard)=>{
+  if(!usable||e.button!==0)return;e.preventDefault();e.stopPropagation();
+  const maxSize=Math.max(.5,Math.min(3,(worldWidth-card.x-24)/CARD_WIDTH));
+  resizeRef.current={uid:card.uid,startX:e.clientX,startY:e.clientY,startSize:card.size??1,size:card.size??1,scale:scaleRef.current,maxSize,lastSent:0,busy:false,epoch:epoch.current};
+  setResizing({uid:card.uid,size:card.size??1});e.currentTarget.setPointerCapture(e.pointerId);
+ };
+ const moveResize=(e:RPointer<HTMLButtonElement>)=>{
+  const r=resizeRef.current;if(!r||r.epoch!==epoch.current)return;e.preventDefault();e.stopPropagation();
+  r.size=resizeFromPointer(r.startSize,e.clientX-r.startX,e.clientY-r.startY,r.scale,r.maxSize);setResizing({uid:r.uid,size:r.size});
+  if(Date.now()-r.lastSent>160&&!r.busy){r.lastSent=Date.now();r.busy=true;void perform({action:'size',uid:r.uid,value:r.size}).finally(()=>{r.busy=false;});}
+ };
+ const endResize=(e:RPointer<HTMLButtonElement>,cancel=false)=>{
+  const r=resizeRef.current;if(!r)return;if(!cancel)moveResize(e);resizeRef.current=null;e.stopPropagation();
+  try{e.currentTarget.releasePointerCapture(e.pointerId);}catch{}
+  if(r.epoch===epoch.current)void perform({action:'size',uid:r.uid,value:r.size}).finally(()=>{if(!resizeRef.current)setResizing(null);});else setResizing(null);
+ };
+ const resizeKey=(e:React.KeyboardEvent<HTMLButtonElement>,card:PlacedCard)=>{
+  const direction=['ArrowRight','ArrowDown'].includes(e.key)?1:['ArrowLeft','ArrowUp'].includes(e.key)?-1:0;
+  if(!direction&&e.key!=='Home')return;e.preventDefault();e.stopPropagation();
+  const value=e.key==='Home'?1:Math.max(.5,Math.min(3,(card.size??1)+direction*.1));void perform({action:'size',uid:card.uid,value});
+ };
  const status=connection==='demo'?'Личный стол':connection==='loading'?'Подключение…':connection==='offline'?'Переподключение…':connection==='ended'?'Сеанс завершён':pendingOps?'Синхронизация…':'Подключено';
 
  return <div className="table-app">
@@ -133,7 +157,7 @@ export default function TablePage(){
   <section className="stage-wrap" aria-label="Общий стол">
    <div className="table-viewport" ref={stageRef} onClick={placePending} data-testid="table-viewport"><div className="world-extent" style={{width:worldWidth*scale,height:worldHeight*scale}}><div className="table-world" style={{width:worldWidth,height:worldHeight,transform:`scale(${scale})`}} data-testid="table-world">
     {current?.template==='window'?<div className="window-guides" aria-label="Шаблон 2 на 2">{SPREADS.window.slots.map((slot,i)=><div key={slot.label} style={{left:35+(i%2)*385,top:60+Math.floor(i/2)*360}}><span>{slot.label}</span><small>{slot.mode==='open'?'Открытый выбор':'Выбор вслепую'}</small></div>)}</div>:null}
-    {current?.table.map(card=>{const at=drag?.source==='table'&&drag.uid===card.uid?drag:card;return <div key={card.uid} className={`placed-card ${selected===card.uid?'is-selected':''} ${drag?.uid===card.uid?'is-dragging':''}`} style={{left:at.x,top:at.y,width:CARD_WIDTH*(card.size??1),height:CARD_HEIGHT*(card.size??1),zIndex:selected===card.uid?10000:card.z}} data-card-uid={card.uid} data-face={card.faceUp?'open':'closed'} data-x={card.x} data-y={card.y}>{current.showNumbers?<span className="card-number">{card.number}</span>:null}<button className="card-surface" style={{transform:`rotate(${card.rotation??0}deg)`}} onPointerDown={e=>beginDrag(e,'table',card.uid)} onPointerMove={moving} onPointerUp={endDrag} onPointerCancel={()=>{dragRef.current=null;setDrag(null);}} onClick={e=>cardClick(card.uid,'table',e.detail===0)} aria-label={`Карта ${card.number} на столе, ${card.faceUp?'открыта':'рубашкой вверх'}`}><Face id={card.cardId} deckId={current.deckId}/></button>{selected===card.uid&&!ended?<div className="card-corner-actions" role="toolbar" aria-label={`Действия с картой ${card.number}`}><button className="corner-return" title="Вернуть в колоду" aria-label="Вернуть в колоду" onClick={()=>void perform({action:'return',uid:card.uid})}><X size={20}/></button><button className="corner-rotate" title="Повернуть карту" aria-label="Повернуть карту" onClick={()=>void perform({action:'rotate',uid:card.uid})}><RotateCw size={20}/></button><button className="corner-flip" title="Перевернуть карту" aria-label="Перевернуть карту" onClick={()=>void perform({action:'face',uid:card.uid,faceUp:!card.faceUp})}><Undo2 size={20}/></button><button className="corner-zoom" title="Посмотреть крупно" aria-label="Посмотреть крупно" onClick={()=>setFocus(card.uid)}><ZoomIn size={20}/></button><button className="corner-size" title="Изменить размер карты" aria-label="Изменить размер карты" onClick={()=>void perform({action:'size',uid:card.uid,value:card.size===1.2?1:1.2})}><Scaling size={20}/></button></div>:null}</div>;})}
+    {current?.table.map(card=>{const at=drag?.source==='table'&&drag.uid===card.uid?drag:card;const cardSize=resizing?.uid===card.uid?resizing.size:(card.size??1);return <div key={card.uid} className={`placed-card ${selected===card.uid?'is-selected':''} ${drag?.uid===card.uid?'is-dragging':''}`} style={{left:at.x,top:at.y,width:CARD_WIDTH*cardSize,height:CARD_HEIGHT*cardSize,zIndex:selected===card.uid?10000:card.z}} data-card-uid={card.uid} data-face={card.faceUp?'open':'closed'} data-x={card.x} data-y={card.y}>{current.showNumbers?<span className="card-number">{card.number}</span>:null}<button className="card-surface" style={{transform:`rotate(${card.rotation??0}deg)`}} onPointerDown={e=>beginDrag(e,'table',card.uid)} onPointerMove={moving} onPointerUp={endDrag} onPointerCancel={()=>{dragRef.current=null;setDrag(null);}} onClick={e=>cardClick(card.uid,'table',e.detail===0)} aria-label={`Карта ${card.number} на столе, ${card.faceUp?'открыта':'рубашкой вверх'}`}><Face id={card.cardId} deckId={current.deckId}/></button>{selected===card.uid&&!ended?<div className="card-corner-actions" role="toolbar" aria-label={`Действия с картой ${card.number}`}><button className="corner-return" title="Вернуть в колоду" aria-label="Вернуть в колоду" onClick={()=>void perform({action:'return',uid:card.uid})}><X size={20}/></button><button className="corner-rotate" title="Повернуть карту" aria-label="Повернуть карту" onClick={()=>void perform({action:'rotate',uid:card.uid})}><RotateCw size={20}/></button><button className="corner-flip" title="Перевернуть карту" aria-label="Перевернуть карту" onClick={()=>void perform({action:'face',uid:card.uid,faceUp:!card.faceUp})}><Undo2 size={20}/></button><button className="corner-zoom" title="Посмотреть крупно" aria-label="Посмотреть крупно" onClick={()=>setFocus(card.uid)}><ZoomIn size={20}/></button><button className="corner-size" title="Потяните за угол, чтобы изменить размер" aria-label="Размер карты: потяните за угол или используйте стрелки" role="slider" aria-valuemin={50} aria-valuemax={300} aria-valuenow={Math.round(cardSize*100)} aria-valuetext={`${Math.round(cardSize*100)}%`} onPointerDown={e=>beginResize(e,card)} onPointerMove={moveResize} onPointerUp={endResize} onPointerCancel={e=>endResize(e,true)} onLostPointerCapture={e=>{if(resizeRef.current)endResize(e,true);}} onKeyDown={e=>resizeKey(e,card)} onClick={e=>{e.preventDefault();e.stopPropagation();}}><Scaling size={20}/></button></div>:null}</div>;})}
    </div></div></div>
    {!current&&!ended?<div className="stage-loading"><LoaderCircle className="spin" size={28}/>Подготовка стола</div>:null}
    {current&&!current.table.length&&!ended&&!pendingCard?<div className="stage-welcome"><img className="welcome-emblem" src="/brand/anyma-emblem.webp" alt=""/><h1>Место для вашего разговора</h1><p>Нажмите на карту в ленте — она появится на столе.</p>{!access?<small>Начните сеанс, чтобы пригласить клиента.</small>:<small>Вы и {host?'клиент':'ведущая'} видите один стол.</small>}</div>:null}
@@ -149,6 +173,6 @@ export default function TablePage(){
   {drag?.source==='deck'&&current?<div className="drag-ghost" style={{left:drag.clientX-CARD_WIDTH*scale/2,top:drag.clientY-CARD_HEIGHT*scale/2,width:CARD_WIDTH*scale,height:CARD_HEIGHT*scale}}><Face id={current.deck.find(c=>c.uid===drag.uid)?.cardId??null} deckId={current.deckId}/></div>:null}
   {focused&&current?<Dialog title={`Карта ${focused.number}`} close={()=>setFocus(null)}><div className="large-card"><Face id={focused.cardId} deckId={current.deckId} full/></div><p className="local-view-note">Крупный просмотр открыт только у вас.</p></Dialog>:null}
   {sharing&&invite?<Dialog title="Пригласить клиента" close={()=>setSharing(false)}><p>Клиент откроет общий стол без аккаунта и установки.</p><label className="invite-label" htmlFor="invite-url">Гостевая ссылка</label><input id="invite-url" className="invite-input" readOnly value={invite} onFocus={e=>e.target.select()}/><div className="invite-buttons"><button className="table-primary" onClick={()=>void copy()}>{copied?<Check size={18}/>:<Copy size={18}/>} {copied?'Ссылка скопирована':'Скопировать ссылку'}</button><a href={invite} target="_blank" rel="noreferrer">Открыть гостевую ссылку</a></div><p className="invite-note">Ссылка действует до завершения встречи, максимум 24 часа. Ответы и история не записываются.</p></Dialog>:null}
-  {info?<Dialog title="Работа с общим столом" close={()=>setInfo(false)}><ol className="help-steps"><li>Нажмите карту в нижней ленте. Карты появляются на столе слева направо, рядами. Их также можно перетаскивать.</li><li>Нажмите карту на столе: вокруг неё появятся кнопки поворота, переворота, размера, просмотра и возврата в колоду. Само нажатие карту не переворачивает.</li><li>Начните сеанс и отправьте клиенту гостевую ссылку. Оба участника могут работать с картами.</li><li>Масштаб, прокрутка и крупный просмотр индивидуальны. Положение, поворот, размер и стороны карт общие.</li></ol><p className="invite-note">Для разговора используйте привычный видеозвонок. Это инструмент для беседы, не тест и не диагноз.</p></Dialog>:null}
+  {info?<Dialog title="Работа с общим столом" close={()=>setInfo(false)}><ol className="help-steps"><li>Нажмите карту в нижней ленте. Карты появляются на столе слева направо, рядами. Их также можно перетаскивать.</li><li>Нажмите карту на столе: вокруг неё появятся кнопки поворота, переворота, размера, просмотра и возврата в колоду. Потяните нижний правый угол для плавного изменения размера. Само нажатие карту не переворачивает.</li><li>Начните сеанс и отправьте клиенту гостевую ссылку. Оба участника могут работать с картами.</li><li>Масштаб, прокрутка и крупный просмотр индивидуальны. Положение, поворот, размер и стороны карт общие.</li></ol><p className="invite-note">Для разговора используйте привычный видеозвонок. Это инструмент для беседы, не тест и не диагноз.</p></Dialog>:null}
  </div>;
 }
