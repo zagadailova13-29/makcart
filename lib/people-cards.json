@@ -5,5 +5,47 @@
     "theme": "Люди и отношения",
     "image": "/cards/library/people-15.webp",
     "thumbnail": "/cards/library/people-15-thumb.webp"
+  },
+  {
+    "id": 6015,
+    "title": "Поддержка",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-16.webp",
+    "thumbnail": "/cards/library/people-16-thumb.webp"
+  },
+  {
+    "id": 6016,
+    "title": "Невидимая связь",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-17.webp",
+    "thumbnail": "/cards/library/people-17-thumb.webp"
+  },
+  {
+    "id": 6017,
+    "title": "Слияние",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-18.webp",
+    "thumbnail": "/cards/library/people-18-thumb.webp"
+  },
+  {
+    "id": 6018,
+    "title": "Зависимость",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-19.webp",
+    "thumbnail": "/cards/library/people-19-thumb.webp"
+  },
+  {
+    "id": 6019,
+    "title": "Свобода",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-20.webp",
+    "thumbnail": "/cards/library/people-20-thumb.webp"
+  },
+  {
+    "id": 6020,
+    "title": "Контроль",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-21.webp",
+    "thumbnail": "/cards/library/people-21-thumb.webp"
   }
 ]
