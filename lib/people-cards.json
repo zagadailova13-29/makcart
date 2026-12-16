@@ -47,5 +47,47 @@
     "theme": "Люди и отношения",
     "image": "/cards/library/people-21.webp",
     "thumbnail": "/cards/library/people-21-thumb.webp"
+  },
+  {
+    "id": 6021,
+    "title": "Непонимание",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-22.webp",
+    "thumbnail": "/cards/library/people-22-thumb.webp"
+  },
+  {
+    "id": 6022,
+    "title": "Конфликт",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-23.webp",
+    "thumbnail": "/cards/library/people-23-thumb.webp"
+  },
+  {
+    "id": 6023,
+    "title": "Отвержение",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-24.webp",
+    "thumbnail": "/cards/library/people-24-thumb.webp"
+  },
+  {
+    "id": 6024,
+    "title": "Одиночество вдвоём",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-25.webp",
+    "thumbnail": "/cards/library/people-25-thumb.webp"
+  },
+  {
+    "id": 6025,
+    "title": "Ревность",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-26.webp",
+    "thumbnail": "/cards/library/people-26-thumb.webp"
+  },
+  {
+    "id": 6026,
+    "title": "Разочарование",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-27.webp",
+    "thumbnail": "/cards/library/people-27-thumb.webp"
   }
 ]
