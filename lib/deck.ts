@@ -1,3 +1,4 @@
+import intimacyCards from './intimacy-cards.json';
 import innerSupportCards from './inner-support-cards.json';
 import archetypeCards from './archetype-cards.json';
 import farewellCards from './farewell-cards.json';
@@ -13,11 +14,11 @@ const entries: [string, number][] = [
   ["Опора",5],["Забота",5],["Достаточно",5],["Своя сторона",5],["Возвращение",5],
 ];
 export const DECK = entries.map(([title, theme], id) => ({ id, title, theme: THEMES[theme], image: `/cards/card-${String(id + 1).padStart(2,"0")}.webp`, thumbnail: `/cards/thumb-${String(id + 1).padStart(2,"0")}.webp` }));
-export type DeckId = "resources" | "people" | "archetypes" | "inner-support" | "farewell";
+export type DeckId = "resources" | "people" | "archetypes" | "inner-support" | "farewell" | "intimacy";
 export const RESOURCE_DECK = DECK.map((card,index)=>({...card,title:`Образ ${index+1}`}));
 export const ARCHETYPE_DECK = archetypeCards;
 export const INNER_SUPPORT_DECK = innerSupportCards;
-export const DECKS = [{id:"resources" as DeckId,title:"Отражения",cards:RESOURCE_DECK},{id:"people" as DeckId,title:"Люди и отношения",cards:RESOURCE_DECK.filter(card=>[0,1,3,4,6,10,12,15,18,20,23,25,30,34].includes(card.id))},{id:"archetypes" as DeckId,title:"Архетипические карты",cards:ARCHETYPE_DECK},{id:"inner-support" as DeckId,title:"Внутренняя опора",cards:INNER_SUPPORT_DECK},{id:"farewell" as DeckId,title:"Проститься, чтобы жить",cards:farewellCards}].filter(deck=>deck.cards.length>0);
+export const DECKS = [{id:"resources" as DeckId,title:"Отражения",cards:RESOURCE_DECK},{id:"people" as DeckId,title:"Люди и отношения",cards:RESOURCE_DECK.filter(card=>[0,1,3,4,6,10,12,15,18,20,23,25,30,34].includes(card.id))},{id:"archetypes" as DeckId,title:"Архетипические карты",cards:ARCHETYPE_DECK},{id:"inner-support" as DeckId,title:"Внутренняя опора",cards:INNER_SUPPORT_DECK},{id:"farewell" as DeckId,title:"Проститься, чтобы жить",cards:farewellCards},{id:"intimacy" as DeckId,title:"Между нами",cards:intimacyCards}].filter(deck=>deck.cards.length>0);
 export function getDeck(id: DeckId) { return DECKS.find(deck=>deck.id===id) ?? DECKS[0]; }
 export type SpreadId = "single" | "boundaries" | "window";
 export type SelectionMode = "open" | "blind";

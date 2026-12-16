@@ -1,0 +1,44 @@
+[
+  {
+    "id": 4000,
+    "title": "Образ 1",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-01.webp",
+    "thumbnail": "/cards/library/intimacy-01-thumb.webp"
+  },
+  {
+    "id": 4001,
+    "title": "Образ 2",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-02.webp",
+    "thumbnail": "/cards/library/intimacy-02-thumb.webp"
+  },
+  {
+    "id": 4002,
+    "title": "Образ 3",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-03.webp",
+    "thumbnail": "/cards/library/intimacy-03-thumb.webp"
+  },
+  {
+    "id": 4003,
+    "title": "Образ 4",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-04.webp",
+    "thumbnail": "/cards/library/intimacy-04-thumb.webp"
+  },
+  {
+    "id": 4004,
+    "title": "Образ 5",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-05.webp",
+    "thumbnail": "/cards/library/intimacy-05-thumb.webp"
+  },
+  {
+    "id": 4005,
+    "title": "Образ 6",
+    "theme": "Между нами",
+    "image": "/cards/library/intimacy-06.webp",
+    "thumbnail": "/cards/library/intimacy-06-thumb.webp"
+  }
+]
