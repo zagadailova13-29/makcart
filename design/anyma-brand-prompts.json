@@ -1,0 +1,12 @@
+[
+  {
+    "key": "logo",
+    "prompt": "Edit the provided reference image into a clean isolated brand logo on a truly transparent background. Preserve the exact design of the black vintage engraved emblem: open hand releasing a flying bird inside two fine circular outlines, the uppercase serif word ANYMA, and the tiny decorative finial at the bottom. Preserve anatomy, layout, engraving lines and the spelling ANYMA. Remove ONLY the aged paper background and the large margins around the emblem. All spaces inside the circle and between the ink strokes must also be transparent, not cream or white. Center the complete uncut circular emblem in a square canvas with a small safe transparent margin. Black ink artwork only, no new elements, no shadows, no new lettering.",
+    "transparent_background": true
+  },
+  {
+    "key": "paper",
+    "prompt": "Edit the provided reference into a full-bleed old ivory paper texture for a website background. Remove the entire black emblem, bird, hand, circle, finial and ANYMA word, leaving only blank aged paper. Match the reference's pale warm ivory center, delicate natural fibers, subtle uneven mottling and sparse faint ochre age specks. Very soft lightly browned edges, without burnt black borders. No writing, no objects, no logo, no watermark, no symbols, no folds or tears through the center. Landscape orientation, subdued and light enough to place dark readable interface text and metaphorical cards on top. Fill the entire canvas with paper, no white outside border.",
+    "transparent_background": false
+  }
+]

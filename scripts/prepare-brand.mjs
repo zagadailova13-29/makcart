@@ -1,0 +1,12 @@
+import {readdirSync,mkdirSync} from 'node:fs';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+const pack=readdirSync('node_modules/.pnpm').find(n=>n.startsWith('sharp@'));
+const sharp=require(`${process.cwd()}/node_modules/.pnpm/${pack}/node_modules/sharp`);
+mkdirSync('public/brand',{recursive:true});mkdirSync('outputs',{recursive:true});
+const logo='artwork/brand/anyma-logo.png';
+await sharp(logo).resize({width:512,withoutEnlargement:true}).webp({lossless:true}).toFile('public/brand/anyma-emblem.webp');
+await sharp('artwork/brand/anyma-paper.png').resize({width:1600,withoutEnlargement:true}).webp({quality:83}).toFile('public/brand/aged-paper.webp');
+await sharp(logo).resize(64,64,{fit:'contain'}).png().toFile('public/favicon.png');
+await sharp(logo).resize(360,360,{fit:'contain'}).flatten({background:'#eee3c7'}).png().toFile('outputs/anyma-logo-review.png');
+const stats=await sharp(logo).stats();console.log(JSON.stringify({logo:await sharp(logo).metadata(),alpha:stats.channels[3]}));
