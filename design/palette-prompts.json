@@ -80,6 +80,46 @@
       "title": "Беспомощность",
       "prompt": "One small adult woman in muted ochre coat seen from behind facing a colossal sheer ultramarine concrete wall that stretches beyond every edge and towers over her. Her palm rests against its surface, shoulders slumped. Stark scale, dark narrow strip of pavement. No doors, no sky, no ladder.",
       "filename": "palette-16"
+    },
+    {
+      "title": "Страх",
+      "prompt": "A lone middle aged woman in an ochre coat stands frozen in fear in a pool of light, looking over her shoulder. Behind her a single enormous dark distorted human shadow towers over her, cast onto a cobalt wall by low light. Clear silhouette, psychologically charged.",
+      "filename": "palette-17"
+    },
+    {
+      "title": "Тревога",
+      "prompt": "A tense dark-haired adult man in a pale blue shirt, three-quarter waist up portrait. A dense, loose web of dozens of hair-thin golden and pale vermilion threads loops around his torso and arms and extends into the blue void. No ropes or restraints. His hands are open, eyes troubled.",
+      "filename": "palette-18"
+    },
+    {
+      "title": "Паника",
+      "prompt": "An adult woman in rust red clothing at the center of an impossibly narrow angular blue passage, two walls tilted steeply inward, ceiling pressing down, her hands spread against both walls and eyes wide with panic. Dynamic distorted perspective, suffocating sense of collapsing space.",
+      "filename": "palette-19"
+    },
+    {
+      "title": "Неуверенность",
+      "prompt": "A hesitant adult man in a pale shirt tentatively takes one step onto a swaying suspension footbridge made of uneven wooden boards and frayed rope above a deep misty blue gorge. Seen from behind, each hand on a rope rail. Strong diagonal perspective, bridge visibly tilting.",
+      "filename": "palette-20"
+    },
+    {
+      "title": "Растерянность",
+      "prompt": "Surreal maze of many freestanding open blue and ochre doors with frames and small brass handles turned at wildly different angles, each leading in a different direction on a vast blue floor. A small fully dressed adult in the middle turns in confusion. High overhead viewpoint, no signage.",
+      "filename": "palette-21"
+    },
+    {
+      "title": "Уязвимость",
+      "prompt": "A barefoot adult woman with dark hair fully clothed in a flowing white linen dress sits hugging her knees inside a single fragile perfectly transparent glass sphere. Show entire sphere, thin luminous rim and delicate reflections, suspended above a vast dark teal ocean against cobalt sky.",
+      "filename": "palette-22"
+    },
+    {
+      "title": "Подозрительность",
+      "prompt": "Interior of a shadowy dark blue room, a single door barely ajar, a narrow sliver of amber light from the hallway throwing a long sharp triangle across worn wooden floorboards, a brass knob glinting. Oblique view from inside the dark room. No people.",
+      "filename": "palette-23"
+    },
+    {
+      "title": "Беспокойство",
+      "prompt": "A worried middle-aged dark-haired woman in a high collar ochre coat in the lower foreground, head tilted up. A restless flock of MANY black birds circling chaotically directly above her head with wings at varied angles, whirling wind, swirling blue and silver storm sky.",
+      "filename": "palette-24"
     }
   ]
 }

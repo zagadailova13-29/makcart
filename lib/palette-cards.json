@@ -110,5 +110,61 @@
     "theme": "Палитра чувств",
     "image": "/cards/library/palette-16.webp",
     "thumbnail": "/cards/library/palette-16-thumb.webp"
+  },
+  {
+    "id": 8016,
+    "title": "Страх",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-17.webp",
+    "thumbnail": "/cards/library/palette-17-thumb.webp"
+  },
+  {
+    "id": 8017,
+    "title": "Тревога",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-18.webp",
+    "thumbnail": "/cards/library/palette-18-thumb.webp"
+  },
+  {
+    "id": 8018,
+    "title": "Паника",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-19.webp",
+    "thumbnail": "/cards/library/palette-19-thumb.webp"
+  },
+  {
+    "id": 8019,
+    "title": "Неуверенность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-20.webp",
+    "thumbnail": "/cards/library/palette-20-thumb.webp"
+  },
+  {
+    "id": 8020,
+    "title": "Растерянность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-21.webp",
+    "thumbnail": "/cards/library/palette-21-thumb.webp"
+  },
+  {
+    "id": 8021,
+    "title": "Уязвимость",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-22.webp",
+    "thumbnail": "/cards/library/palette-22-thumb.webp"
+  },
+  {
+    "id": 8022,
+    "title": "Подозрительность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-23.webp",
+    "thumbnail": "/cards/library/palette-23-thumb.webp"
+  },
+  {
+    "id": 8023,
+    "title": "Беспокойство",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-24.webp",
+    "thumbnail": "/cards/library/palette-24-thumb.webp"
   }
 ]
