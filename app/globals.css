@@ -29,3 +29,26 @@
 .large-card>.phrase-card{width:min(400px,100%);max-width:calc((88dvh - 130px)*.7);height:100%;aspect-ratio:7/10;flex-shrink:0}
 .phrase-card{position:relative;isolation:isolate;overflow:hidden;background-color:#f8f3ec;background-image:radial-gradient(ellipse at 52% 48%,#fffaf4f5 0%,#fffaf4bd 35%,transparent 70%),radial-gradient(ellipse at 105% 5%,#be9cb755,transparent 62%),radial-gradient(ellipse at -10% 95%,#a7b6aa55,transparent 65%),radial-gradient(ellipse at 95% 100%,#d9b6a64d,transparent 55%),repeating-linear-gradient(98deg,#77655204 0px,#77655204 1px,transparent 1px,transparent 4px);color:#493a47}.phrase-card::before,.phrase-card::after{content:"";position:absolute;pointer-events:none;z-index:-1}.phrase-card::before{inset:5.5%;border:1px solid #b99b6159;border-radius:48% 52% 47% 53% / 42% 45% 55% 58%;transform:rotate(-8deg)}.phrase-card::after{width:155%;height:58%;left:-28%;bottom:-34%;border-top:3px double #b3975d80;border-radius:50%;transform:rotate(-24deg)}.phrase-card>span{position:relative;z-index:1;padding:12cqw;text-shadow:0 1px 0 #fff9}
 
+
+/* Keep clear accessible when the other tools scroll. */
+.clear-table{border-color:#bc9c70}
+@media(max-width:1200px){
+ .clear-table{width:40px;padding:0}
+ .clear-table span{display:none}
+}
+.window-guides>div{padding:14px 18px;text-align:center}
+.window-guides span{max-width:none;line-height:1.2}
+.window-guides small{margin-top:5px}
+.viewer-nav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:12px}
+.viewer-nav span{min-width:6em;text-align:center;font-variant-numeric:tabular-nums}
+.viewer-nav .icon-btn{width:44px;height:44px;border-radius:50%;background:#fffaf0;border:1px solid #ceb88e;color:#513b28;display:grid;place-items:center}
+.viewer-nav .icon-btn:hover{background:#efe2c5}
+.table-dialog:has(.viewer-nav) .large-card{height:min(760px,calc(100dvh - 238px));touch-action:pan-y pinch-zoom}
+.table-dialog .large-card>span{max-width:min(100%,max(140px,calc((100dvh - 238px)*.7)))}
+.table-dialog .local-view-note{margin:8px 0 0}
+@media(max-height:500px){
+ .table-dialog:has(.viewer-nav){padding:10px}
+ .table-dialog:has(.viewer-nav)>header{margin-bottom:6px}
+ .table-dialog:has(.viewer-nav) .large-card{height:calc(100dvh - 180px);min-height:140px}
+ .viewer-nav{margin-top:6px}
+}

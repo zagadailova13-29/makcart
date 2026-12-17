@@ -13,11 +13,18 @@ export function createTable(deckId:DeckId='resources'):StoredTable{
 }
 export function publicTable(s:StoredTable):PublicTable{return{deckId:s.deckId,mode:s.mode,showNumbers:s.showNumbers,template:s.template,deck:s.order.map(uid=>({uid,number:s.faces[uid].number,cardId:s.mode==='open'?s.faces[uid].cardId:null})),table:s.table.map(c=>({...c,number:s.faces[c.uid].number,cardId:c.faceUp?s.faces[c.uid].cardId:null}))};}
 function point(x:unknown,y:unknown){if(typeof x!=='number'||typeof y!=='number'||!Number.isFinite(x)||!Number.isFinite(y)||x<0||y<0||x>TABLE_WIDTH-CARD_WIDTH||y>TABLE_HEIGHT-CARD_HEIGHT)throw new TableError('Положение карты выходит за границы стола.');return{x:Math.round(x*100)/100,y:Math.round(y*100)/100};}
+export const windowSlots=Array.from({length:4},(_,i)=>({
+ left:35+(i%2)*385,top:24+Math.floor(i/2)*430,width:330,height:404
+}));
+export const windowBottom=windowSlots[3].top+windowSlots[3].height+32;
 function freePosition(s:StoredTable,layoutWidth:unknown=800){
  const candidates:{x:number;y:number}[]=[];
  const width=typeof layoutWidth==='number'&&Number.isFinite(layoutWidth)?Math.max(800,Math.min(TABLE_WIDTH,layoutWidth)):800;
  const columns=Math.max(1,Math.floor((width-35-45-CARD_WIDTH)/250)+1);
- for(let row=0;row<30;row++)for(let col=0;col<columns;col++)candidates.push({x:35+col*250,y:60+row*330});
+ const guided=s.template==='window';
+ if(guided)for(const slot of windowSlots)candidates.push({x:slot.left+(slot.width-CARD_WIDTH)/2,y:slot.top+148});
+ const start=guided?windowBottom+40:60;
+ for(let row=0;start+row*330<=TABLE_HEIGHT-CARD_HEIGHT;row++)for(let col=0;col<columns;col++)candidates.push({x:35+col*250,y:start+row*330});
  const p=candidates.find(p=>!s.table.some(c=>{const w=CARD_WIDTH*(c.size??1),h=CARD_HEIGHT*(c.size??1);const rotated=(c.rotation??0)%180!==0;const cw=rotated?h:w,ch=rotated?w:h;return p.x<c.x+cw+12&&p.x+CARD_WIDTH+12>c.x&&p.y<c.y+ch+12&&p.y+CARD_HEIGHT+12>c.y;}));
  if(!p)throw new TableError('На столе не осталось свободного места.');return p;
 }

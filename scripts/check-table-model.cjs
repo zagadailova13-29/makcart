@@ -35,5 +35,31 @@ assert.ok(full.table.every(c=>c.x<800&&c.y<10000));
 const wide=applyTableAction(createTable('lotus'),{action:'all',faceUp:true,layoutWidth:1280});
 assert.deepEqual(wide.table.slice(0,6).map(c=>[c.x,c.y]),[[35,60],[285,60],[535,60],[785,60],[1035,60],[35,390]]);
 assert.ok(wide.table.every(c=>c.x+154+45<=1280));
+const {DECKS}=require('../lib/deck.ts');
+const {windowSlots,windowBottom}=require('../lib/table-model.ts');
+for(const deck of DECKS){
+ assert.equal(new Set(deck.cards.map(c=>c.id)).size,deck.cards.length);
+ for(const card of deck.cards){
+  if(card.text)continue;
+  for(const path of [card.image,card.thumbnail])assert.ok(path&&fs.existsSync('public'+path),path);
+ }
+ let guided=applyTableAction(createTable(deck.id),{action:'template',value:'window'});
+ guided=applyTableAction(guided,{action:'mode',mode:'closed'});
+ guided=applyTableAction(guided,{action:'all',faceUp:false,layoutWidth:1440},'guest');
+ assert.equal(guided.table.length,deck.cards.length);
+ assert.ok(publicTable(guided).table.every(c=>c.cardId===null));
+ windowSlots.forEach((slot,i)=>{
+  const {x,y}=guided.table[i];
+  assert.equal(x+77,slot.left+slot.width/2);
+  assert.ok(y>=slot.top+130&&y+220<=slot.top+slot.height);
+ });
+ assert.ok(guided.table.slice(4).every(c=>c.y>=windowBottom));
+ const second=guided.table[1];
+ guided=applyTableAction(guided,{action:'return',uid:second.uid});
+ guided=applyTableAction(guided,{action:'draw',faceUp:false});
+ assert.deepEqual([guided.table.at(-1).x,guided.table.at(-1).y],[second.x,second.y]);
+ assert.equal(applyTableAction(guided,{action:'clear'}).order.length,deck.cards.length);
+}
+console.log(DECKS.length,'decks verified,',DECKS.reduce((n,d)=>n+d.cards.length,0),'cards');
 if(previous)require.extensions['.ts']=previous;else delete require.extensions['.ts'];
 console.log('Table checks passed: ordered placement, shared controls, hidden faces, clear permissions and 64-card layout.');

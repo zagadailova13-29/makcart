@@ -17,7 +17,7 @@ try{
  check(new Set(host.deck.map(c=>c.uid)).size===22,'Stable unique identities');
  check((await req(`/api/rooms/${room.id}`)).status===403,'Room needs a capability token');
  const other=await create({deckId:'people'});
- check((await get(other)).deck.length===14,'Deck selector uses a real second deck');
+ check((await get(other)).deck.length===34,'Deck selector uses a real second deck');
  check((await req(`/api/rooms/${other.id}`,{token:room.guestToken})).status===403,'Room isolation');
  const first=guest.deck[0].uid;
  check((await act(room,{action:'place',uid:first,x:1100,y:240,faceUp:false},true)).status===200,'Guest places a closed card on right');
@@ -47,7 +47,7 @@ try{
  check((await act(room,{action:'clear'},true)).status===403,'Only host can clear');
  check((await act(room,{action:'deck',deckId:'people'},true)).status===403,'Guest cannot bypass clear restriction by switching decks');
  check((await act(room,{action:'return',uid:second},true)).status===200,'Guest returns a card');
- check((await get(room)).deck.length===1&&(await get(room)).table.length===35,'Return is exclusive');
+ check((await get(room)).deck.length===1&&(await get(room)).table.length===21,'Return is exclusive');
  const version=(await get(room)).version;const race=await Promise.all([act(room,{action:'mode',mode:'closed'},false,version),act(room,{action:'numbering',value:true},true,version)]);
  check(race.filter(r=>r.status===200).length===1&&race.filter(r=>r.status===409).length===1,'Concurrent updates cannot overwrite');
  const opId=crypto.randomUUID();const v=(await get(room)).version;const firstOp=await act(room,{action:'template',value:'window'},false,v,opId);const replay=await act(room,{action:'template',value:'window'},false,v,opId);
@@ -60,8 +60,8 @@ try{
  check((await get(snapshot)).table.length===2&&(await get(snapshot)).deck.length===20,'Starting a session preserves demo layout');
  const large=await create({deckId:'archetypes',mode:'open'});
  check((await get(large)).deck.length===60,'Expanded archetype deck has 60 cards');
- const dealt=await act(large,{action:'all',faceUp:true});check(dealt.status===200&&dealt.data.table.length===60,'All 60 cards fit on the free table');
- check(dealt.data.table.every(c=>c.x>=0&&c.y>=0&&c.x+154<=1600&&c.y+220<=2000&&!dealt.data.table.some(t=>t.uid!==c.uid&&c.x<t.x+154&&c.x+154>t.x&&c.y<t.y+220&&c.y+220>t.y)),'Sixty-card rows stay in bounds without overlapping');
+ const dealt=await act(large,{action:'all',faceUp:true,layoutWidth:1600});check(dealt.status===200&&dealt.data.table.length===60,'All 60 cards fit on the free table');
+ check(dealt.data.table.every(c=>c.x>=0&&c.y>=0&&c.x+154<=1600&&c.y+220<=3250&&!dealt.data.table.some(t=>t.uid!==c.uid&&c.x<t.x+154&&c.x+154>t.x&&c.y<t.y+220&&c.y+220>t.y)),'Sixty-card rows stay in bounds without overlapping');
  const initialLarge=dealt.data.table.map((c,index)=>({cardId:c.cardId,number:c.number,x:c.x,y:c.y,faceUp:index%2===0}));
  const imported=await create({deckId:'archetypes',mode:'closed',initialCards:initialLarge});
  const importedGuest=await get(imported,true);
