@@ -54,5 +54,61 @@
     "theme": "То, о чём молчу",
     "image": "/cards/library/silent-08.webp",
     "thumbnail": "/cards/library/silent-08-thumb.webp"
+  },
+  {
+    "id": 10008,
+    "title": "Образ 9",
+    "theme": "То, о чём молчу",
+    "image": "/cards/library/silent-09.webp",
+    "thumbnail": "/cards/library/silent-09-thumb.webp"
+  },
+  {
+    "id": 10009,
+    "title": "Образ 10",
+    "theme": "То, о чём молчу",
+    "image": "/cards/library/silent-10.webp",
+    "thumbnail": "/cards/library/silent-10-thumb.webp"
+  },
+  {
+    "id": 10010,
+    "title": "Образ 11",
+    "theme": "То, о чём молчу",
+    "image": "/cards/library/silent-11.webp",
+    "thumbnail": "/cards/library/silent-11-thumb.webp"
+  },
+  {
+    "id": 10011,
+    "title": "Образ 12",
+    "theme": "То, о чём молчу",
+    "image": "/cards/library/silent-12.webp",
+    "thumbnail": "/cards/library/silent-12-thumb.webp"
+  },
+  {
+    "id": 10012,
+    "title": "Образ 13",
+    "theme": "То, о чём молчу",
+    "image": "/cards/library/silent-13.webp",
+    "thumbnail": "/cards/library/silent-13-thumb.webp"
+  },
+  {
+    "id": 10013,
+    "title": "Образ 14",
+    "theme": "То, о чём молчу",
+    "image": "/cards/library/silent-14.webp",
+    "thumbnail": "/cards/library/silent-14-thumb.webp"
+  },
+  {
+    "id": 10014,
+    "title": "Образ 15",
+    "theme": "То, о чём молчу",
+    "image": "/cards/library/silent-15.webp",
+    "thumbnail": "/cards/library/silent-15-thumb.webp"
+  },
+  {
+    "id": 10015,
+    "title": "Образ 16",
+    "theme": "То, о чём молчу",
+    "image": "/cards/library/silent-16.webp",
+    "thumbnail": "/cards/library/silent-16-thumb.webp"
   }
 ]
