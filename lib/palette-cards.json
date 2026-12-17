@@ -222,5 +222,61 @@
     "theme": "Палитра чувств",
     "image": "/cards/library/palette-32.webp",
     "thumbnail": "/cards/library/palette-32-thumb.webp"
+  },
+  {
+    "id": 8032,
+    "title": "Стыд",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-33.webp",
+    "thumbnail": "/cards/library/palette-33-thumb.webp"
+  },
+  {
+    "id": 8033,
+    "title": "Вина",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-34.webp",
+    "thumbnail": "/cards/library/palette-34-thumb.webp"
+  },
+  {
+    "id": 8034,
+    "title": "Смущение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-35.webp",
+    "thumbnail": "/cards/library/palette-35-thumb.webp"
+  },
+  {
+    "id": 8035,
+    "title": "Неполноценность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-36.webp",
+    "thumbnail": "/cards/library/palette-36-thumb.webp"
+  },
+  {
+    "id": 8036,
+    "title": "Самопринятие",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-37.webp",
+    "thumbnail": "/cards/library/palette-37-thumb.webp"
+  },
+  {
+    "id": 8037,
+    "title": "Сожаление",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-38.webp",
+    "thumbnail": "/cards/library/palette-38-thumb.webp"
+  },
+  {
+    "id": 8038,
+    "title": "Неловкость",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-39.webp",
+    "thumbnail": "/cards/library/palette-39-thumb.webp"
+  },
+  {
+    "id": 8039,
+    "title": "Уверенность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-40.webp",
+    "thumbnail": "/cards/library/palette-40-thumb.webp"
   }
 ]
