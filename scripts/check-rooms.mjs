@@ -11,10 +11,10 @@ try{
  check(defaultState.mode==='open'&&defaultState.deck.every(c=>c.cardId!==null),'A new table starts with an open deck for both participants');
  const room=await create({deckId:'resources',mode:'closed'});let host=await get(room),guest=await get(room,true);
  check(host.role==='host'&&guest.role==='guest','Separate roles');
- check(host.deck.length===36&&host.table.length===0,'New free table');
+ check(host.deck.length===22&&host.table.length===0,'New free table');
  check(host.mode==='closed'&&host.deck.every(c=>c.cardId===null),'Closed deck does not disclose faces');
  check(!('guestToken'in guest)&&!JSON.stringify(guest).includes(room.hostToken),'No credentials in guest data');
- check(new Set(host.deck.map(c=>c.uid)).size===36,'Stable unique identities');
+ check(new Set(host.deck.map(c=>c.uid)).size===22,'Stable unique identities');
  check((await req(`/api/rooms/${room.id}`)).status===403,'Room needs a capability token');
  const other=await create({deckId:'people'});
  check((await get(other)).deck.length===14,'Deck selector uses a real second deck');
@@ -41,7 +41,7 @@ try{
  check((await act(room,{action:'draw',faceUp:false},true)).status===200&&(await get(room)).table.length===3,'Random unused card');
  const preserved=(await get(room)).table;
  check((await act(room,{action:'all',faceUp:true})).status===200,'Remaining deck on table');
- host=await get(room);check(host.deck.length===0&&host.table.length===36&&new Set(host.table.map(c=>c.uid)).size===36,'All cards occur exactly once');
+ host=await get(room);check(host.deck.length===0&&host.table.length===22&&new Set(host.table.map(c=>c.uid)).size===22,'All cards occur exactly once');
  for(const c of preserved)check(JSON.stringify(host.table.find(t=>t.uid===c.uid))===JSON.stringify(c),'Bulk deal preserves existing cards');
  const added=host.table.filter(c=>!preserved.some(p=>p.uid===c.uid));check(added.every(c=>!host.table.some(t=>t.uid!==c.uid&&c.x<t.x+154&&c.x+154>t.x&&c.y<t.y+220&&c.y+220>t.y)),'Bulk placement avoids existing cards and each other');
  check((await act(room,{action:'clear'},true)).status===403,'Only host can clear');
@@ -54,10 +54,10 @@ try{
  check(firstOp.status===200&&replay.status===200&&firstOp.data.version===replay.data.version,'Network retry is idempotent');
  check((await act(room,{action:'move',uid:first,x:-1,y:0},true)).status===400,'Invalid coordinates rejected');
  check((await act(room,{action:'clear'})).status===200,'Host clears');
- host=await get(room);check(host.table.length===0&&host.deck.length===36,'Clear returns all to ribbon');
- const snapshot=await create({deckId:'resources',mode:'open',initialCards:[{cardId:0,number:21,x:900,y:140,faceUp:false},{cardId:1,number:9,x:450,y:180,faceUp:true}]});
- const snap=await get(snapshot);check(snap.table[0].number===21&&snap.table[1].number===9&&new Set([...snap.table,...snap.deck].map(c=>c.number)).size===36,'Starting a session preserves unique card numbers');
- check((await get(snapshot)).table.length===2&&(await get(snapshot)).deck.length===34,'Starting a session preserves demo layout');
+ host=await get(room);check(host.table.length===0&&host.deck.length===22,'Clear returns all to ribbon');
+ const snapshot=await create({deckId:'resources',mode:'open',initialCards:[{cardId:2,number:21,x:900,y:140,faceUp:false},{cardId:5,number:9,x:450,y:180,faceUp:true}]});
+ const snap=await get(snapshot);check(snap.table[0].number===21&&snap.table[1].number===9&&new Set([...snap.table,...snap.deck].map(c=>c.number)).size===22,'Starting a session preserves unique card numbers');
+ check((await get(snapshot)).table.length===2&&(await get(snapshot)).deck.length===20,'Starting a session preserves demo layout');
  const large=await create({deckId:'archetypes',mode:'open'});
  check((await get(large)).deck.length===60,'Expanded archetype deck has 60 cards');
  const dealt=await act(large,{action:'all',faceUp:true});check(dealt.status===200&&dealt.data.table.length===60,'All 60 cards fit on the free table');

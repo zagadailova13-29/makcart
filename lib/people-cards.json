@@ -89,5 +89,54 @@
     "theme": "Люди и отношения",
     "image": "/cards/library/people-27.webp",
     "thumbnail": "/cards/library/people-27-thumb.webp"
+  },
+  {
+    "id": 6030,
+    "title": "Спасатель",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-28.webp",
+    "thumbnail": "/cards/library/people-28-thumb.webp"
+  },
+  {
+    "id": 6031,
+    "title": "Неравенство",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-29.webp",
+    "thumbnail": "/cards/library/people-29-thumb.webp"
+  },
+  {
+    "id": 6032,
+    "title": "Ожидания",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-30.webp",
+    "thumbnail": "/cards/library/people-30-thumb.webp"
+  },
+  {
+    "id": 6033,
+    "title": "Семейные корни",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-31.webp",
+    "thumbnail": "/cards/library/people-31-thumb.webp"
+  },
+  {
+    "id": 6034,
+    "title": "Расставание",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-32.webp",
+    "thumbnail": "/cards/library/people-32-thumb.webp"
+  },
+  {
+    "id": 6035,
+    "title": "Прощение",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-33.webp",
+    "thumbnail": "/cards/library/people-33-thumb.webp"
+  },
+  {
+    "id": 6036,
+    "title": "Совместный рост",
+    "theme": "Люди и отношения",
+    "image": "/cards/library/people-34.webp",
+    "thumbnail": "/cards/library/people-34-thumb.webp"
   }
 ]
