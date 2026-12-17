@@ -5,8 +5,8 @@ const require=createRequire(import.meta.url);
 const pack=readdirSync('node_modules/.pnpm').find(name=>name.startsWith('sharp@'));
 const sharp=require(`${process.cwd()}/node_modules/.pnpm/${pack}/node_modules/sharp`);
 const manifest=JSON.parse(readFileSync('design/intimacy-import.json','utf8'));
-assert.equal(manifest.cards.length,28);
-assert.equal(new Set(manifest.cards.map(c=>c.id)).size,28);
+assert.equal(manifest.cards.length,39);
+assert.equal(new Set(manifest.cards.map(c=>c.id)).size,39);
 mkdirSync('public/cards/library',{recursive:true});
 const cards=[];
 for(const [index,card] of manifest.cards.entries()){
