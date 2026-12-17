@@ -1,0 +1,58 @@
+[
+  {
+    "id": 8000,
+    "title": "Радость",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-01.webp",
+    "thumbnail": "/cards/library/palette-01-thumb.webp"
+  },
+  {
+    "id": 8001,
+    "title": "Восторг",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-02.webp",
+    "thumbnail": "/cards/library/palette-02-thumb.webp"
+  },
+  {
+    "id": 8002,
+    "title": "Удовольствие",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-03.webp",
+    "thumbnail": "/cards/library/palette-03-thumb.webp"
+  },
+  {
+    "id": 8003,
+    "title": "Благодарность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-04.webp",
+    "thumbnail": "/cards/library/palette-04-thumb.webp"
+  },
+  {
+    "id": 8004,
+    "title": "Вдохновение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-05.webp",
+    "thumbnail": "/cards/library/palette-05-thumb.webp"
+  },
+  {
+    "id": 8005,
+    "title": "Гордость",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-06.webp",
+    "thumbnail": "/cards/library/palette-06-thumb.webp"
+  },
+  {
+    "id": 8006,
+    "title": "Надежда",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-07.webp",
+    "thumbnail": "/cards/library/palette-07-thumb.webp"
+  },
+  {
+    "id": 8007,
+    "title": "Воодушевление",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-08.webp",
+    "thumbnail": "/cards/library/palette-08-thumb.webp"
+  }
+]

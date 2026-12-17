@@ -1,0 +1,45 @@
+{
+  "style": "Create one original vertical 2:3 full bleed figurative acrylic painting for an emotional association card. Reference ONLY for the painterly style: assertive broad flat bristle marks, expressive angular broken edges, scumbled canvas showing through, tactile impasto, cobalt ultramarine and Prussian blue with turquoise streaks, warm ochre sunlit accents, lyrical, human, restrained. No frame, no rounded corners, no words, no signature. No digital airbrush, no photographic look. A new scene, do not copy the reference composition. ",
+  "cards": [
+    {
+      "title": "Радость",
+      "prompt": "Full-length exuberant dark-haired woman aged 40 dancing barefoot with arms thrown out, head thrown back laughing, swirling loose white dress, one foot splashing on wet blue pavement. Visible raining short strokes of pure golden yellow all around her.",
+      "filename": "palette-01"
+    },
+    {
+      "title": "Восторг",
+      "prompt": "A small solitary adult man in ochre coat seen from behind on the lower edge of a dark rocky headland, gaze lifted in awe under the enormous endless starry night sky. A sweeping luminous diagonal river of stars painted in tiny thick cream flecks over indigo.",
+      "filename": "palette-02"
+    },
+    {
+      "title": "Удовольствие",
+      "prompt": "Intimate close-up profile of a 42-year-old woman with dark curls, chin slightly raised and eyes closed with a quiet smile, warm streaks of late sunlight across her cheek and closed eyelids, cooling blue shadows of leaves, ultramarine background.",
+      "filename": "palette-03"
+    },
+    {
+      "title": "Благодарность",
+      "prompt": "Close-up of two anatomically natural brown human hands tenderly cupped side by side, palms up holding a pool of radiant warm golden light. White linen cuffs from lower corners. Golden reflections on fingertips, luminous teal and navy painted background. Only two hands, no face.",
+      "filename": "palette-04"
+    },
+    {
+      "title": "Вдохновение",
+      "prompt": "An open book lying on a dark blue table at the bottom. A small flock of vividly different vermilion, turquoise, lemon yellow and orange birds unfurls in flight from between the pages, spiralling up through a luminous blue sky. No lettering.",
+      "filename": "palette-05"
+    },
+    {
+      "title": "Гордость",
+      "prompt": "A full-length middle-aged female climber in a rust red windbreaker and dark blue hiking trousers stands tall, hands on hips in three quarter view atop a jagged mountain summit, surveying vast layers of sapphire peaks and sunlit clouds below. Calm confident posture.",
+      "filename": "palette-06"
+    },
+    {
+      "title": "Надежда",
+      "prompt": "Ground level close-up. One tiny vivid lime green seedling with two luminous leaves emerging from a deep fissure in dry cracked ochre earth. Great angular puzzle-like earth plates with cobalt shadows fill foreground, distant strip of pale golden dawn against deep blue.",
+      "filename": "palette-07"
+    },
+    {
+      "title": "Воодушевление",
+      "prompt": "An energetic adult man with black hair, white shirt and rolled sleeves seen from behind runs across a windswept green coastal meadow flying a single bright vermilion diamond kite high in an azure sky. One fine taut visible line leads from his raised hand to the kite, long dancing yellow ribbon tail, swift clouds.",
+      "filename": "palette-08"
+    }
+  ]
+}

@@ -52,3 +52,10 @@
  .table-dialog:has(.viewer-nav) .large-card{height:calc(100dvh - 180px);min-height:140px}
  .viewer-nav{margin-top:6px}
 }
+
+.is-palette-deck .ribbon-card{width:132px;min-width:132px}
+.is-palette-deck .ribbon-card .card-name{font-size:14px;color:#193858}
+@media(max-width:700px){
+ .is-palette-deck .deck-strip{height:194px}
+ .is-palette-deck .ribbon-card .card-surface{height:150px}
+}
