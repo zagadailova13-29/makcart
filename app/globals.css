@@ -72,3 +72,15 @@
   line-height: 1.32;
   overflow-wrap: anywhere;
 }
+
+.dialogue-card {
+  background-position: center bottom;
+  background-size: 100% 100%;
+  color: #423341;
+}
+.dialogue-card > span {
+  padding: 0 5cqw;
+  font-size: min(10.6cqw, 40px);
+  line-height: 1.32;
+  text-shadow: none;
+}

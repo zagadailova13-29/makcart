@@ -1,3 +1,4 @@
+import dialogueCards from './dialogue-cards.json';
 import silentCards from './silent-cards.json';
 import voiceCards from './voice-cards.json';
 import paletteCards from './palette-cards.json';
@@ -20,13 +21,13 @@ const entries: [string, number][] = [
   ["Опора",5],["Забота",5],["Достаточно",5],["Своя сторона",5],["Возвращение",5],
 ];
 export const DECK = entries.map(([title, theme], id) => ({ id, title, theme: THEMES[theme], image: `/cards/card-${String(id + 1).padStart(2,"0")}.webp`, thumbnail: `/cards/thumb-${String(id + 1).padStart(2,"0")}.webp` }));
-export type DeckId = "resources" | "people" | "archetypes" | "inner-support" | "farewell" | "intimacy" | "lotus" | "memory" | "palette" | "voice" | "silent";
+export type DeckId = "resources" | "people" | "archetypes" | "inner-support" | "farewell" | "intimacy" | "lotus" | "memory" | "palette" | "voice" | "silent" | "dialogue";
 export const RESOURCE_DECK = DECK.map((card,index)=>({...card,title:`Образ ${index+1}`}));
 export const ARCHETYPE_DECK = archetypeCards;
 export const INNER_SUPPORT_DECK = innerSupportCards;
 const PEOPLE_BASE_CARDS = RESOURCE_DECK.filter(card=>[0,1,3,4,6,10,12,15,18,20,23,25,30,34].includes(card.id));
 const peopleBaseIds = new Set(PEOPLE_BASE_CARDS.map(card=>card.id));
-export const DECKS = [{id:"resources" as DeckId,title:"Отражения",cards:RESOURCE_DECK.filter(card=>!peopleBaseIds.has(card.id))},{id:"people" as DeckId,title:"Люди и отношения",cards:[...PEOPLE_BASE_CARDS,...peopleCards]},{id:"archetypes" as DeckId,title:"Архетипические карты",cards:ARCHETYPE_DECK},{id:"inner-support" as DeckId,title:"Внутренняя опора",cards:INNER_SUPPORT_DECK},{id:"farewell" as DeckId,title:"Проститься, чтобы жить",cards:farewellCards},{id:"intimacy" as DeckId,title:"Между нами",cards:intimacyCards},{id:"lotus" as DeckId,title:"Путь лотоса",cards:lotusCards},{id:"memory" as DeckId,title:"Нить памяти",cards:memoryCards},{id:"palette" as DeckId,title:"Палитра чувств",cards:paletteCards},{id:"voice" as DeckId,title:"Голос чувств",cards:voiceCards},{id:"silent" as DeckId,title:"То, о чём молчу",cards:silentCards}].filter(deck=>deck.cards.length>0);
+export const DECKS = [{id:"resources" as DeckId,title:"Отражения",cards:RESOURCE_DECK.filter(card=>!peopleBaseIds.has(card.id))},{id:"people" as DeckId,title:"Люди и отношения",cards:[...PEOPLE_BASE_CARDS,...peopleCards]},{id:"archetypes" as DeckId,title:"Архетипические карты",cards:ARCHETYPE_DECK},{id:"inner-support" as DeckId,title:"Внутренняя опора",cards:INNER_SUPPORT_DECK},{id:"farewell" as DeckId,title:"Проститься, чтобы жить",cards:farewellCards},{id:"intimacy" as DeckId,title:"Между нами",cards:intimacyCards},{id:"lotus" as DeckId,title:"Путь лотоса",cards:lotusCards},{id:"memory" as DeckId,title:"Нить памяти",cards:memoryCards},{id:"palette" as DeckId,title:"Палитра чувств",cards:paletteCards},{id:"voice" as DeckId,title:"Голос чувств",cards:voiceCards},{id:"silent" as DeckId,title:"То, о чём молчу",cards:silentCards},{id:"dialogue" as DeckId,title:"Разговор с собой",cards:dialogueCards}].filter(deck=>deck.cards.length>0);
 export function getDeck(id: DeckId) { return DECKS.find(deck=>deck.id===id) ?? DECKS[0]; }
 export type SpreadId = "single" | "boundaries" | "window";
 export type SelectionMode = "open" | "blind";
