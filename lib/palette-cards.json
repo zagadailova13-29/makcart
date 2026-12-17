@@ -166,5 +166,61 @@
     "theme": "Палитра чувств",
     "image": "/cards/library/palette-24.webp",
     "thumbnail": "/cards/library/palette-24-thumb.webp"
+  },
+  {
+    "id": 8024,
+    "title": "Гнев",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-25.webp",
+    "thumbnail": "/cards/library/palette-25-thumb.webp"
+  },
+  {
+    "id": 8025,
+    "title": "Раздражение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-26.webp",
+    "thumbnail": "/cards/library/palette-26-thumb.webp"
+  },
+  {
+    "id": 8026,
+    "title": "Ярость",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-27.webp",
+    "thumbnail": "/cards/library/palette-27-thumb.webp"
+  },
+  {
+    "id": 8027,
+    "title": "Обида",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-28.webp",
+    "thumbnail": "/cards/library/palette-28-thumb.webp"
+  },
+  {
+    "id": 8028,
+    "title": "Негодование",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-29.webp",
+    "thumbnail": "/cards/library/palette-29-thumb.webp"
+  },
+  {
+    "id": 8029,
+    "title": "Ревность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-30.webp",
+    "thumbnail": "/cards/library/palette-30-thumb.webp"
+  },
+  {
+    "id": 8030,
+    "title": "Зависть",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-31.webp",
+    "thumbnail": "/cards/library/palette-31-thumb.webp"
+  },
+  {
+    "id": 8031,
+    "title": "Отвращение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-32.webp",
+    "thumbnail": "/cards/library/palette-32-thumb.webp"
   }
 ]

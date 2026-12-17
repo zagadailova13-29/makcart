@@ -120,6 +120,46 @@
       "title": "Беспокойство",
       "prompt": "A worried middle-aged dark-haired woman in a high collar ochre coat in the lower foreground, head tilted up. A restless flock of MANY black birds circling chaotically directly above her head with wings at varied angles, whirling wind, swirling blue and silver storm sky.",
       "filename": "palette-24"
+    },
+    {
+      "title": "Гнев",
+      "prompt": "A massive volcanic cone in full eruption at twilight, molten vermilion lava fountains exploding upward from the crater, orange rivers running down the black slopes reflected in a cobalt lake. Thick billowing ultramarine smoke and flying sparks, no people.",
+      "filename": "palette-25"
+    },
+    {
+      "title": "Раздражение",
+      "prompt": "Waist up portrait of an annoyed dark-haired adult man in rolled pale blue shirtsleeves wincing, eyebrows tight, shoulders tense. Surrounded on every side by a dense profusion of prickly thistles, thorny brambles and sharp blue-green cactus pads crowding close to his sleeves. No injury.",
+      "filename": "palette-26"
+    },
+    {
+      "title": "Ярость",
+      "prompt": "A single towering whirlwind of pure fire, a sinuous twisting orange and red fire tornado spiraling with gold sparks from dark flat ground into an intense cobalt storm sky. Distinct curving vortex of flames. No people, no mountain, no volcano.",
+      "filename": "palette-27"
+    },
+    {
+      "title": "Обида",
+      "prompt": "An adult woman with short dark hair in a navy sweater looks down with hurt, pursed lips, holding a large translucent heart-shaped glass sculpture against her chest. Clearly defined heart silhouette, a very visible branching crack down the middle, glowing golden edges. Glass object held in both hands, no wound.",
+      "filename": "palette-28"
+    },
+    {
+      "title": "Негодование",
+      "prompt": "A dark-haired adult woman in a flapping ochre overcoat stands tall with feet firmly planted, chin raised defiantly facing a tremendous headwind. Profile against horizontal strokes of storm-blue sky. Coat and scarf whipping backwards, leaves streak past her, low viewpoint.",
+      "filename": "palette-29"
+    },
+    {
+      "title": "Ревность",
+      "prompt": "Exactly three adults. On the left two small figures of a couple in warm shafts of light tenderly face one another. On the right in foreground a third separate human figure in deep navy shadow seen from behind, watching them from a distance. Strong theatrical chiaroscuro.",
+      "filename": "palette-30"
+    },
+    {
+      "title": "Зависть",
+      "prompt": "Two neighboring gardens divided by a TALL perfectly clear glass wall that recedes diagonally in perspective. Thin bright reflective glass edge and streaks of reflected sky. Left is sparse, dry and blue-grey with withered plants. Right is lush, sunlit and overflowing with vibrant yellow, scarlet and pink blossoms. No people.",
+      "filename": "palette-31"
+    },
+    {
+      "title": "Отвращение",
+      "prompt": "Expressive close-up still life. One anatomically natural adult hand reaches from the left, palm turned away from its owner, recoiling fingers pushing away a strange, unfamiliar, knobby moss-green object on a dark cobalt tabletop. Only fingertips making contact, thumb raised in distaste. No face, no gore.",
+      "filename": "palette-32"
     }
   ]
 }
