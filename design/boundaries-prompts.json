@@ -1,0 +1,45 @@
+{
+  "style": "Single vertical portrait 2:3 associative art card, full bleed off-white textured watercolor paper. Match the attached illustration's minimalist contemporary surrealism, translucent faceless flat silhouettes, large organic washes with delicate pooled pigment edges, layered color shapes, subtle scale shifts, poetic negative space. Restrained palette of sage, terracotta, dusty pink, grey-blue, sand and pine green. Keep only the painting technique from the reference, replace composition and subjects completely. No text, lettering, signature, frame, black surround, or rounded corners. Scene: ",
+  "cards": [
+    {
+      "title": "Моё пространство",
+      "prompt": "One tiny dark pine-green standing human alone INSIDE a large transparent pale blue spherical bubble, encircled on the outside by five larger faceless sage and terracotta people. Broad clear empty air inside the sphere.",
+      "filename": "boundaries-01"
+    },
+    {
+      "title": "Территория",
+      "prompt": "Bird's eye, two adjacent garden plots like two organic watercolor islands, separated by a single low neatly trimmed pine-green hedge across the middle. One garden has soft round sage trees and dusty rose flowers, the other terracotta garden beds and upright cypress trees. A winding sandy path in each.",
+      "filename": "boundaries-02"
+    },
+    {
+      "title": "Мой мир",
+      "prompt": "A small person standing in the center of a room shaped like an open folded paper cube. Its two pastel interior walls are decorated with painted memories and wishes: a childhood swing, a little sailboat at sea, distant mountains, a pair of embracing figures and a flying bird. Large simple motifs.",
+      "filename": "boundaries-03"
+    },
+    {
+      "title": "Вторжение",
+      "prompt": "Minimal surreal cutaway of the earth. A large sage tree on the left and a lone delicate dusty pink flowering plant on the right. Beneath the clean ground line the tree's oversized branching terracotta roots visibly invade the flower's space, encircling its tiny roots.",
+      "filename": "boundaries-04"
+    },
+    {
+      "title": "Открытое окно",
+      "prompt": "A faceless terracotta adult seen from behind inside a home pushing the two pale blue casement windows wide open with their own hands. A flowing sage curtain and distant pine hills seen through the opening. Soft breeze.",
+      "filename": "boundaries-05"
+    },
+    {
+      "title": "Невидимая черта",
+      "prompt": "A flat sandy beach from above. One conspicuous long straight vertical furrow drawn in the sand runs from top center to bottom center, dividing the entire image into LEFT and RIGHT halves. Place a tiny pine-green adult on the far LEFT quarter facing right and a tiny terracotta adult on the far RIGHT quarter facing left, both at exactly mid-height. Large clear gaps of blank sand between both people and the central vertical dividing line. Soft translucent shadows, minimal spare composition.",
+      "filename": "boundaries-06"
+    },
+    {
+      "title": "Переполненность",
+      "prompt": "A small isolated dusty rose person squeezed in the middle of a dense crowd of tall oversized faceless human shapes. Layered translucent sage, cool blue and terracotta bodies pressing close together, almost no air around the central figure. A strong feeling of being crowded.",
+      "filename": "boundaries-07"
+    },
+    {
+      "title": "Право на уединение",
+      "prompt": "One lone small adult curled in a terracotta armchair by a lamp in a cozy square warm sand-colored room with a plant, seen in cutaway like an island floating in the middle of a busy grey-blue city. Around it tall buildings and streams of tiny walking people outside, contrasting stillness within.",
+      "filename": "boundaries-08"
+    }
+  ]
+}

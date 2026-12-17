@@ -1,0 +1,58 @@
+[
+  {
+    "id": 12000,
+    "title": "Образ 1",
+    "theme": "Границы близости",
+    "image": "/cards/library/boundaries-01.webp",
+    "thumbnail": "/cards/library/boundaries-01-thumb.webp"
+  },
+  {
+    "id": 12001,
+    "title": "Образ 2",
+    "theme": "Границы близости",
+    "image": "/cards/library/boundaries-02.webp",
+    "thumbnail": "/cards/library/boundaries-02-thumb.webp"
+  },
+  {
+    "id": 12002,
+    "title": "Образ 3",
+    "theme": "Границы близости",
+    "image": "/cards/library/boundaries-03.webp",
+    "thumbnail": "/cards/library/boundaries-03-thumb.webp"
+  },
+  {
+    "id": 12003,
+    "title": "Образ 4",
+    "theme": "Границы близости",
+    "image": "/cards/library/boundaries-04.webp",
+    "thumbnail": "/cards/library/boundaries-04-thumb.webp"
+  },
+  {
+    "id": 12004,
+    "title": "Образ 5",
+    "theme": "Границы близости",
+    "image": "/cards/library/boundaries-05.webp",
+    "thumbnail": "/cards/library/boundaries-05-thumb.webp"
+  },
+  {
+    "id": 12005,
+    "title": "Образ 6",
+    "theme": "Границы близости",
+    "image": "/cards/library/boundaries-06.webp",
+    "thumbnail": "/cards/library/boundaries-06-thumb.webp"
+  },
+  {
+    "id": 12006,
+    "title": "Образ 7",
+    "theme": "Границы близости",
+    "image": "/cards/library/boundaries-07.webp",
+    "thumbnail": "/cards/library/boundaries-07-thumb.webp"
+  },
+  {
+    "id": 12007,
+    "title": "Образ 8",
+    "theme": "Границы близости",
+    "image": "/cards/library/boundaries-08.webp",
+    "thumbnail": "/cards/library/boundaries-08-thumb.webp"
+  }
+]
