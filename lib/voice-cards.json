@@ -1,0 +1,258 @@
+[
+  {
+    "id": 9000,
+    "title": "Сейчас я чувствую…",
+    "text": "Сейчас я чувствую…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-1.webp",
+    "thumbnail": "/cards/library/voice-1.webp"
+  },
+  {
+    "id": 9001,
+    "title": "Мне трудно признаться себе в том, что…",
+    "text": "Мне трудно признаться себе в том, что…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-2.webp",
+    "thumbnail": "/cards/library/voice-2.webp"
+  },
+  {
+    "id": 9002,
+    "title": "Чаще всего я испытываю…",
+    "text": "Чаще всего я испытываю…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-3.webp",
+    "thumbnail": "/cards/library/voice-3.webp"
+  },
+  {
+    "id": 9003,
+    "title": "Я стараюсь не замечать…",
+    "text": "Я стараюсь не замечать…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-4.webp",
+    "thumbnail": "/cards/library/voice-4.webp"
+  },
+  {
+    "id": 9004,
+    "title": "Мне сложно выражать…",
+    "text": "Мне сложно выражать…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-1.webp",
+    "thumbnail": "/cards/library/voice-1.webp"
+  },
+  {
+    "id": 9005,
+    "title": "Я запрещаю себе чувствовать…",
+    "text": "Я запрещаю себе чувствовать…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-2.webp",
+    "thumbnail": "/cards/library/voice-2.webp"
+  },
+  {
+    "id": 9006,
+    "title": "Когда мне больно, я…",
+    "text": "Когда мне больно, я…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-3.webp",
+    "thumbnail": "/cards/library/voice-3.webp"
+  },
+  {
+    "id": 9007,
+    "title": "Когда я злюсь, мне хочется…",
+    "text": "Когда я злюсь, мне хочется…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-4.webp",
+    "thumbnail": "/cards/library/voice-4.webp"
+  },
+  {
+    "id": 9008,
+    "title": "За моей тревогой скрывается…",
+    "text": "За моей тревогой скрывается…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-1.webp",
+    "thumbnail": "/cards/library/voice-1.webp"
+  },
+  {
+    "id": 9009,
+    "title": "Моя грусть напоминает мне о…",
+    "text": "Моя грусть напоминает мне о…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-2.webp",
+    "thumbnail": "/cards/library/voice-2.webp"
+  },
+  {
+    "id": 9010,
+    "title": "Больше всего я боюсь почувствовать…",
+    "text": "Больше всего я боюсь почувствовать…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-3.webp",
+    "thumbnail": "/cards/library/voice-3.webp"
+  },
+  {
+    "id": 9011,
+    "title": "Мне стыдно, когда…",
+    "text": "Мне стыдно, когда…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-4.webp",
+    "thumbnail": "/cards/library/voice-4.webp"
+  },
+  {
+    "id": 9012,
+    "title": "Я чувствую вину за…",
+    "text": "Я чувствую вину за…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-1.webp",
+    "thumbnail": "/cards/library/voice-1.webp"
+  },
+  {
+    "id": 9013,
+    "title": "Моя обида связана с…",
+    "text": "Моя обида связана с…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-2.webp",
+    "thumbnail": "/cards/library/voice-2.webp"
+  },
+  {
+    "id": 9014,
+    "title": "Мне особенно одиноко, когда…",
+    "text": "Мне особенно одиноко, когда…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-3.webp",
+    "thumbnail": "/cards/library/voice-3.webp"
+  },
+  {
+    "id": 9015,
+    "title": "Моё тело говорит мне о…",
+    "text": "Моё тело говорит мне о…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-4.webp",
+    "thumbnail": "/cards/library/voice-4.webp"
+  },
+  {
+    "id": 9016,
+    "title": "Если бы мои чувства могли говорить…",
+    "text": "Если бы мои чувства могли говорить…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-1.webp",
+    "thumbnail": "/cards/library/voice-1.webp"
+  },
+  {
+    "id": 9017,
+    "title": "Моё чувство пытается защитить меня от…",
+    "text": "Моё чувство пытается защитить меня от…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-2.webp",
+    "thumbnail": "/cards/library/voice-2.webp"
+  },
+  {
+    "id": 9018,
+    "title": "За этим переживанием стоит потребность в…",
+    "text": "За этим переживанием стоит потребность в…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-3.webp",
+    "thumbnail": "/cards/library/voice-3.webp"
+  },
+  {
+    "id": 9019,
+    "title": "Я хотел(а) бы разрешить себе…",
+    "text": "Я хотел(а) бы разрешить себе…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-4.webp",
+    "thumbnail": "/cards/library/voice-4.webp"
+  },
+  {
+    "id": 9020,
+    "title": "Мне не хватает…",
+    "text": "Мне не хватает…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-1.webp",
+    "thumbnail": "/cards/library/voice-1.webp"
+  },
+  {
+    "id": 9021,
+    "title": "Я чувствую себя в безопасности, когда…",
+    "text": "Я чувствую себя в безопасности, когда…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-2.webp",
+    "thumbnail": "/cards/library/voice-2.webp"
+  },
+  {
+    "id": 9022,
+    "title": "Я чувствую близость, когда…",
+    "text": "Я чувствую близость, когда…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-3.webp",
+    "thumbnail": "/cards/library/voice-3.webp"
+  },
+  {
+    "id": 9023,
+    "title": "Мне хочется, чтобы другие понимали…",
+    "text": "Мне хочется, чтобы другие понимали…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-4.webp",
+    "thumbnail": "/cards/library/voice-4.webp"
+  },
+  {
+    "id": 9024,
+    "title": "В детстве мне не разрешали чувствовать…",
+    "text": "В детстве мне не разрешали чувствовать…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-1.webp",
+    "thumbnail": "/cards/library/voice-1.webp"
+  },
+  {
+    "id": 9025,
+    "title": "Мне хотелось бы чаще испытывать…",
+    "text": "Мне хотелось бы чаще испытывать…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-2.webp",
+    "thumbnail": "/cards/library/voice-2.webp"
+  },
+  {
+    "id": 9026,
+    "title": "Мне помогает справляться с эмоциями…",
+    "text": "Мне помогает справляться с эмоциями…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-3.webp",
+    "thumbnail": "/cards/library/voice-3.webp"
+  },
+  {
+    "id": 9027,
+    "title": "Я могу поддержать себя, если…",
+    "text": "Я могу поддержать себя, если…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-4.webp",
+    "thumbnail": "/cards/library/voice-4.webp"
+  },
+  {
+    "id": 9028,
+    "title": "Сегодня мне важно позаботиться о…",
+    "text": "Сегодня мне важно позаботиться о…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-1.webp",
+    "thumbnail": "/cards/library/voice-1.webp"
+  },
+  {
+    "id": 9029,
+    "title": "Я могу быть рядом со своим чувством, если…",
+    "text": "Я могу быть рядом со своим чувством, если…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-2.webp",
+    "thumbnail": "/cards/library/voice-2.webp"
+  },
+  {
+    "id": 9030,
+    "title": "Я благодарен(на) себе за…",
+    "text": "Я благодарен(на) себе за…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-3.webp",
+    "thumbnail": "/cards/library/voice-3.webp"
+  },
+  {
+    "id": 9031,
+    "title": "Сегодня я разрешаю себе чувствовать…",
+    "text": "Сегодня я разрешаю себе чувствовать…",
+    "theme": "Голос чувств",
+    "image": "/cards/library/voice-4.webp",
+    "thumbnail": "/cards/library/voice-4.webp"
+  }
+]

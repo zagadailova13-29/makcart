@@ -59,3 +59,16 @@
  .is-palette-deck .deck-strip{height:194px}
  .is-palette-deck .ribbon-card .card-surface{height:150px}
 }
+
+.voice-card {
+  background: #fff9ed center / cover no-repeat;
+  color: #273b45;
+}
+.voice-card::before, .voice-card::after { content: none; }
+.voice-card > span {
+  min-width: 0;
+  padding: 0 6cqw;
+  font-size: min(11.5cqw, 42px);
+  line-height: 1.32;
+  overflow-wrap: anywhere;
+}
