@@ -1,4 +1,4 @@
-import { DECKS, getDeck, type DeckId } from './deck';
+import { DEFAULT_DECK, DECKS, getDeck, type DeckId } from './deck';
 import type { PublicTable, RoomAction, Mode, Template } from './contracts';
 export const TABLE_WIDTH=10000,TABLE_HEIGHT=10000,CARD_WIDTH=154,CARD_HEIGHT=220;
 type Position={uid:string;x:number;y:number;faceUp:boolean;z:number;rotation?:number;size?:number};
@@ -7,7 +7,7 @@ export class TableError extends Error{constructor(message:string,public status=4
 export function isDeck(value:unknown):value is DeckId{return DECKS.some(d=>d.id===value);}
 function randomIndex(bound:number){const limit=Math.floor(0x100000000/bound)*bound;let n:number;do{n=crypto.getRandomValues(new Uint32Array(1))[0];}while(n>=limit);return n%bound;}
 function shuffled<T>(input:T[]){const result=[...input];for(let i=result.length-1;i>0;i--){const j=randomIndex(i+1);[result[i],result[j]]=[result[j],result[i]];}return result;}
-export function createTable(deckId:DeckId='resources'):StoredTable{
+export function createTable(deckId:DeckId=DEFAULT_DECK):StoredTable{
  const faces:StoredTable['faces']={};const order=shuffled(getDeck(deckId).cards).map((card,index)=>{const uid=crypto.randomUUID();faces[uid]={cardId:card.id,number:index+1};return uid;});
  return{kind:'free-table-v1',deckId,mode:'open',showNumbers:true,template:'none',faces,order,table:[],applied:[]};
 }

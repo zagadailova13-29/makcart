@@ -1,3 +1,4 @@
+import { DEFAULT_DECK } from './deck';
 import { env } from 'cloudflare:workers';
 import { createTable, publicTable, applyTableAction, readStoredTable, isDeck, TableError, type StoredTable } from './table-model';
 import type { RoomState, RoomAction } from './contracts';
@@ -23,8 +24,8 @@ async function authorize(r:Request,id:string):Promise<{error:Response}|{row:Row;
 }
 export async function createRoom(r:Request){
  if(!sameOrigin(r))return reply({error:'Запрос отклонён.'},403);
- const input=await body(r);if(!input||!isDeck(input.deckId??'resources'))return reply({error:'Колода не найдена.'},400);
- let state=createTable((input.deckId??'resources') as StoredTable['deckId']);
+ const input=await body(r);if(!input||!isDeck(input.deckId??DEFAULT_DECK))return reply({error:'Колода не найдена.'},400);
+ let state=createTable((input.deckId??DEFAULT_DECK) as StoredTable['deckId']);
  try{
   if(input.mode!==undefined)state=applyTableAction(state,{action:'mode',mode:input.mode} as RoomAction);
   if(input.showNumbers!==undefined)state=applyTableAction(state,{action:'numbering',value:input.showNumbers} as RoomAction);

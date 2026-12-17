@@ -84,3 +84,15 @@
   line-height: 1.32;
   text-shadow: none;
 }
+
+.boundary-card {
+  container-type: inline-size;
+  background: #fbf8f2;
+  color: #294b41;
+}
+.boundary-card .card-name {
+  font: 500 min(10cqw, 28px)/1.15 Georgia, serif;
+  padding: 3cqw 2cqw 4cqw;
+  text-wrap: balance;
+  hyphens: none;
+}
