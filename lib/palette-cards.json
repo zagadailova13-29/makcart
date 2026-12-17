@@ -278,5 +278,173 @@
     "theme": "Палитра чувств",
     "image": "/cards/library/palette-40.webp",
     "thumbnail": "/cards/library/palette-40-thumb.webp"
+  },
+  {
+    "id": 8040,
+    "title": "Любовь",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-41.webp",
+    "thumbnail": "/cards/library/palette-41-thumb.webp"
+  },
+  {
+    "id": 8041,
+    "title": "Нежность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-42.webp",
+    "thumbnail": "/cards/library/palette-42-thumb.webp"
+  },
+  {
+    "id": 8042,
+    "title": "Доверие",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-43.webp",
+    "thumbnail": "/cards/library/palette-43-thumb.webp"
+  },
+  {
+    "id": 8043,
+    "title": "Влюблённость",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-44.webp",
+    "thumbnail": "/cards/library/palette-44-thumb.webp"
+  },
+  {
+    "id": 8044,
+    "title": "Страсть",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-45.webp",
+    "thumbnail": "/cards/library/palette-45-thumb.webp"
+  },
+  {
+    "id": 8045,
+    "title": "Привязанность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-46.webp",
+    "thumbnail": "/cards/library/palette-46-thumb.webp"
+  },
+  {
+    "id": 8046,
+    "title": "Сострадание",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-47.webp",
+    "thumbnail": "/cards/library/palette-47-thumb.webp"
+  },
+  {
+    "id": 8047,
+    "title": "Чувство принадлежности",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-48.webp",
+    "thumbnail": "/cards/library/palette-48-thumb.webp"
+  },
+  {
+    "id": 8048,
+    "title": "Спокойствие",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-49.webp",
+    "thumbnail": "/cards/library/palette-49-thumb.webp"
+  },
+  {
+    "id": 8049,
+    "title": "Умиротворение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-50.webp",
+    "thumbnail": "/cards/library/palette-50-thumb.webp"
+  },
+  {
+    "id": 8050,
+    "title": "Облегчение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-51.webp",
+    "thumbnail": "/cards/library/palette-51-thumb.webp"
+  },
+  {
+    "id": 8051,
+    "title": "Безопасность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-52.webp",
+    "thumbnail": "/cards/library/palette-52-thumb.webp"
+  },
+  {
+    "id": 8052,
+    "title": "Свобода",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-53.webp",
+    "thumbnail": "/cards/library/palette-53-thumb.webp"
+  },
+  {
+    "id": 8053,
+    "title": "Удовлетворённость",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-54.webp",
+    "thumbnail": "/cards/library/palette-54-thumb.webp"
+  },
+  {
+    "id": 8054,
+    "title": "Принятие",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-55.webp",
+    "thumbnail": "/cards/library/palette-55-thumb.webp"
+  },
+  {
+    "id": 8055,
+    "title": "Внутренняя гармония",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-56.webp",
+    "thumbnail": "/cards/library/palette-56-thumb.webp"
+  },
+  {
+    "id": 8056,
+    "title": "Амбивалентность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-57.webp",
+    "thumbnail": "/cards/library/palette-57-thumb.webp"
+  },
+  {
+    "id": 8057,
+    "title": "Ностальгия",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-58.webp",
+    "thumbnail": "/cards/library/palette-58-thumb.webp"
+  },
+  {
+    "id": 8058,
+    "title": "Апатия",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-59.webp",
+    "thumbnail": "/cards/library/palette-59-thumb.webp"
+  },
+  {
+    "id": 8059,
+    "title": "Истощение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-60.webp",
+    "thumbnail": "/cards/library/palette-60-thumb.webp"
+  },
+  {
+    "id": 8060,
+    "title": "Эмоциональная перегруженность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-61.webp",
+    "thumbnail": "/cards/library/palette-61-thumb.webp"
+  },
+  {
+    "id": 8061,
+    "title": "Отчуждение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-62.webp",
+    "thumbnail": "/cards/library/palette-62-thumb.webp"
+  },
+  {
+    "id": 8062,
+    "title": "Предвкушение",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-63.webp",
+    "thumbnail": "/cards/library/palette-63-thumb.webp"
+  },
+  {
+    "id": 8063,
+    "title": "Любопытство",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-64.webp",
+    "thumbnail": "/cards/library/palette-64-thumb.webp"
   }
 ]
