@@ -54,5 +54,61 @@
     "theme": "Палитра чувств",
     "image": "/cards/library/palette-08.webp",
     "thumbnail": "/cards/library/palette-08-thumb.webp"
+  },
+  {
+    "id": 8008,
+    "title": "Грусть",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-09.webp",
+    "thumbnail": "/cards/library/palette-09-thumb.webp"
+  },
+  {
+    "id": 8009,
+    "title": "Тоска",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-10.webp",
+    "thumbnail": "/cards/library/palette-10-thumb.webp"
+  },
+  {
+    "id": 8010,
+    "title": "Одиночество",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-11.webp",
+    "thumbnail": "/cards/library/palette-11-thumb.webp"
+  },
+  {
+    "id": 8011,
+    "title": "Скорбь",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-12.webp",
+    "thumbnail": "/cards/library/palette-12-thumb.webp"
+  },
+  {
+    "id": 8012,
+    "title": "Разочарование",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-13.webp",
+    "thumbnail": "/cards/library/palette-13-thumb.webp"
+  },
+  {
+    "id": 8013,
+    "title": "Пустота",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-14.webp",
+    "thumbnail": "/cards/library/palette-14-thumb.webp"
+  },
+  {
+    "id": 8014,
+    "title": "Безнадёжность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-15.webp",
+    "thumbnail": "/cards/library/palette-15-thumb.webp"
+  },
+  {
+    "id": 8015,
+    "title": "Беспомощность",
+    "theme": "Палитра чувств",
+    "image": "/cards/library/palette-16.webp",
+    "thumbnail": "/cards/library/palette-16-thumb.webp"
   }
 ]
