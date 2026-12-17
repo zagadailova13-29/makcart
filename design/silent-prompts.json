@@ -1,0 +1,45 @@
+{
+  "style": "Single vertical 2:3 full bleed painting for an associative art deck. Use reference ONLY as a guide to painting technique, matte grainy watercolor and soft graphite contours on toned paper, sculpted shadows, quiet enigmatic symbolist realism, understated, intimate and tactile. Muted burgundy, dusty rose, grey blue, plum, ochre. Soft directional light, striking simple shapes readable in miniature. Completely new subject as specified below, omit the egg and all unrelated elements from reference. No words or letters, no captions, no symbols of writing, no signature, no borders or rounded corners, no black margins. ",
+  "cards": [
+    {
+      "title": "За маской",
+      "prompt": "Close portrait of one adult with short chestnut hair, a burgundy collar, holding a single smiling ivory porcelain theatre mask directly in front of their face, shifted a little sideways so one real contemplative eye is visible. Delicate hand holding edge.",
+      "filename": "silent-01"
+    },
+    {
+      "title": "За занавесом",
+      "prompt": "The hazy silhouette of a woman in a long plum dress in profile behind a translucent dusty rose curtain. Her hand lightly touches the fabric from behind. Large soft vertical folds, ochre backlight.",
+      "filename": "silent-02"
+    },
+    {
+      "title": "Запертая комната",
+      "prompt": "Low viewpoint down a quiet dim blue grey hallway toward a completely closed old wooden door. A very narrow stripe of golden light shines from beneath the door, spreading across the floorboards to the viewer. Deep plum shadows, old brass knob, no figures.",
+      "filename": "silent-03"
+    },
+    {
+      "title": "Тайна",
+      "prompt": "Intimate still life. A small closed antique ochre wooden keepsake casket with brass clasp tightly wound in many crisscross loops of fine red thread, loose end trailing down the edge of a dusty pink tablecloth. Plum shadows. No people.",
+      "filename": "silent-04"
+    },
+    {
+      "title": "Двойная жизнь",
+      "prompt": "Over the shoulder of a woman aged forty with dark hair in a tight bun wearing a plain grey blue high collar, her reserved unsmiling profile visible at left. In her oval mirror her own reflection looks utterly different: flowing loose auburn hair and a joyful bright smile, sumptuous burgundy dress. Only one real person and her transformed reflection.",
+      "filename": "silent-05"
+    },
+    {
+      "title": "Невидимость",
+      "prompt": "A lone adult man in a washed blue suit gradually dissolves into an old mottled dusty rose plaster wall. His face in profile and one shoulder are distinct, while the opposite side of his body and his lower half fade into identical wall texture, a subtle double exposure in paint.",
+      "filename": "silent-06"
+    },
+    {
+      "title": "Невысказанное",
+      "prompt": "A single sealed blank pale ochre envelope lying on a muted blue tabletop, triangular flap toward viewer, burgundy wax seal holding a fragile dried dusty rose flower with a long slender stem. Low oblique evening light. Absolutely no markings, letters, stamps or writing.",
+      "filename": "silent-07"
+    },
+    {
+      "title": "Под поверхностью",
+      "prompt": "Split level view across a still lake. Above the mirror smooth waterline in the upper quarter, a quiet dusty pink sky with distant hills. Below stretches a vast hidden underwater world of deep blue and plum rock arches, schools of tiny silver fish, flowing ochre kelp, golden shafts of light receding into a mysterious abyss.",
+      "filename": "silent-08"
+    }
+  ]
+}
