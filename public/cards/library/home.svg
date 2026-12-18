@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 700 1000">
+ <defs>
+  <radialGradient id="paper"><stop stop-color="#fffcf4"/><stop offset="1" stop-color="#f1e8d8"/></radialGradient>
+  <pattern id="linen" width="7" height="7" patternUnits="userSpaceOnUse"><path d="M0 1H7M2 0V7" stroke="#8a6c46" opacity=".08"/></pattern>
+  <g id="trim" fill="none" stroke="#a48052" stroke-width="3">
+   <path d="M60 106H240L280 66L350 136L420 66L460 106H640M98 92H229L280 143L350 73L420 143L471 92H602"/>
+   <path d="M350 43L410 103L350 163L290 103Z" stroke="#808775"/>
+   <path d="M350 82L371 103L350 124L329 103Z" fill="#92947a" stroke="none"/>
+   <path d="M280 93l10 10-10 10-10-10zM420 93l10 10-10 10-10-10z" fill="#bda077"/>
+  </g>
+ </defs>
+ <rect width="700" height="1000" fill="url(#paper)"/><rect width="700" height="1000" fill="url(#linen)"/>
+ <rect x="27" y="27" width="646" height="946" rx="9" fill="none" stroke="#b39b71" stroke-width="2"/>
+ <use xlink:href="#trim"/><use xlink:href="#trim" transform="rotate(180 350 500)"/>
+</svg>

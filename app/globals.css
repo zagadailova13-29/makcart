@@ -96,3 +96,14 @@
   text-wrap: balance;
   hyphens: none;
 }
+
+.home-card {
+  background: #f6efdf url('/cards/library/home.svg') center / 100% 100% no-repeat;
+  color: #393933;
+}
+.home-card > span {
+  padding: 0 8cqw;
+  font-size: min(10cqw, 40px);
+  line-height: 1.25;
+  hyphens: none;
+}

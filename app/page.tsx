@@ -13,8 +13,9 @@ function stored(key:string){try{return sessionStorage.getItem(key);}catch{return
 function save(key:string,value:string){try{sessionStorage.setItem(key,value);return true;}catch{return false;}}
 function Face({id,deckId,full=false}:{id:number|null;deckId:DeckId;full?:boolean}){
  const card=id===null?null:(getDeck(deckId).cards.find(c=>c.id===id)??(deckId==='resources'?DECK.find(c=>c.id===id):undefined));
+ if(card&&'text' in card&&deckId==='home')return <span lang="ru" className={`phrase-card voice-card home-card${full?' phrase-card-full':''}`}><span>{String(card.text)}</span></span>;
  if(card&&'text' in card)return <span className={`phrase-card${deckId==='dialogue'?' voice-card dialogue-card':deckId==='voice'?' voice-card':''}${full?' phrase-card-full':''}`} style={deckId==="voice"||deckId==="dialogue"?{backgroundImage:"url("+card.image+")"}:undefined}><span>{String(card.text)}</span></span>;
- const illustratedTitle=deckId==='boundaries'||deckId==='energy';
+ const illustratedTitle=deckId==='worlds'||deckId==='boundaries'||deckId==='energy';
  if(card&&(deckId==='archetypes'||deckId==='palette'||illustratedTitle))return <span className={`titled-card${illustratedTitle?' boundary-card':''}${full?' titled-card-full':''}`}><img src={full?card.image:card.thumbnail} alt={card.title} draggable={false}/><span className="card-name">{card.title}</span></span>;
  if(card)return <img src={full?card.image:card.thumbnail} alt="Метафорический образ" draggable={false}/>;
  return <span className="card-back-art" aria-label="Рубашка карты"><span className="card-back-line"/><img src="/brand/anyma-emblem.webp" alt="" draggable={false}/></span>;

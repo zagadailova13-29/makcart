@@ -46,6 +46,13 @@ const energy=DECKS.find(deck=>deck.id==='energy');
 assert.equal(energy.cards.length,64);
 assert.equal(new Set(energy.cards.map(card=>card.title)).size,64);
 assert.equal(new Set(energy.cards.map(card=>card.image)).size,64);
+const worlds=DECKS.find(deck=>deck.id==='worlds');
+assert.equal(worlds.cards.length,64);
+assert.equal(new Set(worlds.cards.map(c=>c.title)).size,64);
+const home=DECKS.find(deck=>deck.id==='home');
+assert.equal(home.cards.length,32);
+assert.equal(new Set(home.cards.map(c=>c.text)).size,32);
+assert.ok(home.cards.every(c=>c.text.endsWith('…')&&fs.existsSync('public'+c.image)));
 for(const deck of DECKS){
  assert.equal(new Set(deck.cards.map(c=>c.id)).size,deck.cards.length);
  for(const card of deck.cards){
