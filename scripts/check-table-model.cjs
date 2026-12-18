@@ -42,6 +42,10 @@ assert.equal(DECKS[0].id,'inner-support');
 assert.ok(!DECKS.some(deck=>deck.id==='resources'));
 const boundaries=DECKS.find(deck=>deck.id==='boundaries');
 assert.equal(new Set(boundaries.cards.map(card=>card.title)).size,64);
+const energy=DECKS.find(deck=>deck.id==='energy');
+assert.equal(energy.cards.length,64);
+assert.equal(new Set(energy.cards.map(card=>card.title)).size,64);
+assert.equal(new Set(energy.cards.map(card=>card.image)).size,64);
 for(const deck of DECKS){
  assert.equal(new Set(deck.cards.map(c=>c.id)).size,deck.cards.length);
  for(const card of deck.cards){

@@ -1,0 +1,325 @@
+{
+  "style": "Atmospheric magical realism, tactile oil on canvas with velvety soft pastel scumbling like the attached reference. Luminous dimensional chiaroscuro, rich depth, low horizons, carefully modeled volumes, quiet surreal poetic metaphors. Use reference for technique only. Never repeat a stone sphere unless explicitly specified. Fully clothed adults. No typography, words, lettering, signatures, border or rounded corners.",
+  "cards": [
+    {
+      "title": "Когда силы на исходе",
+      "prompt": "A bent weary adult in a smoky blue coat bearing an enormous weathered stone sphere on their back, barren horizon at dusk, inspired by the reference",
+      "filename": "energy-01"
+    },
+    {
+      "title": "Опустошение",
+      "prompt": "A huge dark human profile silhouette filled inside with a drained lake bed of cracked clay, an abandoned boat inside its outline",
+      "filename": "energy-02"
+    },
+    {
+      "title": "Последняя капля",
+      "prompt": "Cracked earthenware pitcher tipped on a ledge, last two drops of water falling from the spout, closeup",
+      "filename": "energy-03"
+    },
+    {
+      "title": "Без сил",
+      "prompt": "Exhausted woman lying fully dressed across a bed beside a window with first light of dawn",
+      "filename": "energy-04"
+    },
+    {
+      "title": "Тяжесть",
+      "prompt": "A stooped person supporting a vast grey storm cloud directly on their shoulders",
+      "filename": "energy-05"
+    },
+    {
+      "title": "Угасание",
+      "prompt": "A solitary autumn tree losing its last leaves in slow spirals",
+      "filename": "energy-06"
+    },
+    {
+      "title": "Обессиленность",
+      "prompt": "A large tired white bird standing on a shore both wings drooping to touch the ground",
+      "filename": "energy-07"
+    },
+    {
+      "title": "Пустой источник",
+      "prompt": "Dry stone well with empty bucket in an arid desert, view slightly from above",
+      "filename": "energy-08"
+    },
+    {
+      "title": "Слишком много",
+      "prompt": "A person struggling to hold a precarious armful of delicate glass vessels and porcelain",
+      "filename": "energy-09"
+    },
+    {
+      "title": "Тяжесть мира",
+      "prompt": "A bent figure carrying an entire miniature city with streets and houses on their back",
+      "filename": "energy-10"
+    },
+    {
+      "title": "Бесконечное движение",
+      "prompt": "An adult walking up an endless moving escalator vanishing high in clouds",
+      "filename": "energy-11"
+    },
+    {
+      "title": "Всё на мне",
+      "prompt": "One impossibly slender pillar supporting an enormous broad classical stone roof",
+      "filename": "energy-12"
+    },
+    {
+      "title": "Разорваться на части",
+      "prompt": "One clothed person with multiple ghostly afterimages of outstretched arms reaching simultaneously in different directions",
+      "filename": "energy-13"
+    },
+    {
+      "title": "Чужие потребности",
+      "prompt": "A person pouring water into many cups arranged in a circle, their own cup in front empty",
+      "filename": "energy-14"
+    },
+    {
+      "title": "Без остановки",
+      "prompt": "A person running inside a gigantic working clockwork wheel with brass gears",
+      "filename": "energy-15"
+    },
+    {
+      "title": "Последняя соломинка",
+      "prompt": "Table bowing down in the middle under a mountainous pile of objects and books",
+      "filename": "energy-16"
+    },
+    {
+      "title": "Бесцветность",
+      "prompt": "A solitary adult in a landscape draining of color, last tiny streaks of paint dripping from ashen trees",
+      "filename": "energy-17"
+    },
+    {
+      "title": "Потерянный ориентир",
+      "prompt": "Close-up antique compass with an empty dial, central pivot but missing needle, foggy landscape behind",
+      "filename": "energy-18"
+    },
+    {
+      "title": "На автомате",
+      "prompt": "Rows of identical adults in plain coats repeating the very same mechanical arm movement",
+      "filename": "energy-19"
+    },
+    {
+      "title": "Пустая сцена",
+      "prompt": "Spotlit empty theater stage, plum velvet curtains, rows of empty seats, absolutely no people",
+      "filename": "energy-20"
+    },
+    {
+      "title": "Чужая дорога",
+      "prompt": "Lone uncertain walker on a surreal winding road leading into unknown darkness",
+      "filename": "energy-21"
+    },
+    {
+      "title": "Потухший огонь",
+      "prompt": "Cold unlit fireplace with pale ashes in an elegantly furnished room",
+      "filename": "energy-22"
+    },
+    {
+      "title": "Забытые желания",
+      "prompt": "A dusty old violin covered in thick dust on a table in a slanting shaft of light",
+      "filename": "energy-23"
+    },
+    {
+      "title": "Безразличие",
+      "prompt": "Motionless figure seated in a dim room by a window watching a vivid colorful carnival parade outside",
+      "filename": "energy-24"
+    },
+    {
+      "title": "Ещё немного",
+      "prompt": "Climber cresting a rocky mountain only to discover a much taller mountain just beyond",
+      "filename": "energy-25"
+    },
+    {
+      "title": "Недостаточно",
+      "prompt": "A person pouring water into a bottomless glass vessel, water streaming straight out below",
+      "filename": "energy-26"
+    },
+    {
+      "title": "Идеальная жизнь",
+      "prompt": "Flawless miniature dollhouse in cutaway with one very tired adult slumped inside",
+      "filename": "energy-27"
+    },
+    {
+      "title": "Запрет на отдых",
+      "prompt": "Soft inviting plush armchair encircled by enormous mechanical clock gears",
+      "filename": "energy-28"
+    },
+    {
+      "title": "Внутренний надзиратель",
+      "prompt": "Huge ominous human shadow holding a round clock looming above a tiny person",
+      "filename": "energy-29"
+    },
+    {
+      "title": "Вечная гонка",
+      "prompt": "Several runners chasing the distant receding sun across a vast plain",
+      "filename": "energy-30"
+    },
+    {
+      "title": "Обязанности",
+      "prompt": "Person tangled in strings connected to floating everyday objects, briefcase, phone, keys and kettle",
+      "filename": "energy-31"
+    },
+    {
+      "title": "Цена успеха",
+      "prompt": "Balance scales with trophies and medals on one pan, a wilted single flower on the other",
+      "filename": "energy-32"
+    },
+    {
+      "title": "Потерять себя",
+      "prompt": "Adult seen from behind looking into a mirror reflecting only an empty room, no human reflection",
+      "filename": "energy-33"
+    },
+    {
+      "title": "Среди людей",
+      "prompt": "A lone blue figure isolated amidst a motionless grey crowd",
+      "filename": "energy-34"
+    },
+    {
+      "title": "За стеклом",
+      "prompt": "Adult inside a transparent glass cube observing lush natural life outside",
+      "filename": "energy-35"
+    },
+    {
+      "title": "Молчание",
+      "prompt": "Two cups on a table, one steaming, one long cold, still life",
+      "filename": "energy-36"
+    },
+    {
+      "title": "Закрытость",
+      "prompt": "House with all shutters closed amid a blooming garden",
+      "filename": "energy-37"
+    },
+    {
+      "title": "Отдаление",
+      "prompt": "Overhead view of two boats drifting apart in opposite directions leaving divergent wakes",
+      "filename": "energy-38"
+    },
+    {
+      "title": "Не слышу себя",
+      "prompt": "Small adult surrounded by gigantic conch shells and gramophone horns emitting visible waves of sound",
+      "filename": "energy-39"
+    },
+    {
+      "title": "Забытые потребности",
+      "prompt": "A wilting thirsty potted plant beside a glass pitcher full of water",
+      "filename": "energy-40"
+    },
+    {
+      "title": "Пауза",
+      "prompt": "A person seated still in the middle of a street as blurred walking people continue past on either side",
+      "filename": "energy-41"
+    },
+    {
+      "title": "Тишина",
+      "prompt": "Absolutely still mirror lake at sunrise, distant hills in mist",
+      "filename": "energy-42"
+    },
+    {
+      "title": "Момент выбора",
+      "prompt": "A person standing at a fork in the road between busy city and quiet forest",
+      "filename": "energy-43"
+    },
+    {
+      "title": "Сигналы тела",
+      "prompt": "Single human silhouette with small soft patches of glowing light inside the body at chest shoulders and stomach",
+      "filename": "energy-44"
+    },
+    {
+      "title": "Снять нагрузку",
+      "prompt": "Hiker sliding a heavy backpack off their shoulders onto the ground",
+      "filename": "energy-45"
+    },
+    {
+      "title": "Закрыть дверь",
+      "prompt": "Person gently closing a door on a noisy crowded bright room leaving a narrow slit of light",
+      "filename": "energy-46"
+    },
+    {
+      "title": "Остановить время",
+      "prompt": "Closeup of hands carefully placing a round wristwatch on a wooden table",
+      "filename": "energy-47"
+    },
+    {
+      "title": "Встреча с собой",
+      "prompt": "A person seated at the edge of calm water gazing at their own clear reflection",
+      "filename": "energy-48"
+    },
+    {
+      "title": "Наполнение",
+      "prompt": "Raindrops gradually filling an old dry clay vessel, concentric ripples inside",
+      "filename": "energy-49"
+    },
+    {
+      "title": "Отдых",
+      "prompt": "A person lying peacefully in a hammock among tall trees",
+      "filename": "energy-50"
+    },
+    {
+      "title": "Поддержка",
+      "prompt": "Several hands gently supporting a partially broken living branch with green leaves",
+      "filename": "energy-51"
+    },
+    {
+      "title": "Тепло",
+      "prompt": "Person wrapped in a soft thick blanket beside an open window",
+      "filename": "energy-52"
+    },
+    {
+      "title": "Разрешение",
+      "prompt": "Person leaving unfinished work on a desk in the foreground and stepping out into a garden",
+      "filename": "energy-53"
+    },
+    {
+      "title": "Освобождение",
+      "prompt": "Close-up two open palms releasing many small falling pebbles",
+      "filename": "energy-54"
+    },
+    {
+      "title": "Маленькие радости",
+      "prompt": "Breakfast with bread fruit tea flowers and an open book on a sunlit table",
+      "filename": "energy-55"
+    },
+    {
+      "title": "Дыхание",
+      "prompt": "A person standing breathing deeply amid tall grass swaying in the wind",
+      "filename": "energy-56"
+    },
+    {
+      "title": "Первые ростки",
+      "prompt": "Young green seedling breaking through cracked dry earth, intimate low angle",
+      "filename": "energy-57"
+    },
+    {
+      "title": "Возвращение цвета",
+      "prompt": "A grey landscape gradually filling with radiant color as a wave of vivid wildflowers sweeps across the hills",
+      "filename": "energy-58"
+    },
+    {
+      "title": "Новый ритм",
+      "prompt": "Adult walking slowly along a peaceful beach at sunrise, soft foam and footprints",
+      "filename": "energy-59"
+    },
+    {
+      "title": "Любопытство",
+      "prompt": "A person looking closely at a tiny butterfly resting on their palm",
+      "filename": "energy-60"
+    },
+    {
+      "title": "Равновесие",
+      "prompt": "Several smooth stones forming a stable balanced stack on a riverbank",
+      "filename": "energy-61"
+    },
+    {
+      "title": "Свободное пространство",
+      "prompt": "Wide open windows in a large airy sunny room, curtains billowing softly",
+      "filename": "energy-62"
+    },
+    {
+      "title": "Живой источник",
+      "prompt": "Crystal clear stream flowing through a vibrant green forest, light through leaves",
+      "filename": "energy-63"
+    },
+    {
+      "title": "Жизнь в своём темпе",
+      "prompt": "A discarded watch visible in grass in foreground, a person walking away slowly across a flowering meadow",
+      "filename": "energy-64"
+    }
+  ]
+}
