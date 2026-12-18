@@ -121,3 +121,45 @@
   margin-top: 22px;
 }
 .deck-confirm-actions button { min-height: 44px; }
+
+.guide-trigger { flex-shrink: 0; }
+.guide-trigger:hover:not(:disabled) { background:#5b4633; color:#fff9ed; }
+.table-dialog:has(.deck-guide) { width:min(482px,100%); background:#fff9ed; overscroll-behavior:contain; }
+.table-dialog:has(.deck-guide)>header { align-items:flex-start; border-bottom:1px solid #dfcfae; padding-bottom:16px; }
+.guide-heading { display:flex; align-items:center; gap:16px; }
+.guide-heading img,.guide-book { width:66px; height:88px; object-fit:cover; border-radius:7px; flex:none; }
+.guide-book { display:grid; place-items:center; background:#f3ead8 url('/cards/library/home.svg') center/cover; color:#80623d; }
+.guide-heading small { font:12px Arial,sans-serif; letter-spacing:1.3px; color:#80623d; text-transform:uppercase; }
+.guide-heading h2 { margin-top:4px; }
+.deck-guide h3 { font:21px Georgia,serif; color:#4e3b28; margin-bottom:8px; }
+.deck-guide p,.deck-guide li { line-height:1.45; color:#594531; }
+.deck-guide section { background:#f3ead8; border-radius:10px; padding:15px 17px; margin:16px 0; }
+.deck-guide p+p,.deck-guide li+li { margin-top:9px; }
+.deck-guide details { border-bottom:1px solid #dfcfae; }
+.deck-guide summary { display:flex; align-items:center; justify-content:space-between; gap:8px; color:#5b4128; padding:11px 1px; cursor:pointer; font-weight:600; }
+.deck-guide summary::-webkit-details-marker { display:none; }
+.deck-guide summary svg { flex:none; }
+.deck-guide details[open] svg { transform:rotate(180deg); }
+.deck-guide ol { list-style:decimal; margin:0 4px 16px 23px; }
+.deck-guide .table-primary { width:100%; margin-top:18px; }
+@media(max-width:1320px){.session-buttons .button-label{display:none}}
+@media(max-width:760px){.guide-trigger span{display:none}}
+@media(max-width:540px){
+ .app-topbar .table-brand{display:none}
+ .app-topbar .deck-select{max-width:none}
+ .app-topbar .deck-select select{max-width:100%}
+ .guide-heading{gap:10px}
+ .guide-heading h2{font-size:22px}
+ .guide-heading img,.guide-book{width:48px;height:64px}
+}
+@media(max-width:420px){
+ .app-topbar{padding:0 5px;gap:4px}
+ .app-topbar .connection-demo{display:none}
+ .session-buttons{margin-left:auto}
+}
+@media(max-width:540px){
+ .table-dialog:has(.deck-guide)>header{margin-bottom:12px;padding-bottom:10px}
+ .deck-guide section{margin:12px 0;padding:12px}
+ .deck-guide h3{margin-bottom:6px}
+ .deck-guide .table-primary{margin-top:12px}
+}

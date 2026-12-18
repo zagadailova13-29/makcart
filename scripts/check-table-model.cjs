@@ -64,7 +64,13 @@ assert.ok(fear.cards.every(c=>c.block&&!c.text));
 const blocks=new Set(fear.cards.map(c=>c.block));
 assert.equal(blocks.size,8);
 for(const block of blocks)assert.equal(fear.cards.filter(c=>c.block===block).length,8);
+const guides=require('../lib/deck-guides.json');
 for(const deck of DECKS){
+ const guide=guides[deck.id];
+ assert.ok(guide?.purpose,deck.id);
+ assert.equal(guide.questions.length,2);
+ assert.equal(guide.techniques.length,2);
+ assert.ok(guide.techniques.every(t=>t.name&&t.steps.length===3&&t.steps.every(Boolean)));
  assert.equal(new Set(deck.cards.map(c=>c.id)).size,deck.cards.length);
  for(const card of deck.cards){
   if(card.text)continue;

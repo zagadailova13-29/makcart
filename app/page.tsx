@@ -1,6 +1,7 @@
 'use client';
 import {useCallback,useEffect,useLayoutEffect,useRef,useState,type PointerEvent as RPointer,type ReactNode} from 'react';
-import {ChevronLeft,ChevronRight,Copy,UsersRound,LogOut,Maximize,Minimize,Shuffle,Eye,EyeOff,Hash,Dices,Layers,Trash2,ChevronUp,ChevronDown,RotateCw,ZoomIn,Undo2,X,Check,Wifi,WifiOff,LayoutGrid,Info,LoaderCircle,Scaling} from 'lucide-react';
+import guides from '@/lib/deck-guides.json';
+import {BookOpen,ChevronLeft,ChevronRight,Copy,UsersRound,LogOut,Maximize,Minimize,Shuffle,Eye,EyeOff,Hash,Dices,Layers,Trash2,ChevronUp,ChevronDown,RotateCw,ZoomIn,Undo2,X,Check,Wifi,WifiOff,LayoutGrid,Info,LoaderCircle,Scaling} from 'lucide-react';
 import {DECK,DECKS,getDeck,SPREADS,type DeckId} from '@/lib/deck';
 import {createTable,publicTable,applyTableAction,windowSlots,windowBottom,TABLE_WIDTH,TABLE_HEIGHT,CARD_WIDTH,CARD_HEIGHT,type StoredTable} from '@/lib/table-model';
 import {resizeFromPointer} from '@/lib/card-resize';
@@ -20,10 +21,36 @@ function Face({id,deckId,full=false}:{id:number|null;deckId:DeckId;full?:boolean
  if(card)return <img src={full?card.image:card.thumbnail} alt="Метафорический образ" draggable={false}/>;
  return <span className="card-back-art" aria-label="Рубашка карты"><span className="card-back-line"/><img src="/brand/anyma-emblem.webp" alt="" draggable={false}/></span>;
 }
-function Dialog({title,children,close}:{title:string;children:ReactNode;close:()=>void}){
+function DeckGuide({id,close}:{id:DeckId;close:()=>void}){
+ const deck=getDeck(id);
+ const guide=guides[deck.id as keyof typeof guides];
+ const count=deck.cards.length;
+ const unit=count%100>=11&&count%100<=14?'карт':count%10===1?'карта':[2,3,4].includes(count%10)?'карты':'карт';
+ const cover=deck.cards[id==='fear'?56:0];
+ return <Dialog title={'О колоде «'+deck.title+'»'} close={close} heading={
+  <div className="guide-heading">
+   {'text' in cover?<span className="guide-book"><BookOpen size={28}/></span>:<img alt="" src={cover.thumbnail}/>}
+   <div><small>ANYMA · {count} {unit}</small><h2>{deck.title}</h2></div>
+  </div>
+ }>
+  <div className="deck-guide">
+   <h3>Для какой работы</h3>
+   <p>{guide.purpose}</p>
+   <section><h3>С чего начать</h3>{guide.questions.map(q=><p key={q}>{q}</p>)}</section>
+   <h3>Техники работы</h3>
+   {guide.techniques.map(t=><details key={t.name}>
+    <summary>{t.name}<ChevronDown aria-hidden size={18}/></summary>
+    <ol>{t.steps.map(step=><li key={step}>{step}</li>)}</ol>
+   </details>)}
+   <button className="table-primary" onClick={close}>Вернуться к картам</button>
+  </div>
+ </Dialog>;
+}
+
+function Dialog({title,children,close,heading}:{heading?:ReactNode;title:string;children:ReactNode;close:()=>void}){
  const ref=useRef<HTMLDivElement>(null),closeRef=useRef(close);closeRef.current=close;
  useEffect(()=>{const prior=document.activeElement as HTMLElement|null;ref.current?.querySelector<HTMLButtonElement>('button')?.focus();const key=(e:KeyboardEvent)=>{if(e.key==='Escape')closeRef.current();if(e.key==='Tab'){const els=Array.from(ref.current?.querySelectorAll<HTMLElement>('button:not(:disabled),a,input,[tabindex="0"]')??[]);if(!els.length)return;const first=els[0],last=els[els.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}}};document.addEventListener('keydown',key);return()=>{document.removeEventListener('keydown',key);prior?.focus();};},[]);
- return <div className="modal-shade" onClick={e=>{if(e.target===e.currentTarget)close();}}><div className="table-dialog" role="dialog" aria-modal="true" aria-label={title} ref={ref}><header><h2>{title}</h2><button className="icon-btn" onClick={close} aria-label="Закрыть окно"><X size={21}/></button></header>{children}</div></div>;
+ return <div className="modal-shade" onClick={e=>{if(e.target===e.currentTarget)close();}}><div className="table-dialog" role="dialog" aria-modal="true" aria-label={title} ref={ref}><header>{heading??<h2>{title}</h2>}<button className="icon-btn" onClick={close} aria-label="Закрыть окно"><X size={21}/></button></header>{children}</div></div>;
 }
 
 function CardViewer({cards,uid,deckId,numbers,change,close}:{
@@ -66,6 +93,7 @@ export default function TablePage(){
  const [connection,setConnection]=useState<'demo'|'loading'|'online'|'offline'|'ended'>('demo');
  const [message,setMessage]=useState(''),[creating,setCreating]=useState(false),[pendingOps,setPendingOps]=useState(0);
  const [selected,setSelected]=useState<string|null>(null),[pendingCard,setPendingCard]=useState<string|null>(null),[focus,setFocus]=useState<string|null>(null);
+ const [about,setAbout]=useState(false);
  const [sharing,setSharing]=useState(false),[copied,setCopied]=useState(false),[info,setInfo]=useState(false),[collapsed,setCollapsed]=useState(false);
  const [stageWidth,setStageWidth]=useState(800),[stageHeight,setStageHeight]=useState(350);
  const [zoom,setZoom]=useState(1),[mobile,setMobile]=useState(false),[fullscreen,setFullscreen]=useState(false),[drag,setDrag]=useState<Drag|null>(null);
@@ -207,7 +235,9 @@ export default function TablePage(){
  const status=connection==='demo'?'Личный стол':connection==='loading'?'Подключение…':connection==='offline'?'Переподключение…':connection==='ended'?'Сеанс завершён':pendingOps?'Синхронизация…':'Подключено';
 
  return <div className="table-app">
-  <header className="app-topbar"><div className="table-brand" aria-label="ANYMA"><img src="/brand/anyma-emblem.webp" alt="" width={42} height={42}/><span>ANYMA</span></div><label className="deck-select"><span className="sr-only">Выбор колоды</span><select value={current?.deckId??'resources'} onChange={e=>changeDeck(e.target.value as DeckId)} disabled={!host||!usable}>{DECKS.map(d=><option value={d.id} key={d.id}>{d.title} · {d.cards.length}</option>)}</select><ChevronDown size={15}/></label><div className={`connection connection-${connection}`} role="status" aria-label={status}>{connection==='offline'?<WifiOff size={15}/>:connection==='loading'||pendingOps?<LoaderCircle className="spin" size={15}/>:<Wifi size={15}/>}<span>{status}</span></div><div className="session-buttons">{host?<><button className="top-btn start-btn" onClick={()=>void start()} disabled={Boolean(access)||creating||!current} title="Начать сеанс" aria-label="Начать сеанс"><UsersRound size={17}/><span className="button-label">{creating?'Создаём…':'Начать сеанс'}</span></button><button className="top-btn" onClick={()=>void copy()} disabled={!invite||ended} title="Скопировать ссылку" aria-label="Скопировать ссылку"><Copy size={17}/><span className="button-label">Скопировать ссылку</span></button><button className="top-btn finish-btn" onClick={finish} disabled={!access||ended} title="Завершить" aria-label="Завершить"><LogOut size={17}/><span className="button-label">Завершить</span></button></>:<span className="guest-label">Клиент</span>}<button className="top-btn icon-only" onClick={()=>void toggleFullscreen()} title="Полноэкранный режим" aria-label="Полноэкранный режим">{fullscreen?<Minimize size={19}/>:<Maximize size={19}/>}</button><button className="top-btn icon-only" onClick={()=>setInfo(true)} title="Как работать со столом" aria-label="Как работать со столом"><Info size={18}/></button></div></header>
+  <header className="app-topbar"><div className="table-brand" aria-label="ANYMA"><img src="/brand/anyma-emblem.webp" alt="" width={42} height={42}/><span>ANYMA</span></div><label className="deck-select"><span className="sr-only">Выбор колоды</span><select value={current?.deckId??'resources'} onChange={e=>changeDeck(e.target.value as DeckId)} disabled={!host||!usable}>{DECKS.map(d=><option value={d.id} key={d.id}>{d.title} · {d.cards.length}</option>)}</select><ChevronDown size={15}/></label>
+  <button className="top-btn guide-trigger" title="О колоде" aria-label="О колоде" aria-haspopup="dialog" disabled={!usable} onClick={()=>setAbout(true)}><BookOpen size={18}/><span>О колоде</span></button>
+  <div className={`connection connection-${connection}`} role="status" aria-label={status}>{connection==='offline'?<WifiOff size={15}/>:connection==='loading'||pendingOps?<LoaderCircle className="spin" size={15}/>:<Wifi size={15}/>}<span>{status}</span></div><div className="session-buttons">{host?<><button className="top-btn start-btn" onClick={()=>void start()} disabled={Boolean(access)||creating||!current} title="Начать сеанс" aria-label="Начать сеанс"><UsersRound size={17}/><span className="button-label">{creating?'Создаём…':'Начать сеанс'}</span></button><button className="top-btn" onClick={()=>void copy()} disabled={!invite||ended} title="Скопировать ссылку" aria-label="Скопировать ссылку"><Copy size={17}/><span className="button-label">Скопировать ссылку</span></button><button className="top-btn finish-btn" onClick={finish} disabled={!access||ended} title="Завершить" aria-label="Завершить"><LogOut size={17}/><span className="button-label">Завершить</span></button></>:<span className="guest-label">Клиент</span>}<button className="top-btn icon-only" onClick={()=>void toggleFullscreen()} title="Полноэкранный режим" aria-label="Полноэкранный режим">{fullscreen?<Minimize size={19}/>:<Maximize size={19}/>}</button><button className="top-btn icon-only" onClick={()=>setInfo(true)} title="Как работать со столом" aria-label="Как работать со столом"><Info size={18}/></button></div></header>
   <section className="stage-wrap" aria-label="Общий стол">
    <div className="table-viewport" ref={stageRef} onClick={placePending} data-testid="table-viewport"><div className="world-extent" style={{width:worldWidth*scale,height:worldHeight*scale}}><div className="table-world" style={{width:worldWidth,height:worldHeight,transform:`scale(${scale})`}} data-testid="table-world">
     {current?.template==='window'?<div className="window-guides" aria-label="Шаблон 2 на 2">{SPREADS.window.slots.map((slot,i)=><div key={slot.label} style={windowSlots[i]}><span>{slot.label}</span><small>{slot.mode==='open'?'Открытый выбор':'Выбор вслепую'}</small></div>)}</div>:null}
@@ -226,6 +256,7 @@ export default function TablePage(){
   </section>
   {drag?.source==='deck'&&current?<div className="drag-ghost" style={{left:drag.clientX-CARD_WIDTH*scale/2,top:drag.clientY-CARD_HEIGHT*scale/2,width:CARD_WIDTH*scale,height:CARD_HEIGHT*scale}}><Face id={current.deck.find(c=>c.uid===drag.uid)?.cardId??null} deckId={current.deckId}/></div>:null}
   {focused&&current?<CardViewer cards={current.table} uid={focused.uid} deckId={current.deckId} numbers={current.showNumbers} change={setFocus} close={()=>setFocus(null)}/>:null}
+  {about&&current&&usable?<DeckGuide key={current.deckId} id={current.deckId} close={()=>setAbout(false)}/>:null}
   {pendingDeck&&host&&usable?<Dialog title="Хотите сменить колоду?" close={()=>setPendingDeck(null)}>
    <p>Карты будут убраны со стола.</p>
    <div className="deck-confirm-actions">
