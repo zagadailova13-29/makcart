@@ -1,0 +1,514 @@
+[
+  {
+    "id": 17000,
+    "title": "Неизвестное",
+    "theme": "Навстречу страху",
+    "block": "Знакомство со страхом",
+    "image": "/cards/library/fear-01.webp",
+    "thumbnail": "/cards/library/fear-01-thumb.webp"
+  },
+  {
+    "id": 17001,
+    "title": "Большая тень",
+    "theme": "Навстречу страху",
+    "block": "Знакомство со страхом",
+    "image": "/cards/library/fear-02.webp",
+    "thumbnail": "/cards/library/fear-02-thumb.webp"
+  },
+  {
+    "id": 17002,
+    "title": "Глубина",
+    "theme": "Навстречу страху",
+    "block": "Знакомство со страхом",
+    "image": "/cards/library/fear-03.webp",
+    "thumbnail": "/cards/library/fear-03-thumb.webp"
+  },
+  {
+    "id": 17003,
+    "title": "Внутренний зверь",
+    "theme": "Навстречу страху",
+    "block": "Знакомство со страхом",
+    "image": "/cards/library/fear-04.webp",
+    "thumbnail": "/cards/library/fear-04-thumb.webp"
+  },
+  {
+    "id": 17004,
+    "title": "Чужие взгляды",
+    "theme": "Навстречу страху",
+    "block": "Знакомство со страхом",
+    "image": "/cards/library/fear-05.webp",
+    "thumbnail": "/cards/library/fear-05-thumb.webp"
+  },
+  {
+    "id": 17005,
+    "title": "Хрупкий мир",
+    "theme": "Навстречу страху",
+    "block": "Знакомство со страхом",
+    "image": "/cards/library/fear-06.webp",
+    "thumbnail": "/cards/library/fear-06-thumb.webp"
+  },
+  {
+    "id": 17006,
+    "title": "Ожидание",
+    "theme": "Навстречу страху",
+    "block": "Знакомство со страхом",
+    "image": "/cards/library/fear-07.webp",
+    "thumbnail": "/cards/library/fear-07-thumb.webp"
+  },
+  {
+    "id": 17007,
+    "title": "Неопределённость",
+    "theme": "Навстречу страху",
+    "block": "Знакомство со страхом",
+    "image": "/cards/library/fear-08.webp",
+    "thumbnail": "/cards/library/fear-08-thumb.webp"
+  },
+  {
+    "id": 17008,
+    "title": "Сердцебиение",
+    "theme": "Навстречу страху",
+    "block": "Тревога в теле",
+    "image": "/cards/library/fear-09.webp",
+    "thumbnail": "/cards/library/fear-09-thumb.webp"
+  },
+  {
+    "id": 17009,
+    "title": "Внутренняя дрожь",
+    "theme": "Навстречу страху",
+    "block": "Тревога в теле",
+    "image": "/cards/library/fear-10.webp",
+    "thumbnail": "/cards/library/fear-10-thumb.webp"
+  },
+  {
+    "id": 17010,
+    "title": "Напряжение",
+    "theme": "Навстречу страху",
+    "block": "Тревога в теле",
+    "image": "/cards/library/fear-11.webp",
+    "thumbnail": "/cards/library/fear-11-thumb.webp"
+  },
+  {
+    "id": 17011,
+    "title": "Водоворот",
+    "theme": "Навстречу страху",
+    "block": "Тревога в теле",
+    "image": "/cards/library/fear-12.webp",
+    "thumbnail": "/cards/library/fear-12-thumb.webp"
+  },
+  {
+    "id": 17012,
+    "title": "Сжатие",
+    "theme": "Навстречу страху",
+    "block": "Тревога в теле",
+    "image": "/cards/library/fear-13.webp",
+    "thumbnail": "/cards/library/fear-13-thumb.webp"
+  },
+  {
+    "id": 17013,
+    "title": "Потеря равновесия",
+    "theme": "Навстречу страху",
+    "block": "Тревога в теле",
+    "image": "/cards/library/fear-14.webp",
+    "thumbnail": "/cards/library/fear-14-thumb.webp"
+  },
+  {
+    "id": 17014,
+    "title": "Внутренний жар",
+    "theme": "Навстречу страху",
+    "block": "Тревога в теле",
+    "image": "/cards/library/fear-15.webp",
+    "thumbnail": "/cards/library/fear-15-thumb.webp"
+  },
+  {
+    "id": 17015,
+    "title": "Волна",
+    "theme": "Навстречу страху",
+    "block": "Тревога в теле",
+    "image": "/cards/library/fear-16.webp",
+    "thumbnail": "/cards/library/fear-16-thumb.webp"
+  },
+  {
+    "id": 17016,
+    "title": "А что, если?",
+    "theme": "Навстречу страху",
+    "block": "Тревожные мысли",
+    "image": "/cards/library/fear-17.webp",
+    "thumbnail": "/cards/library/fear-17-thumb.webp"
+  },
+  {
+    "id": 17017,
+    "title": "Воображаемая катастрофа",
+    "theme": "Навстречу страху",
+    "block": "Тревожные мысли",
+    "image": "/cards/library/fear-18.webp",
+    "thumbnail": "/cards/library/fear-18-thumb.webp"
+  },
+  {
+    "id": 17018,
+    "title": "Предсказание",
+    "theme": "Навстречу страху",
+    "block": "Тревожные мысли",
+    "image": "/cards/library/fear-19.webp",
+    "thumbnail": "/cards/library/fear-19-thumb.webp"
+  },
+  {
+    "id": 17019,
+    "title": "Увеличение угрозы",
+    "theme": "Навстречу страху",
+    "block": "Тревожные мысли",
+    "image": "/cards/library/fear-20.webp",
+    "thumbnail": "/cards/library/fear-20-thumb.webp"
+  },
+  {
+    "id": 17020,
+    "title": "Бесконечные сценарии",
+    "theme": "Навстречу страху",
+    "block": "Тревожные мысли",
+    "image": "/cards/library/fear-21.webp",
+    "thumbnail": "/cards/library/fear-21-thumb.webp"
+  },
+  {
+    "id": 17021,
+    "title": "Мысли по кругу",
+    "theme": "Навстречу страху",
+    "block": "Тревожные мысли",
+    "image": "/cards/library/fear-22.webp",
+    "thumbnail": "/cards/library/fear-22-thumb.webp"
+  },
+  {
+    "id": 17022,
+    "title": "Ожидание худшего",
+    "theme": "Навстречу страху",
+    "block": "Тревожные мысли",
+    "image": "/cards/library/fear-23.webp",
+    "thumbnail": "/cards/library/fear-23-thumb.webp"
+  },
+  {
+    "id": 17023,
+    "title": "Воображаемое будущее",
+    "theme": "Навстречу страху",
+    "block": "Тревожные мысли",
+    "image": "/cards/library/fear-24.webp",
+    "thumbnail": "/cards/library/fear-24-thumb.webp"
+  },
+  {
+    "id": 17024,
+    "title": "Закрыться",
+    "theme": "Навстречу страху",
+    "block": "Избегание",
+    "image": "/cards/library/fear-25.webp",
+    "thumbnail": "/cards/library/fear-25-thumb.webp"
+  },
+  {
+    "id": 17025,
+    "title": "Обходной путь",
+    "theme": "Навстречу страху",
+    "block": "Избегание",
+    "image": "/cards/library/fear-26.webp",
+    "thumbnail": "/cards/library/fear-26-thumb.webp"
+  },
+  {
+    "id": 17026,
+    "title": "Бегство",
+    "theme": "Навстречу страху",
+    "block": "Избегание",
+    "image": "/cards/library/fear-27.webp",
+    "thumbnail": "/cards/library/fear-27-thumb.webp"
+  },
+  {
+    "id": 17027,
+    "title": "Отложенная жизнь",
+    "theme": "Навстречу страху",
+    "block": "Избегание",
+    "image": "/cards/library/fear-28.webp",
+    "thumbnail": "/cards/library/fear-28-thumb.webp"
+  },
+  {
+    "id": 17028,
+    "title": "Сужение мира",
+    "theme": "Навстречу страху",
+    "block": "Избегание",
+    "image": "/cards/library/fear-29.webp",
+    "thumbnail": "/cards/library/fear-29-thumb.webp"
+  },
+  {
+    "id": 17029,
+    "title": "Защитный кокон",
+    "theme": "Навстречу страху",
+    "block": "Избегание",
+    "image": "/cards/library/fear-30.webp",
+    "thumbnail": "/cards/library/fear-30-thumb.webp"
+  },
+  {
+    "id": 17030,
+    "title": "Непройденный путь",
+    "theme": "Навстречу страху",
+    "block": "Избегание",
+    "image": "/cards/library/fear-31.webp",
+    "thumbnail": "/cards/library/fear-31-thumb.webp"
+  },
+  {
+    "id": 17031,
+    "title": "Несделанный шаг",
+    "theme": "Навстречу страху",
+    "block": "Избегание",
+    "image": "/cards/library/fear-32.webp",
+    "thumbnail": "/cards/library/fear-32-thumb.webp"
+  },
+  {
+    "id": 17032,
+    "title": "Всё предусмотреть",
+    "theme": "Навстречу страху",
+    "block": "Контроль и защитные стратегии",
+    "image": "/cards/library/fear-33.webp",
+    "thumbnail": "/cards/library/fear-33-thumb.webp"
+  },
+  {
+    "id": 17033,
+    "title": "Проверка",
+    "theme": "Навстречу страху",
+    "block": "Контроль и защитные стратегии",
+    "image": "/cards/library/fear-34.webp",
+    "thumbnail": "/cards/library/fear-34-thumb.webp"
+  },
+  {
+    "id": 17034,
+    "title": "Поиск гарантий",
+    "theme": "Навстречу страху",
+    "block": "Контроль и защитные стратегии",
+    "image": "/cards/library/fear-35.webp",
+    "thumbnail": "/cards/library/fear-35-thumb.webp"
+  },
+  {
+    "id": 17035,
+    "title": "Нити контроля",
+    "theme": "Навстречу страху",
+    "block": "Контроль и защитные стратегии",
+    "image": "/cards/library/fear-36.webp",
+    "thumbnail": "/cards/library/fear-36-thumb.webp"
+  },
+  {
+    "id": 17036,
+    "title": "Защитная броня",
+    "theme": "Навстречу страху",
+    "block": "Контроль и защитные стратегии",
+    "image": "/cards/library/fear-37.webp",
+    "thumbnail": "/cards/library/fear-37-thumb.webp"
+  },
+  {
+    "id": 17037,
+    "title": "Удерживание",
+    "theme": "Навстречу страху",
+    "block": "Контроль и защитные стратегии",
+    "image": "/cards/library/fear-38.webp",
+    "thumbnail": "/cards/library/fear-38-thumb.webp"
+  },
+  {
+    "id": 17038,
+    "title": "Наблюдение",
+    "theme": "Навстречу страху",
+    "block": "Контроль и защитные стратегии",
+    "image": "/cards/library/fear-39.webp",
+    "thumbnail": "/cards/library/fear-39-thumb.webp"
+  },
+  {
+    "id": 17039,
+    "title": "Слишком много защиты",
+    "theme": "Навстречу страху",
+    "block": "Контроль и защитные стратегии",
+    "image": "/cards/library/fear-40.webp",
+    "thumbnail": "/cards/library/fear-40-thumb.webp"
+  },
+  {
+    "id": 17040,
+    "title": "Другой ракурс",
+    "theme": "Навстречу страху",
+    "block": "Исследование страха",
+    "image": "/cards/library/fear-41.webp",
+    "thumbnail": "/cards/library/fear-41-thumb.webp"
+  },
+  {
+    "id": 17041,
+    "title": "Свет в темноте",
+    "theme": "Навстречу страху",
+    "block": "Исследование страха",
+    "image": "/cards/library/fear-42.webp",
+    "thumbnail": "/cards/library/fear-42-thumb.webp"
+  },
+  {
+    "id": 17042,
+    "title": "Знакомство",
+    "theme": "Навстречу страху",
+    "block": "Исследование страха",
+    "image": "/cards/library/fear-43.webp",
+    "thumbnail": "/cards/library/fear-43-thumb.webp"
+  },
+  {
+    "id": 17043,
+    "title": "Распутывание",
+    "theme": "Навстречу страху",
+    "block": "Исследование страха",
+    "image": "/cards/library/fear-44.webp",
+    "thumbnail": "/cards/library/fear-44-thumb.webp"
+  },
+  {
+    "id": 17044,
+    "title": "Факты и предположения",
+    "theme": "Навстречу страху",
+    "block": "Исследование страха",
+    "image": "/cards/library/fear-45.webp",
+    "thumbnail": "/cards/library/fear-45-thumb.webp"
+  },
+  {
+    "id": 17045,
+    "title": "Настоящее",
+    "theme": "Навстречу страху",
+    "block": "Исследование страха",
+    "image": "/cards/library/fear-46.webp",
+    "thumbnail": "/cards/library/fear-46-thumb.webp"
+  },
+  {
+    "id": 17046,
+    "title": "Расстояние",
+    "theme": "Навстречу страху",
+    "block": "Исследование страха",
+    "image": "/cards/library/fear-47.webp",
+    "thumbnail": "/cards/library/fear-47-thumb.webp"
+  },
+  {
+    "id": 17047,
+    "title": "Изменение масштаба",
+    "theme": "Навстречу страху",
+    "block": "Исследование страха",
+    "image": "/cards/library/fear-48.webp",
+    "thumbnail": "/cards/library/fear-48-thumb.webp"
+  },
+  {
+    "id": 17048,
+    "title": "Первый шаг",
+    "theme": "Навстречу страху",
+    "block": "Постепенное приближение",
+    "image": "/cards/library/fear-49.webp",
+    "thumbnail": "/cards/library/fear-49-thumb.webp"
+  },
+  {
+    "id": 17049,
+    "title": "Лестница",
+    "theme": "Навстречу страху",
+    "block": "Постепенное приближение",
+    "image": "/cards/library/fear-50.webp",
+    "thumbnail": "/cards/library/fear-50-thumb.webp"
+  },
+  {
+    "id": 17050,
+    "title": "Приоткрытая дверь",
+    "theme": "Навстречу страху",
+    "block": "Постепенное приближение",
+    "image": "/cards/library/fear-51.webp",
+    "thumbnail": "/cards/library/fear-51-thumb.webp"
+  },
+  {
+    "id": 17051,
+    "title": "Свой темп",
+    "theme": "Навстречу страху",
+    "block": "Постепенное приближение",
+    "image": "/cards/library/fear-52.webp",
+    "thumbnail": "/cards/library/fear-52-thumb.webp"
+  },
+  {
+    "id": 17052,
+    "title": "Поддержка",
+    "theme": "Навстречу страху",
+    "block": "Постепенное приближение",
+    "image": "/cards/library/fear-53.webp",
+    "thumbnail": "/cards/library/fear-53-thumb.webp"
+  },
+  {
+    "id": 17053,
+    "title": "Неизвестный маршрут",
+    "theme": "Навстречу страху",
+    "block": "Постепенное приближение",
+    "image": "/cards/library/fear-54.webp",
+    "thumbnail": "/cards/library/fear-54-thumb.webp"
+  },
+  {
+    "id": 17054,
+    "title": "Смелость",
+    "theme": "Навстречу страху",
+    "block": "Постепенное приближение",
+    "image": "/cards/library/fear-55.webp",
+    "thumbnail": "/cards/library/fear-55-thumb.webp"
+  },
+  {
+    "id": 17055,
+    "title": "Новый опыт",
+    "theme": "Навстречу страху",
+    "block": "Постепенное приближение",
+    "image": "/cards/library/fear-56.webp",
+    "thumbnail": "/cards/library/fear-56-thumb.webp"
+  },
+  {
+    "id": 17056,
+    "title": "Попутчик",
+    "theme": "Навстречу страху",
+    "block": "Жизнь рядом со страхом",
+    "image": "/cards/library/fear-57.webp",
+    "thumbnail": "/cards/library/fear-57-thumb.webp"
+  },
+  {
+    "id": 17057,
+    "title": "Открытое пространство",
+    "theme": "Навстречу страху",
+    "block": "Жизнь рядом со страхом",
+    "image": "/cards/library/fear-58.webp",
+    "thumbnail": "/cards/library/fear-58-thumb.webp"
+  },
+  {
+    "id": 17058,
+    "title": "Доверие к себе",
+    "theme": "Навстречу страху",
+    "block": "Жизнь рядом со страхом",
+    "image": "/cards/library/fear-59.webp",
+    "thumbnail": "/cards/library/fear-59-thumb.webp"
+  },
+  {
+    "id": 17059,
+    "title": "Вместе с тревогой",
+    "theme": "Навстречу страху",
+    "block": "Жизнь рядом со страхом",
+    "image": "/cards/library/fear-60.webp",
+    "thumbnail": "/cards/library/fear-60-thumb.webp"
+  },
+  {
+    "id": 17060,
+    "title": "Гибкость",
+    "theme": "Навстречу страху",
+    "block": "Жизнь рядом со страхом",
+    "image": "/cards/library/fear-61.webp",
+    "thumbnail": "/cards/library/fear-61-thumb.webp"
+  },
+  {
+    "id": 17061,
+    "title": "Свобода выбора",
+    "theme": "Навстречу страху",
+    "block": "Жизнь рядом со страхом",
+    "image": "/cards/library/fear-62.webp",
+    "thumbnail": "/cards/library/fear-62-thumb.webp"
+  },
+  {
+    "id": 17062,
+    "title": "Расширение мира",
+    "theme": "Навстречу страху",
+    "block": "Жизнь рядом со страхом",
+    "image": "/cards/library/fear-63.webp",
+    "thumbnail": "/cards/library/fear-63-thumb.webp"
+  },
+  {
+    "id": 17063,
+    "title": "Навстречу жизни",
+    "theme": "Навстречу страху",
+    "block": "Жизнь рядом со страхом",
+    "image": "/cards/library/fear-64.webp",
+    "thumbnail": "/cards/library/fear-64-thumb.webp"
+  }
+]

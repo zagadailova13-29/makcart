@@ -57,6 +57,13 @@ const success=DECKS.find(deck=>deck.id==='success');
 assert.equal(success.cards.length,64);
 assert.equal(new Set(success.cards.map(c=>c.image)).size,64);
 assert.ok(success.cards.every(c=>!c.text));
+const fear=DECKS.find(deck=>deck.id==='fear');
+assert.equal(fear.cards.length,64);
+assert.equal(new Set(fear.cards.map(c=>c.image)).size,64);
+assert.ok(fear.cards.every(c=>c.block&&!c.text));
+const blocks=new Set(fear.cards.map(c=>c.block));
+assert.equal(blocks.size,8);
+for(const block of blocks)assert.equal(fear.cards.filter(c=>c.block===block).length,8);
 for(const deck of DECKS){
  assert.equal(new Set(deck.cards.map(c=>c.id)).size,deck.cards.length);
  for(const card of deck.cards){
