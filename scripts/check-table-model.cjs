@@ -53,6 +53,10 @@ const home=DECKS.find(deck=>deck.id==='home');
 assert.equal(home.cards.length,32);
 assert.equal(new Set(home.cards.map(c=>c.text)).size,32);
 assert.ok(home.cards.every(c=>c.text.endsWith('…')&&fs.existsSync('public'+c.image)));
+const success=DECKS.find(deck=>deck.id==='success');
+assert.equal(success.cards.length,64);
+assert.equal(new Set(success.cards.map(c=>c.image)).size,64);
+assert.ok(success.cards.every(c=>!c.text));
 for(const deck of DECKS){
  assert.equal(new Set(deck.cards.map(c=>c.id)).size,deck.cards.length);
  for(const card of deck.cards){

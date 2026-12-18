@@ -1,0 +1,450 @@
+[
+  {
+    "id": 16000,
+    "title": "Вершина",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-01.webp",
+    "thumbnail": "/cards/library/success-01-thumb.webp"
+  },
+  {
+    "id": 16001,
+    "title": "Большая мечта",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-02.webp",
+    "thumbnail": "/cards/library/success-02-thumb.webp"
+  },
+  {
+    "id": 16002,
+    "title": "Жажда победы",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-03.webp",
+    "thumbnail": "/cards/library/success-03-thumb.webp"
+  },
+  {
+    "id": 16003,
+    "title": "Выше остальных",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-04.webp",
+    "thumbnail": "/cards/library/success-04-thumb.webp"
+  },
+  {
+    "id": 16004,
+    "title": "Следующая цель",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-05.webp",
+    "thumbnail": "/cards/library/success-05-thumb.webp"
+  },
+  {
+    "id": 16005,
+    "title": "Большая игра",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-06.webp",
+    "thumbnail": "/cards/library/success-06-thumb.webp"
+  },
+  {
+    "id": 16006,
+    "title": "Потенциал",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-07.webp",
+    "thumbnail": "/cards/library/success-07-thumb.webp"
+  },
+  {
+    "id": 16007,
+    "title": "Возможности",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-08.webp",
+    "thumbnail": "/cards/library/success-08-thumb.webp"
+  },
+  {
+    "id": 16008,
+    "title": "Маленький изъян",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-09.webp",
+    "thumbnail": "/cards/library/success-09-thumb.webp"
+  },
+  {
+    "id": 16009,
+    "title": "Безупречность",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-10.webp",
+    "thumbnail": "/cards/library/success-10-thumb.webp"
+  },
+  {
+    "id": 16010,
+    "title": "Идеальный порядок",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-11.webp",
+    "thumbnail": "/cards/library/success-11-thumb.webp"
+  },
+  {
+    "id": 16011,
+    "title": "Невозможный стандарт",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-12.webp",
+    "thumbnail": "/cards/library/success-12-thumb.webp"
+  },
+  {
+    "id": 16012,
+    "title": "Незавершённость",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-13.webp",
+    "thumbnail": "/cards/library/success-13-thumb.webp"
+  },
+  {
+    "id": 16013,
+    "title": "Всё под контролем",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-14.webp",
+    "thumbnail": "/cards/library/success-14-thumb.webp"
+  },
+  {
+    "id": 16014,
+    "title": "Право на ошибку",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-15.webp",
+    "thumbnail": "/cards/library/success-15-thumb.webp"
+  },
+  {
+    "id": 16015,
+    "title": "Идеальный образ",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-16.webp",
+    "thumbnail": "/cards/library/success-16-thumb.webp"
+  },
+  {
+    "id": 16016,
+    "title": "Не моё место",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-17.webp",
+    "thumbnail": "/cards/library/success-17-thumb.webp"
+  },
+  {
+    "id": 16017,
+    "title": "Незаслуженная награда",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-18.webp",
+    "thumbnail": "/cards/library/success-18-thumb.webp"
+  },
+  {
+    "id": 16018,
+    "title": "Случайность",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-19.webp",
+    "thumbnail": "/cards/library/success-19-thumb.webp"
+  },
+  {
+    "id": 16019,
+    "title": "Страх разоблачения",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-20.webp",
+    "thumbnail": "/cards/library/success-20-thumb.webp"
+  },
+  {
+    "id": 16020,
+    "title": "Уменьшение себя",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-21.webp",
+    "thumbnail": "/cards/library/success-21-thumb.webp"
+  },
+  {
+    "id": 16021,
+    "title": "Сомнение",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-22.webp",
+    "thumbnail": "/cards/library/success-22-thumb.webp"
+  },
+  {
+    "id": 16022,
+    "title": "Незамеченный вклад",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-23.webp",
+    "thumbnail": "/cards/library/success-23-thumb.webp"
+  },
+  {
+    "id": 16023,
+    "title": "Присвоение успеха",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-24.webp",
+    "thumbnail": "/cards/library/success-24-thumb.webp"
+  },
+  {
+    "id": 16024,
+    "title": "Чужая дистанция",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-25.webp",
+    "thumbnail": "/cards/library/success-25-thumb.webp"
+  },
+  {
+    "id": 16025,
+    "title": "Витрина успеха",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-26.webp",
+    "thumbnail": "/cards/library/success-26-thumb.webp"
+  },
+  {
+    "id": 16026,
+    "title": "Чужие достижения",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-27.webp",
+    "thumbnail": "/cards/library/success-27-thumb.webp"
+  },
+  {
+    "id": 16027,
+    "title": "Гонка",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-28.webp",
+    "thumbnail": "/cards/library/success-28-thumb.webp"
+  },
+  {
+    "id": 16028,
+    "title": "Аплодисменты",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-29.webp",
+    "thumbnail": "/cards/library/success-29-thumb.webp"
+  },
+  {
+    "id": 16029,
+    "title": "Зависть",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-30.webp",
+    "thumbnail": "/cards/library/success-30-thumb.webp"
+  },
+  {
+    "id": 16030,
+    "title": "Первое место",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-31.webp",
+    "thumbnail": "/cards/library/success-31-thumb.webp"
+  },
+  {
+    "id": 16031,
+    "title": "Разные пути",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-32.webp",
+    "thumbnail": "/cards/library/success-32-thumb.webp"
+  },
+  {
+    "id": 16032,
+    "title": "Золотая клетка",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-33.webp",
+    "thumbnail": "/cards/library/success-33-thumb.webp"
+  },
+  {
+    "id": 16033,
+    "title": "Цена времени",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-34.webp",
+    "thumbnail": "/cards/library/success-34-thumb.webp"
+  },
+  {
+    "id": 16034,
+    "title": "Власть",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-35.webp",
+    "thumbnail": "/cards/library/success-35-thumb.webp"
+  },
+  {
+    "id": 16035,
+    "title": "Символы успеха",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-36.webp",
+    "thumbnail": "/cards/library/success-36-thumb.webp"
+  },
+  {
+    "id": 16036,
+    "title": "Недостижимое богатство",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-37.webp",
+    "thumbnail": "/cards/library/success-37-thumb.webp"
+  },
+  {
+    "id": 16037,
+    "title": "Свобода",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-38.webp",
+    "thumbnail": "/cards/library/success-38-thumb.webp"
+  },
+  {
+    "id": 16038,
+    "title": "Влияние",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-39.webp",
+    "thumbnail": "/cards/library/success-39-thumb.webp"
+  },
+  {
+    "id": 16039,
+    "title": "Достаточно",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-40.webp",
+    "thumbnail": "/cards/library/success-40-thumb.webp"
+  },
+  {
+    "id": 16040,
+    "title": "Отложенная жизнь",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-41.webp",
+    "thumbnail": "/cards/library/success-41-thumb.webp"
+  },
+  {
+    "id": 16041,
+    "title": "Потерянное время",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-42.webp",
+    "thumbnail": "/cards/library/success-42-thumb.webp"
+  },
+  {
+    "id": 16042,
+    "title": "Одиночество на вершине",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-43.webp",
+    "thumbnail": "/cards/library/success-43-thumb.webp"
+  },
+  {
+    "id": 16043,
+    "title": "Невидимые жертвы",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-44.webp",
+    "thumbnail": "/cards/library/success-44-thumb.webp"
+  },
+  {
+    "id": 16044,
+    "title": "Отсутствие",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-45.webp",
+    "thumbnail": "/cards/library/success-45-thumb.webp"
+  },
+  {
+    "id": 16045,
+    "title": "Двойная ноша",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-46.webp",
+    "thumbnail": "/cards/library/success-46-thumb.webp"
+  },
+  {
+    "id": 16046,
+    "title": "Чего не купить",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-47.webp",
+    "thumbnail": "/cards/library/success-47-thumb.webp"
+  },
+  {
+    "id": 16047,
+    "title": "Перекрёсток ценностей",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-48.webp",
+    "thumbnail": "/cards/library/success-48-thumb.webp"
+  },
+  {
+    "id": 16048,
+    "title": "Падение",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-49.webp",
+    "thumbnail": "/cards/library/success-49-thumb.webp"
+  },
+  {
+    "id": 16049,
+    "title": "Закрытая глава",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-50.webp",
+    "thumbnail": "/cards/library/success-50-thumb.webp"
+  },
+  {
+    "id": 16050,
+    "title": "Неудачный эксперимент",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-51.webp",
+    "thumbnail": "/cards/library/success-51-thumb.webp"
+  },
+  {
+    "id": 16051,
+    "title": "Поворот",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-52.webp",
+    "thumbnail": "/cards/library/success-52-thumb.webp"
+  },
+  {
+    "id": 16052,
+    "title": "Потерянная опора",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-53.webp",
+    "thumbnail": "/cards/library/success-53-thumb.webp"
+  },
+  {
+    "id": 16053,
+    "title": "Первый опыт",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-54.webp",
+    "thumbnail": "/cards/library/success-54-thumb.webp"
+  },
+  {
+    "id": 16054,
+    "title": "Новый старт",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-55.webp",
+    "thumbnail": "/cards/library/success-55-thumb.webp"
+  },
+  {
+    "id": 16055,
+    "title": "Ценность опыта",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-56.webp",
+    "thumbnail": "/cards/library/success-56-thumb.webp"
+  },
+  {
+    "id": 16056,
+    "title": "Своя мера",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-57.webp",
+    "thumbnail": "/cards/library/success-57-thumb.webp"
+  },
+  {
+    "id": 16057,
+    "title": "Внутренний компас",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-58.webp",
+    "thumbnail": "/cards/library/success-58-thumb.webp"
+  },
+  {
+    "id": 16058,
+    "title": "Удовольствие от процесса",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-59.webp",
+    "thumbnail": "/cards/library/success-59-thumb.webp"
+  },
+  {
+    "id": 16059,
+    "title": "Собственный выбор",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-60.webp",
+    "thumbnail": "/cards/library/success-60-thumb.webp"
+  },
+  {
+    "id": 16060,
+    "title": "Признание себя",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-61.webp",
+    "thumbnail": "/cards/library/success-61-thumb.webp"
+  },
+  {
+    "id": 16061,
+    "title": "Многогранная жизнь",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-62.webp",
+    "thumbnail": "/cards/library/success-62-thumb.webp"
+  },
+  {
+    "id": 16062,
+    "title": "Созидание",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-63.webp",
+    "thumbnail": "/cards/library/success-63-thumb.webp"
+  },
+  {
+    "id": 16063,
+    "title": "Мой успех",
+    "theme": "Цена успеха",
+    "image": "/cards/library/success-64.webp",
+    "thumbnail": "/cards/library/success-64-thumb.webp"
+  }
+]
