@@ -37,8 +37,8 @@ assert.deepEqual(wide.table.slice(0,6).map(c=>[c.x,c.y]),[[35,60],[285,60],[535,
 assert.ok(wide.table.every(c=>c.x+154+45<=1280));
 const {DECKS}=require('../lib/deck.ts');
 const {windowSlots,windowBottom}=require('../lib/table-model.ts');
-assert.equal(createTable().deckId,'inner-support');
-assert.equal(DECKS[0].id,'inner-support');
+assert.equal(createTable().deckId,'energy');
+assert.equal(DECKS[0].id,'energy');
 assert.ok(!DECKS.some(deck=>deck.id==='resources'));
 const boundaries=DECKS.find(deck=>deck.id==='boundaries');
 assert.equal(new Set(boundaries.cards.map(card=>card.title)).size,64);

@@ -161,7 +161,14 @@ export default function TablePage(){
  const copy=async()=>{setSharing(true);if(!invite)return;try{await navigator.clipboard.writeText(invite);setCopied(true);}catch{setCopied(false);}};
  const finish=()=>{if(host&&access&&window.confirm('Завершить сеанс? Гостевая ссылка перестанет работать, расклад будет удалён.'))void perform({action:'close'});};
  const clear=()=>{if(host){setSelected(null);setPendingCard(null);void perform({action:'clear'});}};
- const changeDeck=(id:DeckId)=>{if(!host||!current||id===current.deckId)return;if(current.table.length&&!window.confirm('Сменить колоду? Карты будут убраны со стола.'))return;setSelected(null);setPendingCard(null);setFocus(null);void perform({action:'deck',deckId:id});};
+ const [pendingDeck,setPendingDeck]=useState<DeckId|null>(null);
+ const changeDeck=(id:DeckId,confirmed=false)=>{
+  setPendingDeck(null);
+  if(!host||!usable||!current||id===current.deckId)return;
+  if(current.table.length&&!confirmed){setPendingDeck(id);return;}
+  setSelected(null);setPendingCard(null);setFocus(null);
+  void perform({action:'deck',deckId:id});
+ };
  const changeZoom=(value:number)=>{const el=stageRef.current;if(el)centerOnZoom.current={x:(el.scrollLeft+el.clientWidth/2)/scale,y:(el.scrollTop+el.clientHeight/2)/scale};setZoom(clamp(value,.4,1.8));};
  const toggleFullscreen=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch{setMessage('В этом браузере полноэкранный режим недоступен.');}};
  const locationOnTable=(clientX:number,clientY:number,offsetX=CARD_WIDTH/2,offsetY=CARD_HEIGHT/2)=>{const el=stageRef.current;if(!el)return null;const r=el.getBoundingClientRect();if(clientX<r.left||clientX>r.right||clientY<r.top||clientY>r.bottom)return null;return{x:clamp((clientX-r.left+el.scrollLeft)/scaleRef.current-offsetX,0,TABLE_WIDTH-CARD_WIDTH),y:clamp((clientY-r.top+el.scrollTop)/scaleRef.current-offsetY,0,TABLE_HEIGHT-CARD_HEIGHT)};};
@@ -219,6 +226,13 @@ export default function TablePage(){
   </section>
   {drag?.source==='deck'&&current?<div className="drag-ghost" style={{left:drag.clientX-CARD_WIDTH*scale/2,top:drag.clientY-CARD_HEIGHT*scale/2,width:CARD_WIDTH*scale,height:CARD_HEIGHT*scale}}><Face id={current.deck.find(c=>c.uid===drag.uid)?.cardId??null} deckId={current.deckId}/></div>:null}
   {focused&&current?<CardViewer cards={current.table} uid={focused.uid} deckId={current.deckId} numbers={current.showNumbers} change={setFocus} close={()=>setFocus(null)}/>:null}
+  {pendingDeck&&host&&usable?<Dialog title="Хотите сменить колоду?" close={()=>setPendingDeck(null)}>
+   <p>Карты будут убраны со стола.</p>
+   <div className="deck-confirm-actions">
+    <button className="tool-btn" onClick={()=>setPendingDeck(null)}>Отмена</button>
+    <button className="table-primary" onClick={()=>changeDeck(pendingDeck,true)}>Сменить колоду</button>
+   </div>
+  </Dialog>:null}
   {sharing&&invite?<Dialog title="Пригласить клиента" close={()=>setSharing(false)}><p>Клиент откроет общий стол без аккаунта и установки.</p><label className="invite-label" htmlFor="invite-url">Гостевая ссылка</label><input id="invite-url" className="invite-input" readOnly value={invite} onFocus={e=>e.target.select()}/><div className="invite-buttons"><button className="table-primary" onClick={()=>void copy()}>{copied?<Check size={18}/>:<Copy size={18}/>} {copied?'Ссылка скопирована':'Скопировать ссылку'}</button><a href={invite} target="_blank" rel="noreferrer">Открыть гостевую ссылку</a></div><p className="invite-note">Ссылка действует до завершения встречи, максимум 24 часа. Ответы и история не записываются.</p></Dialog>:null}
   {info?<Dialog title="Работа с общим столом" close={()=>setInfo(false)}><ol className="help-steps"><li>Нажмите карту в нижней ленте. Карты появляются на столе слева направо, рядами. Их также можно перетаскивать.</li><li>Нажмите карту на столе. Вокруг неё появятся кнопки поворота, переворота, размера, просмотра и возврата в колоду. Потяните нижний правый угол для плавного изменения размера. Само нажатие карту не переворачивает.</li><li>Нажмите лупу и листайте карты на столе кнопками, стрелками клавиатуры или свайпом. Закрытые карты останутся рубашкой вверх.</li><li>Для расклада «Четыре стороны себя» включите шаблон 2×2 на пустом столе. После двух открытых карт переключите ленту в закрытый режим и выберите ещё две.</li><li>Начните сеанс и отправьте клиенту гостевую ссылку. Оба участника могут работать с картами.</li><li>Масштаб, прокрутка и крупный просмотр индивидуальны. Положение, поворот, размер и стороны карт общие.</li></ol><p className="invite-note">Для разговора используйте привычный видеозвонок. Это инструмент для беседы, не тест и не диагноз.</p></Dialog>:null}
  </div>;
