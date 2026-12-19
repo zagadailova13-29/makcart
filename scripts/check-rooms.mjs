@@ -8,7 +8,7 @@ async function get(room,guest=false){const r=await req(`/api/rooms/${room.id}`,{
 async function act(room,body,guest=false,version,opId=crypto.randomUUID()){return req(`/api/rooms/${room.id}`,{token:guest?room.guestToken:room.hostToken,method:'PATCH',body:{...body,opId,version:version??(await get(room)).version}});}
 try{
  const defaultRoom=await create();const defaultState=await get(defaultRoom,true);
- check(defaultState.deckId==='inner-support'&&defaultState.mode==='open'&&defaultState.deck.every(c=>c.cardId!==null),'A new table starts with an open deck for both participants');
+ check(defaultState.deckId==='energy'&&defaultState.mode==='open'&&defaultState.deck.every(c=>c.cardId!==null),'A new table starts with the default open deck for both participants');
  const room=await create({deckId:'inner-support',mode:'closed'});let host=await get(room),guest=await get(room,true);
  check(host.role==='host'&&guest.role==='guest','Separate roles');
  check(host.deck.length===30&&host.table.length===0,'New free table');

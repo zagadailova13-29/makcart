@@ -46,3 +46,7 @@ yarn-error.log*
 
 # OS metadata
 .DS_Store
+
+# Local deployment credentials
+/.deploy-private/
+/data/
