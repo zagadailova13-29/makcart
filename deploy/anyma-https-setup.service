@@ -1,0 +1,8 @@
+[Unit]
+Description=Enable HTTPS for ANYMA after DNS propagation
+After=network-online.target nginx.service
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/bin/sh /opt/anyma/current/deploy/enable-https.sh
