@@ -1,0 +1,386 @@
+[
+  {
+    "id": 18000,
+    "title": "\u0412\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0438\u0439 \u043a\u0440\u0438\u0442\u0438\u043a",
+    "scene": "An enormous shadow whispers into an adult person's ear",
+    "filename": "inner-critic-01"
+  },
+  {
+    "id": 18001,
+    "title": "\u041f\u043e\u0434 \u043c\u0438\u043a\u0440\u043e\u0441\u043a\u043e\u043f\u043e\u043c",
+    "scene": "An adult examines their own face through an oversized magnifying glass",
+    "filename": "inner-critic-02"
+  },
+  {
+    "id": 18002,
+    "title": "\u0421\u0443\u0434\u044c\u044f",
+    "scene": "A solitary figure sits before giant scales weighing symbolic small objects representing actions",
+    "filename": "inner-critic-03"
+  },
+  {
+    "id": 18003,
+    "title": "\u0427\u0443\u0436\u043e\u0439 \u0433\u043e\u043b\u043e\u0441",
+    "scene": "Black speech bubbles emerge from an open book surrounding a person, no writing",
+    "filename": "inner-critic-04"
+  },
+  {
+    "id": 18004,
+    "title": "\u041a\u0440\u0430\u0441\u043d\u044b\u0439 \u043a\u0430\u0440\u0430\u043d\u0434\u0430\u0448",
+    "scene": "A giant red pencil corrects the outline of a human figure on paper",
+    "filename": "inner-critic-05"
+  },
+  {
+    "id": 18005,
+    "title": "\u041d\u0430\u0434\u0437\u0438\u0440\u0430\u0442\u0435\u043b\u044c",
+    "scene": "A person works at a desk under the gaze of a giant illustrated eye",
+    "filename": "inner-critic-06"
+  },
+  {
+    "id": 18006,
+    "title": "\u0411\u0435\u0441\u043a\u043e\u043d\u0435\u0447\u043d\u0430\u044f \u043e\u0446\u0435\u043d\u043a\u0430",
+    "scene": "A row of mirrors each magnifies a different feature of a person's face",
+    "filename": "inner-critic-07"
+  },
+  {
+    "id": 18007,
+    "title": "\u041a\u0442\u043e \u0433\u043e\u0432\u043e\u0440\u0438\u0442 \u0432\u043e \u043c\u043d\u0435",
+    "scene": "Two small figures inside a single human silhouette converse",
+    "filename": "inner-critic-08"
+  },
+  {
+    "id": 18008,
+    "title": "\u0418\u0434\u0435\u0430\u043b\u044c\u043d\u0430\u044f \u043b\u0438\u043d\u0438\u044f",
+    "scene": "An adult repeatedly straightens one thin line with a ruler",
+    "filename": "inner-critic-09"
+  },
+  {
+    "id": 18009,
+    "title": "\u041c\u0430\u043b\u0435\u043d\u044c\u043a\u0438\u0439 \u0438\u0437\u044a\u044f\u043d",
+    "scene": "A magnifying glass enlarges a tiny dot on an otherwise beautiful painting",
+    "filename": "inner-critic-10"
+  },
+  {
+    "id": 18010,
+    "title": "\u0411\u0435\u0437\u0443\u043f\u0440\u0435\u0447\u043d\u0430\u044f \u0444\u043e\u0440\u043c\u0430",
+    "scene": "A person tries to fit their natural body into a rigid geometric outline",
+    "filename": "inner-critic-11"
+  },
+  {
+    "id": 18011,
+    "title": "\u0415\u0449\u0451 \u043e\u0434\u0438\u043d \u0448\u0442\u0440\u0438\u0445",
+    "scene": "An artist keeps correcting an already complete painting",
+    "filename": "inner-critic-12"
+  },
+  {
+    "id": 18012,
+    "title": "\u0418\u0434\u0435\u0430\u043b\u044c\u043d\u044b\u0439 \u043f\u043e\u0440\u044f\u0434\u043e\u043a",
+    "scene": "A person arranges dozens of identical objects into strict rows",
+    "filename": "inner-critic-13"
+  },
+  {
+    "id": 18013,
+    "title": "\u041d\u0435\u043b\u044c\u0437\u044f \u0437\u0430\u043a\u043e\u043d\u0447\u0438\u0442\u044c",
+    "scene": "A hand holds a paintbrush above a finished painting, hesitating to set it down",
+    "filename": "inner-critic-14"
+  },
+  {
+    "id": 18014,
+    "title": "\u0420\u043e\u0432\u043d\u044b\u0435 \u043a\u0440\u0430\u044f",
+    "scene": "An adult tries to trim the uneven edges of a living leaf",
+    "filename": "inner-critic-15"
+  },
+  {
+    "id": 18015,
+    "title": "\u041f\u0440\u0430\u0432\u043e \u043d\u0430 \u043d\u0435\u0441\u043e\u0432\u0435\u0440\u0448\u0435\u043d\u0441\u0442\u0432\u043e",
+    "scene": "One unusual brightly colored irregular cube among identical cubes",
+    "filename": "inner-critic-16"
+  },
+  {
+    "id": 18016,
+    "title": "\u042f \u0434\u043e\u043b\u0436\u0435\u043d",
+    "scene": "A person carries heavy geometric blocks on their shoulders",
+    "filename": "inner-critic-17"
+  },
+  {
+    "id": 18017,
+    "title": "\u041f\u043b\u0430\u043d\u043a\u0430 \u0432\u044b\u0448\u0435",
+    "scene": "A person reaches toward a horizontal bar suspended high above them",
+    "filename": "inner-critic-18"
+  },
+  {
+    "id": 18018,
+    "title": "\u041e\u0442\u0434\u044b\u0445 \u0437\u0430\u043f\u0440\u0435\u0449\u0451\u043d",
+    "scene": "An adult stands beside a comfortable chair surrounded by clocks",
+    "filename": "inner-critic-19"
+  },
+  {
+    "id": 18019,
+    "title": "\u0412\u0441\u0435\u0433\u0434\u0430 \u0441\u0438\u043b\u044c\u043d\u044b\u0439",
+    "scene": "A figure holds up a huge pillar although other supports stand nearby",
+    "filename": "inner-critic-20"
+  },
+  {
+    "id": 18020,
+    "title": "\u041d\u0435\u043b\u044c\u0437\u044f \u043e\u0442\u043a\u0430\u0437\u0430\u0442\u044c\u0441\u044f",
+    "scene": "A person holds many threads extended toward them from different directions",
+    "filename": "inner-critic-21"
+  },
+  {
+    "id": 18021,
+    "title": "\u0421\u043b\u0438\u0448\u043a\u043e\u043c \u043c\u0430\u043b\u043e",
+    "scene": "A huge empty vessel stands beneath a stream of water that escapes through a hole",
+    "filename": "inner-critic-22"
+  },
+  {
+    "id": 18022,
+    "title": "\u0412\u0441\u0451 \u043f\u043e\u0434 \u043a\u043e\u043d\u0442\u0440\u043e\u043b\u0435\u043c",
+    "scene": "A person tries to balance several spinning spheres in their hands",
+    "filename": "inner-critic-23"
+  },
+  {
+    "id": 18023,
+    "title": "\u041c\u043e\u0438 \u043f\u0440\u0430\u0432\u0438\u043b\u0430",
+    "scene": "A figure stands within a tight grid of intersecting red lines",
+    "filename": "inner-critic-24"
+  },
+  {
+    "id": 18024,
+    "title": "\u0421\u0442\u044b\u0434",
+    "scene": "An adult partly covers their face with translucent fabric, eyes visible",
+    "filename": "inner-critic-25"
+  },
+  {
+    "id": 18025,
+    "title": "\u0412\u0438\u043d\u0430",
+    "scene": "A figure carries a heavy stone leaving a deep trail in the ground",
+    "filename": "inner-critic-26"
+  },
+  {
+    "id": 18026,
+    "title": "\u041f\u043e\u0434 \u0447\u0443\u0436\u0438\u043c\u0438 \u0432\u0437\u0433\u043b\u044f\u0434\u0430\u043c\u0438",
+    "scene": "One person stands among many symbolic graphic eyes",
+    "filename": "inner-critic-27"
+  },
+  {
+    "id": 18027,
+    "title": "\u0425\u043e\u0447\u0435\u0442\u0441\u044f \u0438\u0441\u0447\u0435\u0437\u043d\u0443\u0442\u044c",
+    "scene": "A human figure gradually dissolves into a colored patterned background",
+    "filename": "inner-critic-28"
+  },
+  {
+    "id": 18028,
+    "title": "\u0421\u043e \u043c\u043d\u043e\u0439 \u0447\u0442\u043e-\u0442\u043e \u043d\u0435 \u0442\u0430\u043a",
+    "scene": "An adult examines their reflection in a cracked mirror",
+    "filename": "inner-critic-29"
+  },
+  {
+    "id": 18029,
+    "title": "\u041d\u0435\u0443\u0434\u043e\u0431\u043d\u043e\u0435 \u0447\u0443\u0432\u0441\u0442\u0432\u043e",
+    "scene": "A person holds a dark irregular abstract shape in their palms",
+    "filename": "inner-critic-30"
+  },
+  {
+    "id": 18030,
+    "title": "\u041d\u0435\u0441\u043a\u0430\u0437\u0430\u043d\u043d\u043e\u0435",
+    "scene": "A sealed envelope rests between two seated figures, no writing",
+    "filename": "inner-critic-31"
+  },
+  {
+    "id": 18031,
+    "title": "\u0427\u0443\u0436\u043e\u0439 \u043f\u0440\u0438\u0433\u043e\u0432\u043e\u0440",
+    "scene": "An enormous shadow points toward a person sitting in an empty space",
+    "filename": "inner-critic-32"
+  },
+  {
+    "id": 18032,
+    "title": "\u0427\u0443\u0436\u0430\u044f \u0432\u044b\u0441\u043e\u0442\u0430",
+    "scene": "Several figures stand on pedestals of different heights",
+    "filename": "inner-critic-33"
+  },
+  {
+    "id": 18033,
+    "title": "\u0427\u0443\u0436\u043e\u0435 \u043e\u0442\u0440\u0430\u0436\u0435\u043d\u0438\u0435",
+    "scene": "An adult looks into a mirror and sees another person",
+    "filename": "inner-critic-34"
+  },
+  {
+    "id": 18034,
+    "title": "\u041d\u0435 \u043f\u0435\u0440\u0432\u044b\u0439",
+    "scene": "A person stands beside a winner's podium looking at someone else's trophy",
+    "filename": "inner-critic-35"
+  },
+  {
+    "id": 18035,
+    "title": "\u0423 \u0432\u0441\u0435\u0445 \u043f\u043e\u043b\u0443\u0447\u0430\u0435\u0442\u0441\u044f",
+    "scene": "An adult looks at illuminated windows where different people are busy with their own work",
+    "filename": "inner-critic-36"
+  },
+  {
+    "id": 18036,
+    "title": "\u0427\u0443\u0436\u0430\u044f \u043c\u0435\u0440\u0430",
+    "scene": "A figure tries to measure themselves with an absurdly long ruler",
+    "filename": "inner-critic-37"
+  },
+  {
+    "id": 18037,
+    "title": "\u0417\u0430 \u0434\u0440\u0443\u0433\u0438\u043c",
+    "scene": "Two people walk on separate tracks, one keeps looking toward the other",
+    "filename": "inner-critic-38"
+  },
+  {
+    "id": 18038,
+    "title": "\u0427\u0443\u0436\u043e\u0439 \u043a\u043e\u0441\u0442\u044e\u043c",
+    "scene": "A person tries on clothing shaped for a different figure",
+    "filename": "inner-critic-39"
+  },
+  {
+    "id": 18039,
+    "title": "\u0421\u0432\u043e\u044f \u0434\u0438\u0441\u0442\u0430\u043d\u0446\u0438\u044f",
+    "scene": "Several parallel roads each pass through a distinct landscape",
+    "filename": "inner-critic-40"
+  },
+  {
+    "id": 18040,
+    "title": "\u041e\u0434\u0438\u043d \u043d\u0435\u0432\u0435\u0440\u043d\u044b\u0439 \u0448\u0430\u0433",
+    "scene": "A person pauses before one uneven stair",
+    "filename": "inner-critic-41"
+  },
+  {
+    "id": 18041,
+    "title": "\u041a\u0430\u0442\u0430\u0441\u0442\u0440\u043e\u0444\u0430",
+    "scene": "A tiny crack casts an enormous symbolic shadow",
+    "filename": "inner-critic-42"
+  },
+  {
+    "id": 18042,
+    "title": "\u041b\u0443\u0447\u0448\u0435 \u043d\u0435 \u043d\u0430\u0447\u0438\u043d\u0430\u0442\u044c",
+    "scene": "A figure holds a paintbrush above a pristine blank sheet",
+    "filename": "inner-critic-43"
+  },
+  {
+    "id": 18043,
+    "title": "\u041e\u0448\u0438\u0431\u043a\u0430 \u043d\u0430\u0432\u0441\u0435\u0433\u0434\u0430",
+    "scene": "A small ink stain spreads across a large sheet of paper",
+    "filename": "inner-critic-44"
+  },
+  {
+    "id": 18044,
+    "title": "\u0420\u0430\u0437\u043e\u0431\u043b\u0430\u0447\u0435\u043d\u0438\u0435",
+    "scene": "An adult holds a mask of confidence in front of their face",
+    "filename": "inner-critic-45"
+  },
+  {
+    "id": 18045,
+    "title": "\u041e\u0436\u0438\u0434\u0430\u043d\u0438\u0435 \u043f\u0440\u043e\u0432\u0430\u043b\u0430",
+    "scene": "A figure looks at a sturdy bridge whose shadow appears broken",
+    "filename": "inner-critic-46"
+  },
+  {
+    "id": 18046,
+    "title": "\u0421\u043e\u043c\u043d\u0435\u043d\u0438\u0435",
+    "scene": "A person stands between two doors with identical handles",
+    "filename": "inner-critic-47"
+  },
+  {
+    "id": 18047,
+    "title": "\u041f\u043e\u043f\u044b\u0442\u043a\u0430",
+    "scene": "A hand places the first uneven stone in the foundation of a tower",
+    "filename": "inner-critic-48"
+  },
+  {
+    "id": 18048,
+    "title": "\u0411\u0435\u0440\u0435\u0436\u043d\u043e\u0441\u0442\u044c",
+    "scene": "An adult gently holds a small green sprout in their palms",
+    "filename": "inner-critic-49"
+  },
+  {
+    "id": 18049,
+    "title": "\u041f\u0440\u0430\u0432\u043e \u0443\u0441\u0442\u0430\u0442\u044c",
+    "scene": "A figure rests in a comfortable armchair under soft light",
+    "filename": "inner-critic-50"
+  },
+  {
+    "id": 18050,
+    "title": "\u0414\u043e\u0431\u0440\u044b\u0435 \u0440\u0443\u043a\u0438",
+    "scene": "A person embraces themselves with warm colors radiating from the hands",
+    "filename": "inner-critic-51"
+  },
+  {
+    "id": 18051,
+    "title": "\u041d\u0435 \u043e\u0434\u0438\u043d",
+    "scene": "Two figures sit next to each other on the same step",
+    "filename": "inner-critic-52"
+  },
+  {
+    "id": 18052,
+    "title": "\u041c\u043e\u0436\u043d\u043e \u043e\u0448\u0438\u0431\u0430\u0442\u044c\u0441\u044f",
+    "scene": "A person repairs a ceramic bowl with visible colorful seams",
+    "filename": "inner-critic-53"
+  },
+  {
+    "id": 18053,
+    "title": "\u0422\u0435\u043f\u043b\u043e \u043a \u0441\u0435\u0431\u0435",
+    "scene": "An adult wraps themselves in a large soft blanket",
+    "filename": "inner-critic-54"
+  },
+  {
+    "id": 18054,
+    "title": "\u041f\u043e\u0434\u0434\u0435\u0440\u0436\u043a\u0430",
+    "scene": "A person extends a hand toward their reflection in a mirror",
+    "filename": "inner-critic-55"
+  },
+  {
+    "id": 18055,
+    "title": "\u0411\u044b\u0442\u044c \u043d\u0430 \u0441\u0432\u043e\u0435\u0439 \u0441\u0442\u043e\u0440\u043e\u043d\u0435",
+    "scene": "A person and their own shadow stand side by side facing the light",
+    "filename": "inner-critic-56"
+  },
+  {
+    "id": 18056,
+    "title": "\u0414\u0440\u0443\u0433\u043e\u0439 \u0432\u0437\u0433\u043b\u044f\u0434",
+    "scene": "An adult looks at a landscape through several differently colored glass panes",
+    "filename": "inner-critic-57"
+  },
+  {
+    "id": 18057,
+    "title": "\u0414\u043e\u0441\u0442\u0430\u0442\u043e\u0447\u043d\u043e",
+    "scene": "An artist finishes a painting and steps back, no letters or writing",
+    "filename": "inner-critic-58"
+  },
+  {
+    "id": 18058,
+    "title": "\u041c\u043e\u0439 \u0442\u0435\u043c\u043f",
+    "scene": "A person walks calmly along a road while clocks rest on the ground",
+    "filename": "inner-critic-59"
+  },
+  {
+    "id": 18059,
+    "title": "\u0413\u0438\u0431\u043a\u043e\u0441\u0442\u044c",
+    "scene": "A flexible branch bends in the wind while retaining its form",
+    "filename": "inner-critic-60"
+  },
+  {
+    "id": 18060,
+    "title": "\u0412\u043d\u0443\u0442\u0440\u0435\u043d\u043d\u0438\u0439 \u0441\u043e\u044e\u0437\u043d\u0438\u043a",
+    "scene": "An adult stands beside their own luminous friendly shadow",
+    "filename": "inner-critic-61"
+  },
+  {
+    "id": 18061,
+    "title": "\u0426\u0435\u043d\u043d\u043e\u0441\u0442\u044c \u0431\u0435\u0437 \u043e\u0446\u0435\u043d\u043a\u0438",
+    "scene": "A figure stands before a plain unmarked mirror without rulers or scales",
+    "filename": "inner-critic-62"
+  },
+  {
+    "id": 18062,
+    "title": "\u041c\u043e\u0436\u043d\u043e \u043f\u043e-\u0441\u0432\u043e\u0435\u043c\u0443",
+    "scene": "A person chooses a winding path among strict geometric roads",
+    "filename": "inner-critic-63"
+  },
+  {
+    "id": 18063,
+    "title": "\u042f \u043f\u0440\u0438\u043d\u0438\u043c\u0430\u044e \u0441\u0435\u0431\u044f",
+    "scene": "A figure stands naturally in the center of a vibrant colored circle",
+    "filename": "inner-critic-64"
+  }
+]
